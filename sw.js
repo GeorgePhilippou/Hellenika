@@ -10,7 +10,7 @@
 //
 // Bump CACHE_VERSION when this file's logic changes.
 
-const CACHE_VERSION = 'hellenika-v3';
+const CACHE_VERSION = 'hellenika-v4';
 const NETWORK_FIRST = /\.(?:html|js|mjs|css|json|webmanifest)$/i;
 const SHELL_URLS = [
   './',
@@ -37,7 +37,9 @@ self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys()
       .then((keys) => Promise.all(
-        keys.filter((key) => key !== CACHE_VERSION).map((key) => caches.delete(key))
+        // Only Hellenika's own caches: every app on georgephilippou.github.io
+        // shares one Cache Storage, so deleting the rest wipes other apps.
+        keys.filter((key) => key.startsWith('hellenika-') && key !== CACHE_VERSION).map((key) => caches.delete(key))
       ))
       .then(() => self.clients.claim())
   );
@@ -65,7 +67,10 @@ async function networkFirst(request) {
   try {
     // 'no-cache' revalidates with the server (a cheap 304 when unchanged)
     // instead of trusting a possibly stale HTTP-cache copy.
-    const response = await fetch(request, { cache: 'no-cache' });
+    // A navigation Request can't be re-issued with options, so fetch its URL.
+    const response = request.mode === 'navigate'
+      ? await fetch(request.url, { cache: 'no-cache', credentials: 'same-origin' })
+      : await fetch(request, { cache: 'no-cache' });
     if (response && response.ok) cache.put(request, response.clone());
     return response;
   } catch {
