@@ -901,12 +901,12 @@
 .switch[aria-checked="true"]::after { transform: translateX(17px); }
 
 .map-list { max-height: 300px; overflow-y: auto; margin: 0 calc(var(--s-3) * -1); padding: 0 var(--s-3); }
-.map-list a {
+.map-list > a, .map-list > span {
   display: flex; align-items: baseline; gap: var(--s-2);
   padding: var(--s-2) var(--s-2); border-radius: var(--r-sm);
   font-size: var(--fs-sm); color: var(--text);
 }
-.map-list a:hover { background: var(--surface-hover); text-decoration: none; }
+.map-list > a:hover { background: var(--surface-hover); text-decoration: none; }
 .map-list .r { margin-left: auto; font-size: var(--fs-xs); color: var(--text-3); flex-shrink: 0; }
 
 /* ---------- Journey stop list (Odysseus / Alexander map modes) ---------- */

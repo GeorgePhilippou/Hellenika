@@ -174,7 +174,7 @@ function rowHTML(r, prevYear) {
   </li>`;
 }
 
-export async function renderTimeline(params) {
+export async function renderTimeline(params, query) {
   const root = el('div', { class: 'view chron-view' });
   const openId = params?.id || null;
 
@@ -219,11 +219,11 @@ export async function renderTimeline(params) {
       <div id="chron-drawer-body"></div>
     </aside>`;
 
-  root.__mount = () => mount(root, openId);
+  root.__mount = () => mount(root, openId, query?.at);
   return root;
 }
 
-function mount(root, openId) {
+function mount(root, openId, atId) {
   const list = $('#chron-list', root);
   const svg = $('.chron-rails', root);
   const body = $('.chron-body', root);
@@ -349,7 +349,7 @@ function mount(root, openId) {
     ev.preventDefault();
     store.togglePlay(false);
     store.setYear(currentYear);
-    go('/map');
+    go(`/map?year=${Math.round(currentYear)}`);
   });
 
   /* ---------- Navigation ---------- */
@@ -402,6 +402,18 @@ function mount(root, openId) {
   ro.observe(list);
   // After first layout (and any browser scroll restoration on reload).
   if (openId) setTimeout(() => openPeriod(openId, { scroll: true }), 250);
+  // "On the timeline" from an entry: go to its own stop, or failing that
+  // (filtered out, or not a stop) the first row at or after its date.
+  const target = atId ? db.get(atId) : null;
+  if (target) setTimeout(() => {
+    const card = $(`.chron-card[href="${entityHref(target.id)}"]`, list);
+    const row = card?.closest('.chron-row')
+      || rowEls.find((r) => Number(r.dataset.year) >= target.start)
+      || rowEls[rowEls.length - 1];
+    if (!row) return;
+    const y = row.getBoundingClientRect().top + window.scrollY - barH() + 12;
+    window.scrollTo({ top: y, behavior: 'auto' });
+  }, 250);
 
   /* ---------- Cleanup ---------- */
   const observer = new MutationObserver(() => {

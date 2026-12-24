@@ -542,11 +542,13 @@ export async function renderMap(params, query) {
       </div>
     </div>`;
 
-  root.__mount = () => mount(root, initialMode, focusEntity);
+  // #/map?year=600, from the timeline's "This year on the map".
+  const startYear = query?.year ? Number(query.year) : null;
+  root.__mount = () => mount(root, initialMode, focusEntity, startYear);
   return root;
 }
 
-function mount(root, initialMode, focusEntity) {
+function mount(root, initialMode, focusEntity, startYear) {
   const canvas = $('#map-canvas', root);
   if (!canvas) return;
 
@@ -733,7 +735,7 @@ function mount(root, initialMode, focusEntity) {
       if (focusEntity.start != null && !extended) store.setYear(focusEntity.start);
     }
     let year = extended
-      ? nearestDateOption(focusEntity?.start ?? store.get('year'), dateOptions).year
+      ? nearestDateOption(focusEntity?.start ?? (startYear ?? store.get('year')), dateOptions).year
       : nearestDateOption(store.get('year'), dateOptions).year;
     if (!extended) store.setYear(year);
 
@@ -998,11 +1000,15 @@ function mount(root, initialMode, focusEntity) {
         .slice()
         .sort((a, b) => a.sortName.localeCompare(b.sortName))
         .slice(0, 80)
-        .map((e) => `<a href="${entityHref(e.id)}">
+        .map((e) => {
+          // Outer-world sites (data/world.js) have no entry to open.
+          const tag = db.has(e.id) ? 'a' : 'span';
+          return `<${tag}${tag === 'a' ? ` href="${entityHref(e.id)}"` : ''}>
             <i class="chip-dot" style="background:var(--p-${e.tint})"></i>
             <span>${esc(e.name)}</span>
             <span class="r">${esc(e.typeLabel)}</span>
-          </a>`).join('');
+          </${tag}>`;
+        }).join('');
     }, 140);
 
     const turningPoints = extended ? HIST_TURNING_POINTS : TURNING_POINTS;

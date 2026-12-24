@@ -87,7 +87,7 @@ function heroHTML(e, sections) {
           </div>` : ''}
           <div class="entity-actions">
             ${mapBtn}
-            ${e.start != null && !e.modern ? `<a class="btn btn-sm" href="#/timeline">${icon('timeline', { size: 15 })} On the timeline</a>` : ''}
+            ${e.start != null && !e.modern ? `<a class="btn btn-sm" href="#/timeline?at=${encodeURIComponent(e.id)}">${icon('timeline', { size: 15 })} On the timeline</a>` : ''}
             <button class="btn btn-sm" id="act-save" aria-pressed="${bookmarked}">
               ${icon('bookmark', { size: 15 })} ${bookmarked ? 'Saved' : 'Save'}
             </button>

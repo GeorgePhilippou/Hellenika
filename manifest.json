@@ -1,7 +1,7 @@
 {
   "name": "Ἑλληνικά — The Interactive History of the Ancient Greek World",
   "short_name": "Ἑλληνικά",
-  "description": "An interactive atlas of the Greek world from 3200 BC to 30 BC.",
+  "description": "An interactive atlas of the Greek world from 7000 BC to AD 1453.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",

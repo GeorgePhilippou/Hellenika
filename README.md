@@ -1,9 +1,9 @@
 # Ἑλληνικά
 
-An interactive atlas of the Ancient Greek world, **3200 BC – 30 BC**, explored through
+An interactive atlas of the Greek world, **7000 BC – AD 1453**, explored through
 time, space, relationships and evidence.
 
-Not an encyclopaedia. A connected graph of 400+ entities where every factual claim
+Not an encyclopaedia. A connected graph of 800+ entities where every factual claim
 carries the kind of evidence it rests on and how confident anyone is entitled to be.
 
 **Live:** <https://georgephilippou.github.io/Hellenika/>
@@ -37,16 +37,16 @@ npm test             # content, geo, journey, map and study-semantics validation
 
 | | |
 |---|---|
-| Entities | 455 |
-| Relationships | 2,042 (authored and automatically derived inverse links) |
-| Evidence-tagged claims | 2,303 |
-| Sources cited | 334 |
-| Mapped locations | 433 |
-| Curated collections | 10 |
+| Entities | 820 |
+| Relationships | 3,990 (authored and automatically derived inverse links) |
+| Evidence-tagged claims | 3,576 |
+| Sources cited | 425 |
+| Mapped locations | 621 |
+| Curated collections | 11 |
 
-By kind: 11 periods · 129 people · 39 cities · 49 sites · 61 artefacts · 42 events ·
-28 battles · 4 wars · 25 texts · 37 myths · 19 deities · 3 empires · 1 kingdom ·
-3 writing systems · 1 language · 3 regions.
+By kind: 15 periods · 23 themes · 252 people · 73 cities · 82 sites · 79 artefacts ·
+71 events · 34 battles · 12 wars · 43 texts · 81 myths · 35 deities · 3 empires ·
+1 kingdom · 3 writing systems · 1 language · 12 regions.
 
 These figures are printed by `npm test` and shown live on the About page. Update this
 table when they change.
@@ -110,7 +110,7 @@ js/
   util.js           dates, easing, projection, DPR canvas fitting, storage
   icons.js          inline SVG icon set
   components/
-    timeline-canvas.js   draggable/zoomable timeline
+    timeline-canvas.js   old horizontal timeline, kept for reference (unused)
     map-canvas.js        historical map with time-driven territories
     graph.js             force-directed relationship graph
     ui.js                shared HTML fragments
@@ -120,7 +120,7 @@ data/
   sources · collections · quizzes · geo · journeys · world · images
 ```
 
-### Why canvas for timeline, map and graph
+### Why canvas for map and graph
 
 The dataset is designed to grow to thousands of entities. Canvas keeps the DOM small
 and dragging at 60fps; a DOM-node-per-marker approach would not survive that.
@@ -158,8 +158,9 @@ to the floor set out in [`docs/editorial-content-standard.md`](docs/editorial-co
 Indices, search, facets, the map layer, timeline markers and the graph all derive from
 the merged set, so nothing else needs to change. Relations pointing at ids that don't
 exist yet are dropped with a `console.info` listing them, so forward references are
-safe. Inverse relations are derived from a label table in `js/db.js`; if you invent a
-new relation label, add its inverse there or the reverse link will read "related to".
+safe. Inverse relations are derived from a label table in `js/db.js`. Labels ending
+"by" or "of" invert on their own; for any other new label, add its inverse there or the
+reverse link will read "related to".
 
 ### View lifecycle
 
@@ -178,9 +179,8 @@ otherwise leave views blank until focused.
 | `/` or `⌘K` | Search everything |
 | `t` `m` `e` `h` | Timeline, Map, Explore, Home |
 | `r` | Random entity |
-| `←` `→` | Pan timeline / map |
-| `+` `−` | Zoom |
-| `0` | Reset timeline view |
+| `←` `→` | Pan the map |
+| `+` `−` | Zoom the map |
 | `Esc` | Close palette or sheet |
 
 ---
@@ -217,7 +217,7 @@ Athenian. Women, the enslaved, metics and the rural poor were the large majority
 appear mainly when someone else needed to mention them. Pages flag that gap where they
 can.
 
-**Coverage.** 400+ entities is a foundation, not completeness — the Greek world had well
+**Coverage.** 800+ entities is a foundation, not completeness — the Greek world had well
 over a thousand poleis. Coverage is weighted toward cases where the *evidence* is
 interesting rather than toward exhaustiveness.
 

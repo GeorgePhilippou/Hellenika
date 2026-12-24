@@ -18,6 +18,7 @@ import { renderEntity } from './views/entity.js';
 import { renderCollections, renderCollection } from './views/collections.js';
 import { renderSources } from './views/sources.js';
 import { renderAbout } from './views/about.js';
+import { entityDate } from './components/ui.js';
 import { hydrateImages } from './components/images.js';
 import { initLightbox, closeLightbox } from './components/lightbox.js';
 
@@ -152,7 +153,7 @@ function openPalette(initial = '') {
         <span class="palette-ico">${icon(TYPE_ICON[e.type] || 'sparkle', { size: 17 })}</span>
         <span class="palette-txt">
           <span class="palette-name">${highlight(e.name, q)}</span>
-          <span class="palette-sub">${esc(e.typeLabel)}${e.start != null ? ' · ' + esc(dateLabel(e)) : ''}</span>
+          <span class="palette-sub">${esc(e.typeLabel)}${e.start != null ? ' · ' + esc(entityDate(e)) : ''}</span>
         </span>
       </a>`).join('');
   };
@@ -193,15 +194,6 @@ function closePalette() {
   palette?.remove();
   palette = null;
   document.body.style.overflow = '';
-}
-
-/** Short date label used in search rows and cards. */
-function dateLabel(e) {
-  if (e.start == null) return '';
-  if (e.modern) return `${e.start}–${e.end ?? ''}`;
-  const bc = (y) => `${Math.abs(Math.round(y))}`;
-  if (e.end == null || e.end === e.start) return `${bc(e.start)} BC`;
-  return `${bc(e.start)}–${bc(e.end)} BC`;
 }
 
 /* ============================================================

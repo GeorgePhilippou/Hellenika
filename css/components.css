@@ -131,8 +131,13 @@
 .search-trigger .kbd-hint { margin-left: auto; }
 @media (max-width: 720px) {
   .search-trigger { min-width: 0; }
-  .search-trigger span:not(.kbd-hint) { display: none; }
-  .search-trigger .kbd-hint { display: none; }
+  .search-trigger > span:not(#search-icon) { display: none; }
+}
+/* Between the menu-button breakpoint and a wide window the eight nav links
+   need the room the search label takes, or "About" is clipped off. */
+@media (min-width: 901px) and (max-width: 1240px) {
+  .search-trigger { min-width: 0; flex: 0 0 auto; }
+  .search-trigger > span:not(#search-icon) { display: none; }
 }
 
 .kbd {
