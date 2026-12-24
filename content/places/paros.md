@@ -54,7 +54,7 @@ _order: 148
 ---
 
 <!-- field: summary -->
-A Cycladic island famous for its pure white marble, the birthplace of the poet Archilochus and the sculptor Scopas.
+A Cycladic island famous for its pure white marble, the home of the poet Archilochus and the sculptor Scopas.
 
 <!-- field: significance -->
 The source of the finest sculptural marble of the ancient world.

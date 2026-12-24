@@ -62,7 +62,7 @@ Within two generations the palace civilisations of the eastern Mediterranean fai
 The most severe systems collapse in ancient history. It ends literacy in Greece for roughly three centuries and resets the entire political map of the eastern Mediterranean.
 
 <!-- field: overview -->
-Around 1200 BC, a densely interconnected world comes apart. Hattusa, the Hittite capital, is burned and abandoned. Ugarit is destroyed while its last king is writing letters begging for help — tablets found still in the kiln. Every Mycenaean palace on the Greek mainland is destroyed or abandoned. Egypt survives, but Ramesses III fights off two waves of invaders he calls the Sea Peoples and never recovers its imperial reach.
+Around 1200 BC, a densely interconnected world comes apart. Hattusa, the Hittite capital, is burned and abandoned. Ugarit is destroyed while its last king is writing letters begging for help — and some of those letters survive. Every Mycenaean palace on the Greek mainland is destroyed or abandoned. Egypt survives, but Ramesses III fights off two waves of invaders he calls the Sea Peoples and never recovers its imperial reach.
 
 No single cause explains it. The leading synthesis is a cascade: severe multi-decade drought attested in pollen cores from the Sea of Galilee and Cyprus; earthquake storms along the Anatolian fault systems; disruption of the tin and copper trade on which bronze depended; internal revolt; and the movement of displaced populations. Highly connected systems fail in exactly this way — the interdependence that made them rich made them fragile.
 

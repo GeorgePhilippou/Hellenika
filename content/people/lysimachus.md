@@ -23,7 +23,7 @@ claims:
   - text: He fought alongside Seleucus against Antigonus at Ipsus in 301 BC and gained territory in Asia Minor.
     evidence: literary
     confidence: strong
-  - text: He was killed fighting Seleucus at the Battle of Corupedium in 281 BC, the last of the original successors to die.
+  - text: He was killed fighting Seleucus at the Battle of Corupedium in 281 BC, the last battle between Alexander's original successors.
     evidence: literary
     confidence: strong
 relations:
@@ -43,10 +43,10 @@ _order: 75
 ---
 
 <!-- field: summary -->
-One of Alexander's bodyguards who built a kingdom out of Thrace and western Asia Minor, and was the last of the original successors to die in battle.
+One of Alexander's bodyguards who built a kingdom out of Thrace and western Asia Minor, and died in the last battle between Alexander's original successors.
 
 <!-- field: significance -->
-His death at Corupedium in 281 BC removed the last of Alexander's original companions from the board, closing the first, most violent phase of the wars over the empire he had left behind.
+His death at Corupedium in 281 BC left Seleucus as the last of Alexander's original companions still contending, closing the first, most violent phase of the wars over the empire he had left behind.
 
 <!-- field: body -->
 Lysimachus received Thrace in the division of satrapies after Alexander's death — a difficult, thinly Hellenised assignment on the empire's edge that he spent years subduing rather than a ready-made kingdom. He built up strength steadily rather than dominating events early, and joined the coalition of Ptolemy, Seleucus and Cassander against Antigonus, fighting at Ipsus in 301 BC, where Antigonus was killed and Lysimachus took a large share of Asia Minor as his reward.

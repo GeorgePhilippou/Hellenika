@@ -25,7 +25,7 @@ claims:
   - text: Alexander commanded the cavalry on the Macedonian left.
     evidence: literary
     confidence: probable
-  - text: Demosthenes, who had campaigned for years to unite Athens and its allies against Philip, fought in the battle and later admitted to fleeing the field.
+  - text: Demosthenes, who had campaigned for years to unite Athens and its allies against Philip, fought in the battle and was afterwards mocked by opponents for fleeing the field.
     evidence: literary
     confidence: strong
   - text: The Lion of Chaeronea monument marks the mass grave believed to hold the Theban Sacred Band.

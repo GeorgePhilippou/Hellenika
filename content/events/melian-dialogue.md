@@ -18,6 +18,7 @@ claims:
   - text: Thucydides gives a dialogue in which the Athenians say the strong do what they can and the weak accept what they must.
     evidence: literary
     confidence: established
+    cite: Thucydides 5.89
   - text: The Melians refused, appealing to the gods and to the hope of Spartan help.
     evidence: literary
     confidence: established

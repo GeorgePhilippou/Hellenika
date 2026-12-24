@@ -17,6 +17,7 @@ claims:
   - text: In the Iliad, Tlepolemus recalls his father Heracles taking Troy long before the main war, "for the sake of the horses of Laomedon," with just six ships and a small force.
     evidence: literary
     confidence: established
+    cite: Iliad 5.638–642
   - text: Later mythographers supply the fuller cause -- Poseidon and Apollo built Troy's walls for Laomedon, who refused to pay them, so Poseidon sent a sea monster that Laomedon then also refused to reward Heracles for killing.
     evidence: literary
     confidence: legendary

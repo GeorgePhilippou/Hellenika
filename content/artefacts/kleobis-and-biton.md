@@ -16,6 +16,7 @@ claims:
   - text: Herodotus tells how Solon named Kleobis and Biton among the happiest of men.
     evidence: literary
     confidence: established
+    cite: Herodotus 1.31
   - text: Their identification with Kleobis and Biton rather than the Dioscuri is debated.
     evidence: debate
     confidence: debated

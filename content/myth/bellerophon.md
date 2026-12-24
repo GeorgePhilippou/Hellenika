@@ -21,6 +21,7 @@ claims:
   - text: In Iliad Book 6, Glaucus tells how King Proetus sent Bellerophon to Lycia with a sealed message demanding his death.
     evidence: literary
     confidence: established
+    cite: Iliad 6.155–180
   - text: He also defeated the Solymi and the Amazons, and so won the daughter of the Lycian king Iobates.
     evidence: literary
     confidence: established

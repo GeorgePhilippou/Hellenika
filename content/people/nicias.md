@@ -32,6 +32,7 @@ claims:
   - text: Thucydides judged that of all the Greeks of his time Nicias least deserved such a fate.
     evidence: literary
     confidence: established
+    cite: Thucydides 7.86
 relations:
   - id: sicilian-expedition
     rel: commanded at

@@ -16,6 +16,7 @@ claims:
   - text: Herodotus says the Athenians founded a cult of Pan after he appeared to Pheidippides before Marathon.
     evidence: literary
     confidence: established
+    cite: Herodotus 6.105
   - text: The word "panic" derives from the sudden fear Pan was believed to cause.
     evidence: linguistic
     confidence: established

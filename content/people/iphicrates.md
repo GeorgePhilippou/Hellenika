@@ -23,7 +23,7 @@ claims:
   - text: He served the Persian king in an unsuccessful campaign against Egypt in 373 BC and later fought in Thrace.
     evidence: literary
     confidence: strong
-  - text: He was tried for failing at the siege of Samos during the Social War in 356 BC but acquitted.
+  - text: He was tried for failing to give battle at Embata during the Social War in 356 BC but acquitted.
     evidence: literary
     confidence: strong
 relations:

@@ -17,6 +17,7 @@ claims:
   - text: Pegasus was a winged horse born from the blood of Medusa when Perseus cut off her head.
     evidence: literary
     confidence: established
+    cite: Theogony 278–281
   - text: Hesiod makes him the offspring of Poseidon and Medusa.
     evidence: literary
     confidence: established

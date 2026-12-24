@@ -17,6 +17,7 @@ claims:
   - text: Thucydides was an Athenian general exiled after failing to save Amphipolis in 424 BC.
     evidence: literary
     confidence: strong
+    cite: Thucydides 4.104–106; 5.26
   - text: His history breaks off unfinished in 411 BC.
     evidence: literary
     confidence: established

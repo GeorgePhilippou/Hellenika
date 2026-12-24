@@ -13,6 +13,7 @@ claims:
   - text: Hesiod begins his cosmogony with Chaos as the first named condition or being.
     evidence: literary
     confidence: established
+    cite: Theogony 116–122
   - text: In early Greek usage Chaos denotes a gap or yawning space rather than random disorder.
     evidence: linguistic
     confidence: established

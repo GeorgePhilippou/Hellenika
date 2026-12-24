@@ -13,6 +13,7 @@ claims:
   - text: In Hesiod's Theogony the Titans are the twelve children of Gaia and Uranus.
     evidence: literary
     confidence: established
+    cite: Theogony 133–138
   - text: Zeus and the Olympians overthrew the Titans in a ten-year war, the Titanomachy.
     evidence: literary
     confidence: established

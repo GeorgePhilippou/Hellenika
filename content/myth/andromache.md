@@ -20,6 +20,7 @@ claims:
   - text: The farewell between Hector, Andromache and their son in Iliad Book 6 is one of the best-known scenes in Greek poetry.
     evidence: literary
     confidence: established
+    cite: Iliad 6.390–502
   - text: After the fall of Troy, the Greeks threw Astyanax from the walls and gave Andromache to Neoptolemus, son of Achilles.
     evidence: literary
     confidence: strong

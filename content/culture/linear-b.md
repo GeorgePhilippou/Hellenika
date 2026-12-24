@@ -30,7 +30,7 @@ claims:
   - text: Michael Ventris was a professionally trained architect and self-taught amateur, not an academic linguist, when he deciphered the script.
     evidence: literary
     confidence: established
-  - text: The American classicist Alice Kober's pre-war grid analysis of recurring sign patterns supplied essential groundwork that Ventris built directly on.
+  - text: The American classicist Alice Kober's grid analysis of the 1940s of recurring sign patterns supplied essential groundwork that Ventris built directly on.
     evidence: literary
     confidence: strong
 relations:

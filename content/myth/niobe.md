@@ -23,6 +23,7 @@ claims:
   - text: 'In the Iliad Achilles uses her story to comfort Priam: even Niobe ate after burying her children.'
     evidence: literary
     confidence: established
+    cite: Iliad 24.602–617
   - text: A rock formation on Mount Sipylus in Turkey, the 'weeping rock', was identified in antiquity as Niobe turned to stone.
     evidence: tradition
     confidence: probable

@@ -27,6 +27,7 @@ claims:
   - text: The Segestans were said to have tricked the Athenian envoys by borrowing treasure to display, according to Thucydides.
     evidence: literary
     confidence: probable
+    cite: Thucydides 6.46
 relations:
   - id: sicilian-expedition
     rel: requested

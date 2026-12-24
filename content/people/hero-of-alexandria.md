@@ -16,7 +16,7 @@ claims:
   - text: Hero wrote on pneumatics, automata, mechanics, geometry and surveying in Alexandria in the first century AD.
     evidence: literary
     confidence: established
-  - text: He describes the aeolipian, a steam-powered rotating sphere, in his Pneumatica.
+  - text: He describes the aeolipile, a steam-powered rotating sphere, in his Pneumatica.
     evidence: literary
     confidence: established
   - text: He is dated by a description of a lunar eclipse that fits one visible in Alexandria in AD 62.

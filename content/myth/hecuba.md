@@ -21,6 +21,7 @@ claims:
   - text: In the Iliad she offers a robe to Athena in a procession and begs Hector not to face Achilles.
     evidence: literary
     confidence: established
+    cite: Iliad 6.286–311
   - text: After the fall of Troy she was allotted to Odysseus, and her daughter Polyxena was sacrificed at the tomb of Achilles.
     evidence: literary
     confidence: established

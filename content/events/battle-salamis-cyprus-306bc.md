@@ -25,7 +25,7 @@ claims:
   - text: The battle is treated as marking the start of open, independent Hellenistic kingship.
     evidence: consensus
     confidence: strong
-  - text: Demetrius went on to besiege Rhodes the following year, an operation so costly it gave rise to the phrase "siege of Rhodes" as a byword for a huge, ultimately failed undertaking.
+  - text: Demetrius went on to besiege Rhodes the following year, a huge undertaking that ultimately failed.
     evidence: literary
     confidence: strong
 relations:

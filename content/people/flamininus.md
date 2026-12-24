@@ -14,7 +14,7 @@ coords:
   - 12.5
 region: Rome; campaigned in Greece
 claims:
-  - text: Flamininus, as Roman consul, defeated Philip V of Macedon at Cynoscephalae in 197 BC.
+  - text: Flamininus, as Roman proconsul, defeated Philip V of Macedon at Cynoscephalae in 197 BC.
     evidence: literary
     confidence: established
   - text: He proclaimed the freedom of the Greek cities at the Isthmian Games in 196 BC.

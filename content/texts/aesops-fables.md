@@ -19,6 +19,7 @@ claims:
   - text: Herodotus says Aesop was a slave on Samos in the 6th century BC.
     evidence: literary
     confidence: strong
+    cite: Herodotus 2.134
   - text: The surviving fables come from later collections by writers such as Phaedrus and Babrius.
     evidence: literary
     confidence: established

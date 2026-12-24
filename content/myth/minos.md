@@ -59,7 +59,7 @@ The legendary ruler behind the name "Minoan", whose myth may preserve a Greek me
 Minos, son of Zeus and Europa, ruled Crete from Knossos. He asked Poseidon for a bull to sacrifice; the god sent a magnificent white one, and Minos kept it. Poseidon's punishment was to make Minos' wife Pasiphaë desire the bull, and their child was the Minotaur. Minos had Daedalus build the labyrinth to contain it, and demanded seven youths and seven maidens from Athens every nine years as tribute, until Theseus killed the creature. He later imprisoned Daedalus, pursued him to Sicily, and was killed there in a bath by the daughters of King Cocalus. After death he became one of the three judges of the underworld.
 
 <!-- field: earliestSource -->
-Homer mentions Minos as a king of Knossos who "conversed with Zeus" and as a judge of the dead (Odyssey 11, 19). The Minotaur and the labyrinth are elaborated by later authors; the fullest surviving narrative is in Apollodorus, over a thousand years later.
+Homer mentions Minos as a king of Knossos who "conversed with Zeus" and as a judge of the dead (Odyssey 11, 19). The Minotaur and the labyrinth are elaborated by later authors; the fullest surviving narrative is in Apollodorus, some eight centuries later.
 
 <!-- field: religious -->
 Minos anchored Cretan claims to divine descent and to the antiquity of Cretan law — Greeks credited Crete with the oldest law code, and the Spartans claimed to have derived their own institutions from it.

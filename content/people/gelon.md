@@ -20,6 +20,7 @@ claims:
   - text: Herodotus says he offered to help the Greeks against Xerxes in return for command.
     evidence: literary
     confidence: probable
+    cite: Herodotus 7.158
 relations:
   - id: syracuse
     rel: tyrant of

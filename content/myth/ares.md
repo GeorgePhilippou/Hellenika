@@ -16,6 +16,7 @@ claims:
   - text: In the Iliad Zeus calls Ares the most hateful of the gods to him.
     evidence: literary
     confidence: established
+    cite: Iliad 5.890–891
   - text: Ares had relatively few major temples in Greece compared with other Olympians.
     evidence: archaeological
     confidence: strong

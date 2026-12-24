@@ -22,7 +22,7 @@ claims:
   - text: He died at Argos in 272 BC.
     evidence: literary
     confidence: strong
-  - text: Pyrrhus wrote memoirs and treatises on military tactics that were praised and studied by later commanders, including Hannibal.
+  - text: Pyrrhus wrote memoirs and treatises on military tactics that later writers knew and praised.
     evidence: literary
     confidence: strong
 relations:
@@ -45,7 +45,7 @@ King of Epirus and one of antiquity's finest tacticians, whose costly victories 
 His campaigns were Rome's first encounter with a Hellenistic army, and revealed that Roman manpower could absorb defeats no Greek kingdom could.
 
 <!-- field: body -->
-Pyrrhus was a cousin of Alexander through Olympias, and Hannibal reportedly ranked him among the greatest commanders. Invited by Tarentum to defend Greek Italy against Rome, he won at Heraclea in 280 BC and Asculum in 279, both times with elephants the Romans had never faced.
+Pyrrhus was a kinsman of Alexander through Olympias, and Hannibal reportedly ranked him among the greatest commanders. Invited by Tarentum to defend Greek Italy against Rome, he won at Heraclea in 280 BC and Asculum in 279, both times with elephants the Romans had never faced.
 
 Both wins cost him irreplaceable veterans. Plutarch reports his remark after Asculum that another such victory would ruin him. Rome simply raised more legions.
 

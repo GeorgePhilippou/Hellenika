@@ -16,7 +16,7 @@ claims:
   - text: Athenian forces under Demosthenes and Cleon trapped and forced the surrender of a Spartan garrison on the island of Sphacteria in 425 BC.
     evidence: literary
     confidence: established
-  - text: Around 120 of the surrendering troops were full Spartan citizens (Spartiates), a small fraction of the total Spartan citizen body.
+  - text: Around 120 of the surrendering troops were full Spartan citizens (Spartiates), a significant share of the total Spartan citizen body.
     evidence: literary
     confidence: strong
   - text: It was the first time Spartan hoplites had surrendered in battle rather than fighting to the death.

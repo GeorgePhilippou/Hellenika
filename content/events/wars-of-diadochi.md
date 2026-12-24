@@ -24,7 +24,7 @@ claims:
   - text: The wars produced three principal successor kingdoms.
     evidence: consensus
     confidence: established
-  - text: Antigonus the One-Eyed, the general who came closest to reuniting Alexander's whole empire, was killed at the battle of Ipsus in 301 BC in his eighties, still fighting on foot after his cavalry fled.
+  - text: Antigonus the One-Eyed, the general who came closest to reuniting Alexander's whole empire, was killed at the battle of Ipsus in 301 BC in his eighties, struck down by javelins while still expecting his son Demetrius and the cavalry to return.
     evidence: literary
     confidence: strong
 relations:

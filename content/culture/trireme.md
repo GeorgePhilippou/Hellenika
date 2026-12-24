@@ -52,4 +52,4 @@ The type spread through the Greek and Phoenician world in the later 6th century 
 
 Rowing a trireme took training but not wealth, so the rowers of Athens were mostly its poorer citizens, the *thetes*, along with resident foreigners and some slaves. Ancient writers linked their importance in war to their power in the democratic Assembly.
 
-A full-size reconstruction, the *Olympias*, built by the Hellenic Navy and launched in 1987, showed that such a ship could reach about 9 knots under oar. Its original was lost when Athens' last fleet was destroyed at Aegospotami in 405 BC.
+A full-size reconstruction, the *Olympias*, built by the Hellenic Navy and launched in 1987, showed that such a ship could reach about 9 knots under oar.

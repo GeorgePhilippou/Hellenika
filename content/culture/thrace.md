@@ -18,6 +18,7 @@ claims:
   - text: The Odrysian king Sitalces led a large army against Macedon in 429 BC, according to Thucydides.
     evidence: literary
     confidence: established
+    cite: Thucydides 2.95–101
   - text: Thracians fought as peltasts, light-armed troops, and as mercenaries across the Greek world.
     evidence: literary
     confidence: established

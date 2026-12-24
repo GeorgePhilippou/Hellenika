@@ -18,7 +18,7 @@ claims:
   - text: Minoan art contains extensive bull imagery including bull-leaping scenes.
     evidence: archaeological
     confidence: established
-  - text: No representation of a bull-headed human figure is known from Minoan art.
+  - text: Minoan art has no clear depiction of the Minotaur of Greek myth, though a few sealings show bull-headed hybrids.
     evidence: archaeological
     confidence: strong
   - text: The Greek word labyrinthos may derive from labrys, the double axe.
@@ -69,7 +69,7 @@ The tale served Athenian civic identity above all: it explains the end of subjec
 A frequently proposed reading is that the myth encodes a memory of Athenian subordination to Bronze Age Crete, with the bull representing Minoan power. Alternatively it may derive from bull-leaping ritual observed or reported by mainlanders. Both are plausible reconstructions and neither is testable.
 
 <!-- field: archaeology -->
-Knossos genuinely is a complex of interconnecting rooms, and the double axe (*labrys*) is carved throughout it, which may lie behind the word *labyrinthos*. Minoan art is saturated with bulls: leaping frescoes, rhyta shaped as bull heads, horns of consecration. But no maze exists at Knossos, no chamber suggests confinement of anything, and no depiction of a bull-headed man has ever been found in Minoan art. The monster is Greek, not Minoan.
+Knossos genuinely is a complex of interconnecting rooms, and the double axe (*labrys*) is carved throughout it, which may lie behind the word *labyrinthos*. Minoan art is saturated with bulls: leaping frescoes, rhyta shaped as bull heads, horns of consecration. But no maze exists at Knossos, no chamber suggests confinement of anything, and although a few Minoan sealings show bull-headed hybrids, nothing clearly depicts the Minotaur of the myth. The monster is Greek, not Minoan.
 
 <!-- field: laterInterpretation -->
 The labyrinth becomes a Christian symbol of the path to salvation and is laid into cathedral floors, notably at Chartres. Borges retells the story from the Minotaur's side in "The House of Asterion", where the creature is lonely and waits gratefully for its killer. Picasso used the Minotaur repeatedly as a self-figure.

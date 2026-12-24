@@ -19,6 +19,7 @@ claims:
   - text: Thucydides describes it as the largest battle fought among Greek states in a very long time.
     evidence: literary
     confidence: strong
+    cite: Thucydides 5.74
   - text: The victory restored Spartan military confidence after the humiliation of Sphacteria.
     evidence: consensus
     confidence: probable

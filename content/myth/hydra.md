@@ -24,10 +24,11 @@ claims:
   - text: Hesiod makes the Hydra an offspring of Typhon and Echidna, raised by Hera to test Heracles.
     evidence: literary
     confidence: established
+    cite: Theogony 313–318
   - text: Heracles dipped his arrows in the Hydra's poison, which killed the centaur Nessus and, by accident, Chiron.
     evidence: literary
     confidence: strong
-  - text: Excavations at Lerna show that an Early Bronze Age ritual centre stood by the springs.
+  - text: Excavations at Lerna have uncovered an important Early Bronze Age settlement near the springs.
     evidence: archaeological
     confidence: established
 relations:

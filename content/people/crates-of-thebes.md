@@ -26,7 +26,7 @@ claims:
   - text: Zeno of Citium was his pupil before founding the Stoa.
     evidence: literary
     confidence: strong
-  - text: He wrote philosophical verse, parodying Homer, and letters; only scraps survive.
+  - text: He wrote philosophical verse, parodying Homer; only scraps survive, and the letters under his name are later compositions.
     evidence: literary
     confidence: established
 relations:

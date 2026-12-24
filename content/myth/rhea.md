@@ -17,6 +17,7 @@ claims:
   - text: Hesiod makes Rhea a Titan daughter of Gaia and Uranus and the mother of six central Olympian siblings.
     evidence: literary
     confidence: established
+    cite: Theogony 453–458
   - text: Rhea saves Zeus by substituting a wrapped stone for the infant.
     evidence: literary
     confidence: established

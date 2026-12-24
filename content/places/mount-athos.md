@@ -43,7 +43,7 @@ The mountainous peninsula in northern Greece that has been the centre of Orthodo
 A living survival of Byzantium, whose monasteries preserve Byzantine art, liturgy and manuscripts.
 
 <!-- field: body -->
-Mount Athos is the easternmost of the three peninsulas of Chalcidice in northern Greece, ending in a marble peak over 2,000 metres high. In antiquity Xerxes cut a canal across its neck in 480 BC to spare his fleet the dangerous voyage round it. Hermits lived there from at least the 9th century.
+Mount Athos is the easternmost of the three peninsulas of Chalcidice in northern Greece, ending in a marble peak over 2,000 metres high. In antiquity Xerxes had a canal dug across its neck before his invasion of 480 BC to spare his fleet the dangerous voyage round it. Hermits lived there from at least the 9th century.
 
 In 963 the monk Athanasios, with the support of his friend the general and future emperor Nikephoros II Phokas, founded the Great Lavra, the first large organised monastery. Others followed, founded by Byzantine emperors and later by Georgian, Serbian, Russian and Bulgarian rulers, making Athos a centre for the whole Orthodox world. Imperial charters gave it self-government; by tradition, women and even female animals are barred.
 

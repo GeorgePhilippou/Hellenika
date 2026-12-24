@@ -16,7 +16,7 @@ claims:
   - text: The Nike was found on Samothrace in 1863 and reassembled from many fragments.
     evidence: archaeological
     confidence: established
-  - text: She stands on a marble ship's prow that was set in a water basin.
+  - text: She stands on a marble ship's prow.
     evidence: archaeological
     confidence: strong
   - text: A matching right hand was identified in 1950.
@@ -57,7 +57,7 @@ The most dramatic surviving Greek sculpture of movement, and one of the most fam
 <!-- field: body -->
 A marble statue of Nike, goddess of victory, 2.4 m tall, set on the prow of a marble warship, made around 200–190 BC. The French consul Charles Champoiseau found it in fragments in 1863 at the Sanctuary of the Great Gods on Samothrace, in the northern Aegean. It is now in the Louvre, Paris.
 
-Nike lands on the ship's prow, wings swept back, her robe pressed against her body by the wind and streaming out behind her. The sculptor renders thin, wet-looking cloth clinging to the legs and torso with extraordinary skill. The figure turns as it lands, so its appearance changes as the viewer moves around it. The monument stood in a fountain basin above the sanctuary's theatre, so the prow seemed to sail through water.
+Nike lands on the ship's prow, wings swept back, her robe pressed against her body by the wind and streaming out behind her. The sculptor renders thin, wet-looking cloth clinging to the legs and torso with extraordinary skill. The figure turns as it lands, so its appearance changes as the viewer moves around it. The monument stood above the sanctuary's theatre. It has often been reconstructed in a fountain basin, so that the prow seemed to sail through water, though recent study doubts this.
 
 The head and arms are lost. A right hand found on Samothrace in 1950 shows the hand was open, raised in greeting rather than holding a trumpet or wreath. The monument probably celebrated a naval victory, perhaps by Rhodes, but which one is uncertain.
 

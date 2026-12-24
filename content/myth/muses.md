@@ -13,6 +13,7 @@ claims:
   - text: Hesiod names nine Muses, daughters of Zeus and Mnemosyne (Memory).
     evidence: literary
     confidence: established
+    cite: Theogony 75–79
   - text: Homer begins both the Iliad and the Odyssey by invoking the Muse.
     evidence: literary
     confidence: established

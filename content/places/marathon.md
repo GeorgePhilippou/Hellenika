@@ -22,6 +22,7 @@ claims:
   - text: Herodotus describes Pheidippides running to Sparta, not to Athens.
     evidence: literary
     confidence: established
+    cite: Herodotus 6.105–106
   - text: The story of a runner dying after announcing victory at Athens is a later tradition.
     evidence: consensus
     confidence: strong
@@ -58,7 +59,7 @@ Marathon is a coastal plain in north-east Attica, about 40 km from Athens, where
 
 The *Soros*, a 9 m mound on the plain, covers the cremated Athenian dead. Excavation confirmed ash, burnt bone and vases of the right date — an unusual honour, since Athenians were normally buried in the state cemetery.
 
-The Athenians ran the last stretch into the Persian archers to cross the killing zone quickly, then held the wings while the deliberately thinned centre gave ground, enveloping the Persians. Herodotus gives 6,400 Persian dead to 192 Athenian.
+The Athenians advanced at a run, probably to cross the range of the Persian archers quickly, then held the wings while the deliberately thinned centre gave ground, enveloping the Persians. Herodotus gives 6,400 Persian dead to 192 Athenian.
 
 The modern marathon commemorates a run from here to Athens announcing the victory. Herodotus tells no such story — his runner, Pheidippides, ran to Sparta for help, about 240 km, which is far more remarkable and is now itself a race, the Spartathlon.
 

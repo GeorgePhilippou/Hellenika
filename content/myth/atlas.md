@@ -20,6 +20,7 @@ claims:
   - text: Hesiod places him at the western edge of the world, near the Hesperides.
     evidence: literary
     confidence: established
+    cite: Theogony 517–520
   - text: His daughters included the Pleiades, the Hesperides and, in the Odyssey, Calypso.
     evidence: literary
     confidence: established

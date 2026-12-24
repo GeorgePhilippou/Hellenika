@@ -59,4 +59,4 @@ Parnassus is a high limestone massif in central Greece, reaching about 2,457 met
 
 The mountain was shared between gods. Apollo and the Muses were associated with its upper slopes and with poetic inspiration; in winter, Dionysus was honoured there by women known as Thyiades who climbed to the mountain for night-time rites. The Corycian Cave, high above Delphi, was sacred to Pan and the nymphs, and excavations there have recovered large numbers of knucklebones, lamps and other offerings.
 
-In myth Deucalion's ark came to rest on Parnassus after the flood. In later Europe the name became a metaphor for the world of poets: the Parnassian poets of nineteenth-century France took their name from it.
+In myth Deucalion's chest came to rest on Parnassus after the flood. In later Europe the name became a metaphor for the world of poets: the Parnassian poets of nineteenth-century France took their name from it.

@@ -20,6 +20,7 @@ claims:
   - text: The Iliad calls him the most beautiful of mortals.
     evidence: literary
     confidence: established
+    cite: Iliad 20.232–235
   - text: Zeus gave Ganymede's father immortal horses in compensation.
     evidence: literary
     confidence: established

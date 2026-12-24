@@ -19,7 +19,7 @@ stops:
   - id: palace-destructions-1200
     note: Then, within a generation, every Mycenaean palace is destroyed or abandoned. Writing stops. Monumental building stops.
   - id: ugarit-destruction
-    note: At Ugarit, the last letters were still in the kiln when the city fell. The king writes that his fleet is away and the country is undefended.
+    note: At Ugarit, the last letters describe the attack. The king writes that his fleet is away and the country is undefended.
   - id: sea-peoples-invasion
     note: Egypt records coalitions attacking by land and sea, travelling with families in ox-carts. Not a raid — a migration.
   - id: bronze-age-collapse

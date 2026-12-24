@@ -20,6 +20,7 @@ claims:
   - text: In 424 BC he led a Spartan army to the northern Aegean and captured Amphipolis with unusual speed.
     evidence: literary
     confidence: established
+    cite: Thucydides 4.104–106
   - text: The expedition included 700 helots armed as hoplites and 1,000 Peloponnesian mercenaries.
     evidence: literary
     confidence: strong

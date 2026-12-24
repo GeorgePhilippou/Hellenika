@@ -53,4 +53,4 @@ The Tyrians burned his siege towers with a fireship, dropped rocks to foul the a
 
 When the wall was breached the city was sacked: sources report 8,000 killed and 30,000 sold into slavery. The mole silted up and permanently joined Tyre to the mainland — a geographic change still visible on any map.
 
-Beyond the killing and enslavement, ancient sources add a further, deliberately public punishment: several thousand surviving Tyrian men of military age were reportedly crucified along the coastline in view of the sea, a severity that other Phoenician and Levantine cities weighing whether to resist Alexander's advance could hardly fail to take note of.
+Beyond the killing and enslavement, ancient sources add a further, deliberately public punishment: about 2,000 surviving Tyrian men of military age were reportedly crucified along the coastline in view of the sea, a severity that other Phoenician and Levantine cities weighing whether to resist Alexander's advance could hardly fail to take note of.

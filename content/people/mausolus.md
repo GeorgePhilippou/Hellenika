@@ -17,7 +17,7 @@ claims:
   - text: He moved the Carian capital from inland Mylasa to the coastal city of Halicarnassus.
     evidence: literary
     confidence: established
-  - text: He supported the rebellion of Rhodes, Cos, Chios and Byzantium from Athens in 357 BC, and then to dominate them.
+  - text: He supported the rebellion of Rhodes, Cos, Chios and Byzantium from Athens in 357 BC, and then dominated them.
     evidence: literary
     confidence: strong
   - text: His tomb, the Mausoleum, was built by his sister and wife Artemisia and gave the word 'mausoleum' to many languages.

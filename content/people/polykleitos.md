@@ -55,7 +55,7 @@ Argive bronze sculptor who tried to reduce the perfect human body to a system of
 The Canon made proportion a subject of theory, not only of craft, and shaped how Greek and Roman sculptors built the human figure for centuries.
 
 <!-- field: body -->
-Polykleitos worked in Argos in the second half of the fifth century BC, a generation after Pheidias, and was best known for bronze athletes. Ancient writers ranked him beside Pheidias: Pheidias for gods, Polykleitos for men.
+Polykleitos worked in Argos in the second half of the fifth century BC, as a younger contemporary of Pheidias, and was best known for bronze athletes. Ancient writers ranked him beside Pheidias: Pheidias for gods, Polykleitos for men.
 
 His reputation rested on an idea. He is said to have written a treatise, the Canon, arguing that beauty arises from the exact ratio of each part of the body to every other, and to have made a statue as its demonstration. The book is lost. Galen, writing some six centuries later, reports its claim that beauty lies in the proportion of the parts to one another: finger to finger, the fingers to the palm and wrist, the wrist to the forearm, and so on up the whole body. Scholars have argued for over a century about whether the Doryphoros, the spear-bearer, is the statue in question, and about whether the ratios can be recovered from the copies. The identification is the usual working assumption, not a proven fact.
 

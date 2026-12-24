@@ -19,6 +19,7 @@ claims:
   - text: Hesiod's Theogony says that Zeus honoured Hecate above all other gods with a share of earth, sea and sky, though she plays little role in myth afterwards.
     evidence: literary
     confidence: established
+    cite: Theogony 411–452
   - text: The sanctuary of Hecate at Lagina near Stratonikeia in Caria was a major cult centre.
     evidence: archaeological
     confidence: established
@@ -61,7 +62,7 @@ The best-known divinity of magic in the Greek world, later feared as the patron 
 In Hesiod, Hecate is the daughter of the Titan Perses and Asteria, honoured by Zeus with a share of earth, sea and sky, and able to grant or withhold success in the assembly, in battle and at sea. In the Homeric Hymn to Demeter she hears Persephone's cries and joins Demeter with torches to seek her, and afterwards is Persephone's attendant in the underworld. She was shown with torches, daggers and snakes, and was accompanied by dogs.
 
 <!-- field: earliestSource -->
-Hesiod's *Theogony*, lines 411–452, praises her extensively. The Homeric Hymn to Demeter and later authors including Apollonius Rhodius connect her with magic. In the *Argonautica*, Medea is her priestess.
+Hesiod's *Theogony*, lines 411–452, praises her extensively. The Homeric Hymn to Demeter gives her a part in the search for Persephone, and later authors including Apollonius Rhodius connect her with magic. In the *Argonautica*, Medea is her priestess.
 
 <!-- field: religious -->
 Shrines were placed at crossroads and house doors, where Hecate-statues with three bodies were set. Monthly offerings of food, 'Hecate's suppers', were left for her at crossroads. Her great sanctuary at Lagina in Caria drew a festival until the Roman period.

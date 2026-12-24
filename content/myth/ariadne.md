@@ -20,6 +20,7 @@ claims:
   - text: The Iliad mentions a dancing floor made for Ariadne at Knossos by Daedalus.
     evidence: literary
     confidence: established
+    cite: Iliad 18.590–592
 relations:
   - id: minos
     rel: daughter of

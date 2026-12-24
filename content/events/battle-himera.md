@@ -62,4 +62,4 @@ The battle followed a stratagem, in Diodorus's account: Gelon intercepted a lett
 
 Greek sources tied the victory to the Persian defeat. Herodotus reports Salamis and Himera as simultaneous; Diodorus puts the battle on the day of Thermopylae. The coincidence may have been invented for the sake of symmetry, and the link reflects a sense that Greeks everywhere were fighting the same enemy. Whether there was any concerted plan between the two theatres is doubtful, and Carthage's expedition probably had its own local aims.
 
-The site is still yielding evidence. Mass graves near Himera, excavated in recent years, held the bodies of soldiers who died there, many with battle wounds. The defeat also ended the Carthaginian ambition of conquering Sicily for a generation.
+The site is still yielding evidence. Mass graves near Himera, excavated in recent years, held the bodies of soldiers who died there, many with battle wounds. The defeat also ended the Carthaginian ambition of conquering Sicily for some seventy years.

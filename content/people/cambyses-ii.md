@@ -24,6 +24,7 @@ claims:
   - text: Greek sources, chiefly Herodotus, portray him as impious and mentally unstable, including a claim that he killed the sacred Apis bull.
     evidence: literary
     confidence: debated
+    cite: Herodotus 3.27–29
   - text: The hostile ancient tradition about Cambyses likely originates with Egyptian priestly circles resentful of his cuts to temple revenues.
     evidence: debate
     confidence: probable

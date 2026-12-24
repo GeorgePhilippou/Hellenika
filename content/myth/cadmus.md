@@ -23,6 +23,7 @@ claims:
   - text: Herodotus says that he saw inscriptions in 'Cadmean letters' at the temple of Apollo at Thebes.
     evidence: literary
     confidence: established
+    cite: Herodotus 5.59
   - text: The Greek alphabet was in reality adapted from a Phoenician script in the eighth century BC, in agreement with the tradition of a Phoenician origin.
     evidence: epigraphic
     confidence: established

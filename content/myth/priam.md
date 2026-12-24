@@ -17,6 +17,7 @@ claims:
   - text: In Iliad Book 24 Priam goes to Achilles' tent to ransom Hector's body.
     evidence: literary
     confidence: established
+    cite: Iliad 24.471–691
   - text: The gold hoard Schliemann named "Priam's Treasure" is about a thousand years older than any Trojan War.
     evidence: archaeological
     confidence: established

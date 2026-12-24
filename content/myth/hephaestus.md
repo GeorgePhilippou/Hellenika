@@ -21,6 +21,7 @@ claims:
   - text: The Iliad describes him forging the shield of Achilles.
     evidence: literary
     confidence: established
+    cite: Iliad 18.478–608
   - text: Greek traditions disagree over whether Hera bore him alone or Zeus was his father.
     evidence: literary
     confidence: established

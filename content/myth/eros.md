@@ -13,6 +13,7 @@ claims:
   - text: In Hesiod's Theogony, Eros is one of the first beings to emerge after Chaos.
     evidence: literary
     confidence: established
+    cite: Theogony 120–122
   - text: Later tradition made Eros the son of Aphrodite, a winged youth or child with a bow.
     evidence: literary
     confidence: established

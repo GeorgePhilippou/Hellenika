@@ -51,7 +51,7 @@ A striding god caught mid-throw, one of the very few large Greek bronzes to surv
 Alongside the Riace Bronzes, it is direct physical evidence for what Classical Greek bronze casting actually looked like, rather than what marble copyists later approximated -- and its identity is still argued over precisely because the one detail that would settle it, the object once held in the missing hand, never surfaced.
 
 <!-- field: body -->
-Sponge divers found the first fragments off Cape Artemision in 1926; further pieces, including the head and torso, came up only in 1928, meaning the statue was assembled from a delayed, two-stage recovery of the same wreck. It shows a bearded god at the height of a throw, weight fully back on the right leg, left arm extended for aim, right arm cocked behind the shoulder -- a pose of total, coiled control rather than strain.
+Sponge divers found the first fragments off Cape Artemision in 1926; further pieces, including the head and torso, came up only in 1928, meaning the statue was assembled from a delayed, two-stage recovery of the same wreck. It shows a bearded god at the height of a throw, legs braced wide apart, left arm extended for aim, right arm cocked behind the shoulder -- a pose of total, coiled control rather than strain.
 
 Whatever he once held in his right hand is gone, and with it the surest way to name him. A thunderbolt would make him Zeus; a trident would make him Poseidon. Both readings have serious defenders, and the debate itself is a useful reminder of how much meaning in Greek sculpture depended on now-missing attributes rather than the pose alone.
 

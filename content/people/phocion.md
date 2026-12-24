@@ -55,4 +55,4 @@ Phocion was born about 402 BC and studied with Plato and Xenocrates. He first ma
 
 Plutarch gives him as an example of honesty. He lived simply, turned down gifts from Alexander, and wore the same plain cloak. He opposed Demosthenes, arguing that Athens could not beat Macedon and should avoid pointless confrontation. After Chaeronea in 338 BC he accepted terms from Philip, and later again from Antipater after the Lamian War.
 
-In 318 BC Athens' democracy was restored and, with the Macedonian regent Polyperchon, he was put on trial for treason. He was condemned and drank hemlock, reportedly asking his son to forgive the Athenians. A few years later the Athenians regretted the sentence and put up a bronze statue in his honour.
+In 318 BC Athens' democracy was restored and, Phocion, who had sought refuge with the Macedonian regent Polyperchon, was sent back to Athens and put on trial for treason. He was condemned and drank hemlock, reportedly asking his son to forgive the Athenians. A few years later the Athenians regretted the sentence and put up a bronze statue in his honour.

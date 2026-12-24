@@ -22,7 +22,7 @@ claims:
   - text: The site was fortified during the Peloponnesian War.
     evidence: literary
     confidence: strong
-  - text: In mythology, Sounion is the cliff from which Aegeus was said to have thrown himself, believing his son Theseus had died on Crete.
+  - text: In a popular version of the myth, Sounion is the cliff from which Aegeus was said to have thrown himself, believing his son Theseus had died on Crete.
     evidence: literary
     confidence: established
 relations:
@@ -52,10 +52,10 @@ A strategic lookout and a statement of Athenian naval identity, placed where it 
 <!-- field: body -->
 Cape Sounion is the southern tip of Attica, where a temple of Poseidon overlooks the sea route into Athens.
 
-Built around 444 BC on the site of an earlier temple destroyed by the Persians, the Doric temple stands 60 m above the sea. Its columns were cut with only sixteen flutes instead of the usual twenty, reducing the surface exposed to salt spray.
+Built around 444 BC on the site of an earlier temple destroyed by the Persians, the Doric temple stands 60 m above the sea. Its columns were cut with only sixteen flutes instead of the usual twenty, perhaps to help them withstand the sea air.
 
 Sounion also guarded the sea route to the Laurion silver mines that funded the Athenian fleet, and was fortified during the Peloponnesian War.
 
 One column bears the carved name of Lord Byron. He was neither the first nor last to do it, and the graffiti is now itself protected.
 
-The headland's dramatic position over the sea also anchors one of Athens's most enduring myths: it was here, tradition held, that King Aegeus watched for his son Theseus's ship returning from Crete, and seeing black sails rather than the agreed white ones signalling victory over the Minotaur, threw himself into the sea in grief — giving the Aegean its name, according to the story, from this single desperate act at the very spot where the temple would later stand.
+The headland's dramatic position over the sea also anchors one of Athens's most enduring myths: it was here, in a popular version of the story, that King Aegeus watched for his son Theseus's ship returning from Crete, and seeing black sails rather than the agreed white ones signalling victory over the Minotaur, threw himself into the sea in grief — giving the Aegean its name, according to the story, from this single desperate act at the very spot where the temple would later stand. Ancient writers such as Pausanias, however, have him fall from the Acropolis.

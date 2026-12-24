@@ -25,7 +25,7 @@ claims:
   - text: Philip II met Olympias at the sanctuary.
     evidence: tradition
     confidence: debated
-  - text: The sanctuary's rotunda, dedicated by Arsinoe II of Egypt, is the largest surviving circular building of the Greek world.
+  - text: The sanctuary's rotunda, dedicated by Arsinoe II of Egypt, is the largest known circular building of the Greek world.
     evidence: archaeological
     confidence: established
 relations:

@@ -27,6 +27,7 @@ claims:
   - text: The annual funeral oration for the Athenian war dead was delivered here, according to Thucydides.
     evidence: literary
     confidence: strong
+    cite: Thucydides 2.34
 relations:
   - id: athens
     rel: outside the walls of

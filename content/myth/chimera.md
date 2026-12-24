@@ -18,6 +18,7 @@ claims:
   - text: The Chimera was a fire-breathing hybrid with a lion's front, a goat's middle and a serpent's tail, according to the Iliad.
     evidence: literary
     confidence: established
+    cite: Iliad 6.179–182
   - text: Bellerophon killed it with the help of Pegasus.
     evidence: literary
     confidence: established

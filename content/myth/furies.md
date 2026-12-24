@@ -23,6 +23,7 @@ claims:
   - text: Hesiod says they were born from drops of blood when Cronus cut off Uranus' genitals.
     evidence: literary
     confidence: established
+    cite: Theogony 183–185
   - text: The later names Alecto, Megaera and Tisiphone were given to them.
     evidence: literary
     confidence: established

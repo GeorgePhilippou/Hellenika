@@ -58,7 +58,7 @@ Achaean colony in southern Italy, famed for its athletes and doctors, and home t
 Croton shows the intellectual and athletic weight of the western Greeks, and it is the setting for the earliest well-attested Pythagorean society.
 
 <!-- field: body -->
-Croton was founded on the Ionian coast of Calabria, traditionally about 710 BC, by settlers from Achaea in the northern Peloponnese. Strabo preserves the foundation story: Myscellus was told by Delphi to go where he found rain in fine weather, and was surprised when a woman he loved wept beside him. Its neighbour Sybaris, also Achaean and larger, dominated the coast at first.
+Croton was founded on the Ionian coast of Calabria, traditionally about 710 BC, by settlers from Achaea in the northern Peloponnese. Strabo preserves a foundation story: Myscellus, directed by Delphi to Croton, thought the site of Sybaris better, until the oracle told him to accept the gift he had been given. Its neighbour Sybaris, also Achaean and larger, dominated the coast at first.
 
 By the late sixth century Croton was famous for two things. One was athletics: Crotonians took so many prizes at Olympia that it was said to be the healthiest place in Greece, and Milo, a six-times champion, became a byword for strength. The other was medicine. Democedes of Croton, whom Herodotus describes as the best doctor of his time, cured Darius of a sprain when Egyptian physicians had failed, and stayed at the Persian court as a virtual prisoner until he escaped home.
 

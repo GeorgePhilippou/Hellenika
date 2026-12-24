@@ -20,6 +20,7 @@ claims:
   - text: Thucydides mentions a war between Chalcis and Eretria in which much of the Greek world took sides; its date and nature are unclear.
     evidence: literary
     confidence: debated
+    cite: Thucydides 1.15
   - text: Eretria sent five ships to support the Ionian Revolt in 498 BC.
     evidence: literary
     confidence: strong

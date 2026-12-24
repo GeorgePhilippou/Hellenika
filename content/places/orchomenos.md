@@ -22,6 +22,7 @@ claims:
   - text: The Iliad names it among the wealthiest cities known to the Greeks.
     evidence: literary
     confidence: established
+    cite: Iliad 9.381
   - text: Orchomenos and Thebes were long-standing regional rivals within Boeotia, a rivalry that persisted from the Bronze Age into the Classical period.
     evidence: literary
     confidence: strong
@@ -56,4 +57,4 @@ The "Treasury of Minyas" is a tholos tomb whose dome approaches the Treasury of 
 
 Orchomenos controlled the Copais basin and the drainage that made it productive, and was probably the power behind Gla. Managing canals, dykes, storage and reclaimed farmland implies organisation far beyond the citadel itself. Homer lists Orchomenos with Egyptian Thebes as a byword for wealth. It remained a significant Boeotian city after the Bronze Age and was later destroyed by its rival Thebes in 364 BC.
 
-That final destruction was not an isolated event but the culmination of a rivalry between the two Boeotian cities that seems to have run continuously from the Bronze Age palace world, when Orchomenos and Thebes each anchored their own sphere of regional power, all the way into the Classical period, when Thebes's rise to dominance within Boeotia finally allowed it to eliminate its old rival for good.
+That final destruction was not an isolated event but the culmination of a long rivalry between the two Boeotian cities, which Greek tradition traced back to the age of heroes and which lasted into the Classical period, when Thebes's rise to dominance within Boeotia finally allowed it to eliminate its old rival for good.

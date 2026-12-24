@@ -19,7 +19,7 @@ claims:
   - text: The Dioscuri were the twin sons of Leda, Castor and Polydeuces (Pollux), whose paternity was assigned to Tyndareus and Zeus.
     evidence: literary
     confidence: established
-  - text: They were brothers of Helen and were particularly honoured in Sparta, where their kings took them to war.
+  - text: They were brothers of Helen and were particularly honoured in Sparta, whose kings took their symbols to war.
     evidence: literary
     confidence: strong
   - text: After Castor was killed, Polydeuces shared his immortality, and the twins spend alternate days on Olympus and in the underworld.

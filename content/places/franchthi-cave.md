@@ -22,7 +22,7 @@ claims:
   - text: Franchthi Cave was used by people, on and off, from about 38,000 BC to about 3000 BC.
     evidence: archaeological
     confidence: strong
-  - text: Obsidian from the island of Melos appears in its levels from around 11,000 BC, the earliest evidence of seafaring in the Aegean.
+  - text: Obsidian from the island of Melos appears in its levels from around 11,000 BC, some of the earliest secure evidence of seafaring in the Aegean.
     evidence: archaeological
     confidence: strong
   - text: The cave records the change from hunting and gathering to farming, which appears there around 7000 BC.
@@ -45,7 +45,7 @@ _order: 99
 A cave on the coast of the Argolid used for over 30,000 years, whose deposits trace the change from hunting to farming in Greece.
 
 <!-- field: significance -->
-The longest sequence of prehistoric occupation in Greece, and the earliest evidence of sea travel in the Aegean.
+The longest sequence of prehistoric occupation in Greece, and some of the earliest secure evidence of sea travel in the Aegean.
 
 <!-- field: body -->
 Franchthi Cave lies on a bay of the southern Argolid, opposite the village of Kilada. It was excavated from 1967 to 1979 by Thomas W. Jacobsen of Indiana University, and its deposits, many metres deep, revealed a history of use stretching from about 38,000 BC, in the Upper Palaeolithic, to the end of the Neolithic around 3000 BC.

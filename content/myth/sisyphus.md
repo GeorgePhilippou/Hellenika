@@ -20,6 +20,7 @@ claims:
   - text: In the Odyssey's underworld scene he is condemned to push a boulder up a hill, which rolls down again each time it reaches the top.
     evidence: literary
     confidence: established
+    cite: Odyssey 11.593–600
   - text: He is said to have cheated death twice, first by chaining Thanatos and then by persuading Persephone to let him return from Hades.
     evidence: literary
     confidence: probable

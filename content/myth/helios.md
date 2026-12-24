@@ -21,6 +21,7 @@ claims:
   - text: In Odyssey Book 12, Odysseus' men eat the cattle of Helios on Thrinacia, and Zeus destroys their ship with a thunderbolt.
     evidence: literary
     confidence: established
+    cite: Odyssey 12.260–419
   - text: Helios was the chief god of Rhodes, which held festivals in his honour and put his head on its coins.
     evidence: numismatic
     confidence: established

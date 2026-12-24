@@ -58,7 +58,7 @@ Fifty biographies pairing a Greek with a Roman, comparing their characters — t
 The main channel through which Renaissance and early modern Europe came to know the great figures of Greece and Rome.
 
 <!-- field: body -->
-A collection of biographies by Plutarch of Chaeronea, a Greek writing under the Roman Empire around AD 100–120. Forty-eight lives survive, most of them in pairs that set a Greek beside a Roman: Theseus and Romulus, Lycurgus and Numa, Alexander and Caesar, Demosthenes and Cicero. Many pairs end with a short comparison.
+A collection of biographies by Plutarch of Chaeronea, a Greek writing under the Roman Empire around AD 100–120. Some fifty lives survive, most of them in pairs that set a Greek beside a Roman: Theseus and Romulus, Lycurgus and Numa, Alexander and Caesar, Demosthenes and Cicero. Many pairs end with a short comparison.
 
 Plutarch's aim is moral, not historical. He wants readers to measure their own conduct against these examples of virtue and vice, and chooses anecdotes that reveal character. The pairing also made a point to his own time: Greek history could stand as an equal beside Rome's.
 

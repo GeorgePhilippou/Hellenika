@@ -20,6 +20,7 @@ claims:
   - text: An earlier temple was destroyed by fire in 548 BC and rebuilt in the late sixth century BC, a project Herodotus says the Athenian Alcmaeonid family helped finance.
     evidence: literary
     confidence: strong
+    cite: Herodotus 2.180; 5.62
   - text: That temple was wrecked in 373 BC by an earthquake and replaced by the Doric temple whose foundations survive, built between about 366 and 329 BC.
     evidence: archaeological
     confidence: strong

@@ -15,6 +15,7 @@ claims:
   - text: Hesiod presents Gaia as one of the first beings to emerge after Chaos.
     evidence: literary
     confidence: established
+    cite: Theogony 116–117
   - text: Gaia gives birth to Uranus and later produces the Titans with him.
     evidence: literary
     confidence: established

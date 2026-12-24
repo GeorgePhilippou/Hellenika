@@ -55,7 +55,7 @@ Tiryns is a Mycenaean citadel in the Argolid near Nafplio, at its height around 
 
 Tiryns sits on a low limestone outcrop near the sea. Its walls reach 8 m thick, containing corbelled galleries with pointed vaults built of dry-laid blocks — no mortar, no arch, held by weight alone.
 
-A syrinx passage leads outside the walls to underground cisterns, matching the arrangement at Mycenae and Athens, and built in the same late phase. Three sites independently investing in secure water at the same moment is one of the strongest lines of evidence that the Mycenaean palaces saw the collapse coming.
+A syrinx passage leads outside the walls to underground cisterns, much like the arrangements at Mycenae and Athens, and built in the same late phase. Three sites independently investing in secure water at the same moment is one of the strongest lines of evidence that the Mycenaean palaces saw the collapse coming.
 
 The megaron has a circular hearth and four columns, the plan that became the Greek temple.
 

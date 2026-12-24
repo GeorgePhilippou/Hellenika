@@ -28,6 +28,7 @@ claims:
   - text: A savage civil war divided the city in 427 BC, which Thucydides describes as an example of how war corrupts a society.
     evidence: literary
     confidence: established
+    cite: Thucydides 3.82–83
   - text: A pediment of about 580 BC from the temple of Artemis shows a large Gorgon flanked by beasts.
     evidence: archaeological
     confidence: established

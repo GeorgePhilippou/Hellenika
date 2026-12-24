@@ -45,6 +45,6 @@ From around 11,000 BC, obsidian — volcanic glass used for sharp blades — was
 
 Obsidian from Melos was found in the Franchthi Cave in the Argolid in layers dating to around 11,000 BC. Melos is an island and was never connected to the mainland, so someone crossed open water to get it — the earliest hard evidence for sea travel anywhere in the Mediterranean.
 
-Obsidian gives a cutting edge sharper than surgical steel and can be chemically fingerprinted to its source volcano, so its distribution maps ancient exchange with unusual precision. A distribution map cannot tell us whether specialist sailors, direct visitors or repeated hand-to-hand exchanges carried each piece. Melian obsidian nevertheless turns up across the Aegean for eight thousand years.
+Obsidian gives a cutting edge that can be finer than a steel scalpel's and can be chemically fingerprinted to its source volcano, so its distribution maps ancient exchange with unusual precision. A distribution map cannot tell us whether specialist sailors, direct visitors or repeated hand-to-hand exchanges carried each piece. Melian obsidian nevertheless turns up across the Aegean for eight thousand years.
 
 Sites receiving Melian obsidian also frequently show other non-local materials moving alongside it, from particular pottery styles to marble and metals, suggesting that obsidian exchange was rarely an isolated, single-purpose activity but rather one strand within broader, sustained networks of contact linking Aegean communities across a very long span of prehistory.

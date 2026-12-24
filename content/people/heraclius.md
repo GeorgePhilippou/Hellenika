@@ -14,7 +14,7 @@ claims:
   - text: Heraclius ruled from 610 to 641 and defeated Persia in 627–628 after a long war.
     evidence: literary
     confidence: established
-  - text: In his reign Arab armies conquered Syria, Palestine and Egypt, beginning with the battle of the Yarmuk in 636.
+  - text: In his reign Arab armies conquered Syria, Palestine and Egypt, with a decisive victory at the Yarmuk in 636.
     evidence: literary
     confidence: established
   - text: Greek replaced Latin as the language of government, and the emperors took the Greek title basileus.

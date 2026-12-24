@@ -50,7 +50,7 @@ A pair of gold cups showing bulls being captured — one violently, one gently �
 Masterpieces of Aegean goldwork, showing how closely Minoan art and Mycenaean wealth were entangled by 1500 BC.
 
 <!-- field: body -->
-A pair of gold cups, each about 8 cm high, made around 1500–1450 BC. They were found in 1889 by Christos Tsountas in an unlooted pit inside a tholos (beehive) tomb at Vapheio, near Sparta, and are now in the National Archaeological Museum, Athens.
+A pair of gold cups, each about 8 cm high, made around 1500–1450 BC. They were found in 1888 by Christos Tsountas in an unlooted pit inside a tholos (beehive) tomb at Vapheio, near Sparta, and are now in the National Archaeological Museum, Athens.
 
 Each cup was hammered in relief (repoussé) from a single gold sheet and fitted with a smooth inner lining. Their scenes form a deliberate pair. On one, a bull charges into a net while another tosses two hunters into the air — capture by force. On the other, a bull is lured with a decoy cow and led away with a rope tied to its leg, while others graze — capture by cunning.
 

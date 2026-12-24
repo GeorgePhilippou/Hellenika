@@ -22,6 +22,7 @@ claims:
   - text: Hesiod calls her a daughter of Night and a plague to mortals.
     evidence: literary
     confidence: established
+    cite: Theogony 223–224
   - text: Her most important sanctuary was at Rhamnous in northern Attica, where a cult statue was made around 430 BC; Pausanias gives it to Pheidias but other writers name his pupil Agorakritos.
     evidence: archaeological
     confidence: strong

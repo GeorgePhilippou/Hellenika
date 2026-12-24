@@ -15,6 +15,7 @@ claims:
   - text: Hesiod makes Uranus the child and consort of Gaia.
     evidence: literary
     confidence: established
+    cite: Theogony 126–128
   - text: Uranus fathers the Titans, Cyclopes and Hundred-Handers with Gaia.
     evidence: literary
     confidence: established

@@ -27,7 +27,7 @@ claims:
   - text: After Dionysus descended to Hades and brought her up, she was renamed Thyone and made immortal.
     evidence: literary
     confidence: strong
-  - text: Hesiod, Pindar and Euripides' Bacchae all refer to her death.
+  - text: Pindar and Euripides' Bacchae all refer to her death.
     evidence: literary
     confidence: established
 relations:

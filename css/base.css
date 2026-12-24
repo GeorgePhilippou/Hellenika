@@ -192,3 +192,4 @@ hr {
 }
 
 :root[data-theme="dark"] .skip-link { color: #14110e; }
+#main:focus { outline: none; }

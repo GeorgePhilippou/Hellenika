@@ -47,7 +47,7 @@ _order: 104
 The colossal temple of Zeus in Athens, begun around 520 BC and finished by Hadrian in AD 131/2.
 
 <!-- field: significance -->
-One of the largest temples of the ancient world, whose six-century construction spans the whole history of Athens from tyranny to Roman empire.
+One of the largest temples of the ancient world, whose construction, spread over some 650 years, spans the whole history of Athens from tyranny to Roman empire.
 
 <!-- field: body -->
 The temple stands south-east of the Acropolis, on the site of an older sanctuary of Zeus. Around 520 BC the sons of the tyrant Peisistratus began a vast limestone temple, meant to rival the great temples of Samos and Ephesus. When the tyranny fell in 510 BC the work was abandoned, and later Athenians saw the unfinished foundations as a monument to tyrants' arrogance.

@@ -28,6 +28,7 @@ claims:
   - text: Herodotus says a Persian army sent by Cambyses to destroy the oracle vanished in the desert.
     evidence: literary
     confidence: debated
+    cite: Herodotus 3.26
 relations:
   - id: zeus
     rel: identified with Amun of

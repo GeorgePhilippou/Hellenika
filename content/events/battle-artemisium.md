@@ -31,6 +31,7 @@ claims:
   - text: Herodotus gives the Persian fleet as 1,207 ships; the figure is generally regarded as inflated.
     evidence: literary
     confidence: debated
+    cite: Herodotus 7.89
 relations:
   - id: battle-thermopylae
     rel: coincided with

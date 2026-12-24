@@ -71,4 +71,4 @@ To answer it, Socrates designs an ideal city, on the idea that justice will be e
 
 The dialogue also contains Plato's theory of Forms and the Allegory of the Cave, in which prisoners mistake shadows on a wall for reality until one is led out into the sunlight. Whether the ideal city is a serious political programme or a thought experiment is debated; critics such as Karl Popper read it as a blueprint for authoritarian rule.
 
-Its oldest surviving copy is a 9th-century Byzantine manuscript in Paris.
+Its oldest surviving complete copy is in a 9th-century Byzantine manuscript in Paris.

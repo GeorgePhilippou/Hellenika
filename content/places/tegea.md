@@ -20,6 +20,7 @@ claims:
   - text: After long wars, Sparta made Tegea an ally in about 550 BC, according to Herodotus, partly after finding bones said to be those of Orestes.
     evidence: literary
     confidence: probable
+    cite: Herodotus 1.67–68
   - text: The temple of Athena Alea was rebuilt in the fourth century BC, with sculpture by Scopas.
     evidence: literary
     confidence: strong

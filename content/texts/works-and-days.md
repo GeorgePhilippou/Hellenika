@@ -19,6 +19,7 @@ claims:
   - text: Works and Days is addressed to Hesiod's brother in an inheritance dispute.
     evidence: literary
     confidence: strong
+    cite: Works and Days 27–41
   - text: It contains detailed practical instruction on farming and craft.
     evidence: literary
     confidence: established

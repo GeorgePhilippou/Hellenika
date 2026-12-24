@@ -45,7 +45,7 @@ _order: 80
 ---
 
 <!-- field: summary -->
-A Neolithic village of circular stone houses, among the best-preserved prehistoric settlements anywhere in the eastern Mediterranean -- and, at up to nine thousand years old, far older than anything else this site maps.
+A Neolithic village of circular stone houses, among the best-preserved prehistoric settlements anywhere in the eastern Mediterranean, occupied from about nine thousand years ago.
 
 <!-- field: significance -->
 Its scale and preservation make it one of the most important sources anywhere for how people in the eastern Mediterranean lived before farming societies had cities, writing or metal tools.
@@ -57,4 +57,4 @@ The dead were typically buried beneath the floors of the houses they had lived i
 
 Only a portion of the roughly 3-hectare site has been excavated. The remainder survives as an intact archaeological reserve, and the settlement's precise chronology -- whether occupation was continuous across its multi-millennium history or interrupted and resumed -- remains a subject of ongoing study. Choirokoitia was inscribed as a UNESCO World Heritage Site in 1998.
 
-Its dates fall entirely before 3200 BC, the earliest year this site's timeline and maps track, so Choirokoitia does not appear as a marker on them -- it predates the Bronze Age world the rest of this dataset covers by millennia.
+Its dates fall long before 3200 BC, where the timeline's year slider begins.

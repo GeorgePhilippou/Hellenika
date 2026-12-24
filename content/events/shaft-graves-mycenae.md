@@ -23,7 +23,7 @@ claims:
   - text: The wealth derives from Mycenaean mercenary service abroad.
     evidence: debate
     confidence: debated
-  - text: A second, later grave circle (Circle B) found nearby contains comparable but somewhat less spectacular burials.
+  - text: A second, earlier grave circle (Circle B) found nearby contains comparable but somewhat less spectacular burials.
     evidence: archaeological
     confidence: established
 relations:

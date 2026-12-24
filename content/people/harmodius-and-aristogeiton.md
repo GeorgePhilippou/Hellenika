@@ -16,6 +16,7 @@ claims:
   - text: Thucydides says their motive was a personal quarrel, not opposition to tyranny.
     evidence: literary
     confidence: established
+    cite: Thucydides 6.54
   - text: A statue group of the pair by Kritios and Nesiotes was set up in the Agora in 477/6 BC.
     evidence: literary
     confidence: strong

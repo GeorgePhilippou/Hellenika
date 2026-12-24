@@ -47,7 +47,7 @@ The western capital of the Seleucid Empire and one of the great cities of the Me
 <!-- field: body -->
 Seleucus I founded Antioch in 300 BC, naming it for his father. Positioned where the Orontes valley meets routes to the Mediterranean and Mesopotamia, it grew to several hundred thousand people.
 
-It was among the first cities anywhere with street lighting at night and a colonnaded main avenue several kilometres long. Its suburb Daphne, with springs and a sanctuary of Apollo, was famous for luxury.
+In Roman times it was famous for street lighting at night and a colonnaded main avenue more than two kilometres long. Its suburb Daphne, with springs and a sanctuary of Apollo, was famous for luxury.
 
 Most of ancient Antioch lies under modern Antakya and deep river silt, so it is far less known archaeologically than its importance warrants. A large number of Roman-era floor mosaics have been recovered.
 

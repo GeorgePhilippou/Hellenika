@@ -27,6 +27,7 @@ claims:
   - text: The city fell to Athens in 430/429 BC after a siege during which the garrison ate human flesh, according to Thucydides.
     evidence: literary
     confidence: probable
+    cite: Thucydides 2.70
   - text: Philip II took Potidaea in 356 BC, and Cassander refounded the city in 316 BC as Cassandreia.
     evidence: literary
     confidence: established

@@ -49,7 +49,7 @@ The founder of scientific astronomy, who discovered the precession of the equino
 Introduced quantitative prediction and trigonometry into astronomy; Ptolemy's Almagest rests almost entirely on his work.
 
 <!-- field: body -->
-By comparing his own measurements of stellar positions with Babylonian records over centuries, Hipparchus detected that the equinoxes shift slowly against the fixed stars — precession, a cycle of about 26,000 years caused by the wobble of Earth's axis. Detecting a drift of roughly one degree per century with pre-telescopic instruments is a remarkable achievement.
+By comparing his own measurements of stellar positions with those of earlier astronomers, Hipparchus detected that the equinoxes shift slowly against the fixed stars — precession, a cycle of about 26,000 years caused by the wobble of Earth's axis. Detecting a drift of roughly one degree per century with pre-telescopic instruments is a remarkable achievement.
 
 He catalogued around 850 stars with positions and brightness, and his magnitude scale — brightest as first magnitude — is still in use. He built the first trigonometric table, a chord table, making astronomy computational.
 

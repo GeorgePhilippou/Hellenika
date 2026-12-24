@@ -29,7 +29,7 @@ claims:
   - text: Ptolemy earned the epithet Soter, "Saviour," from the Rhodians after helping the city withstand a prolonged siege by Demetrius Poliorcetes.
     evidence: literary
     confidence: strong
-  - text: He voluntarily abdicated in favour of his son Ptolemy II before his death, a rare peaceful succession among the successor kingdoms.
+  - text: He made his son Ptolemy II co-ruler before his death, securing a rare peaceful succession among the successor kingdoms.
     evidence: literary
     confidence: strong
 relations:
@@ -62,4 +62,4 @@ After Alexander's death in 323 BC he took Egypt as his province. In 321 BC he se
 
 Ptolemy made Alexandria his capital and founded the Museum and Library, which made the city the centre of Greek learning. He promoted the new god Serapis, combining Greek and Egyptian features, as a cult for both his Greek and Egyptian subjects, while presenting himself to Egyptians as a traditional pharaoh.
 
-He wrote a history of Alexander's campaigns, now lost but used as a main source by Arrian, so much of what is known about Alexander comes through his memory. Unusually among the Successors, he died peacefully, having handed power to his son Ptolemy II in 285 BC.
+He wrote a history of Alexander's campaigns, now lost but used as a main source by Arrian, so much of what is known about Alexander comes through his memory. Unusually among the Successors, he died peacefully, having made his son Ptolemy II co-ruler in 285 BC.

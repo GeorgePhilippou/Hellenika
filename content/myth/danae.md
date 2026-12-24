@@ -18,6 +18,7 @@ claims:
   - text: Danaë was the daughter of Acrisius, king of Argos, who shut her away after an oracle said her son would kill him.
     evidence: literary
     confidence: established
+    cite: Iliad 14.319–320
   - text: Zeus visited her in the form of a shower of gold and fathered Perseus.
     evidence: literary
     confidence: established

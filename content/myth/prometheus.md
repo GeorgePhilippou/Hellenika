@@ -13,6 +13,7 @@ claims:
   - text: Hesiod makes Prometheus responsible for the sacrificial division between gods and humans.
     evidence: literary
     confidence: established
+    cite: Theogony 535–557
   - text: Prometheus steals fire for humanity after Zeus withholds it.
     evidence: literary
     confidence: established

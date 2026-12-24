@@ -57,7 +57,7 @@ _order: 145
 A large Ionian island off the coast of Asia Minor, famous for wine, mastic, a guild claiming descent from Homer, and the 1822 massacre.
 
 <!-- field: significance -->
-A leading Aegean state which remained loyal to Athens until 412 BC, and which suffered one of the worst atrocities of the Greek War of Independence.
+A leading Aegean state which stayed in the Athenian alliance until 412 BC, and which suffered one of the worst atrocities of the Greek War of Independence.
 
 <!-- field: body -->
 Chios lies in the eastern Aegean, a few kilometres from the coast of Asia Minor. It was among the twelve Ionian cities, and an early centre of commerce, producing wine that was widely exported and the aromatic resin called mastic. Chios was also noted for its ships and for being one of the first Greek states to buy slaves from non-Greek lands.

@@ -17,6 +17,7 @@ claims:
   - text: Hesiod describes Cerberus with fifty heads, while later art and literature usually settle on three.
     evidence: literary
     confidence: established
+    cite: Theogony 310–312
   - text: Capturing Cerberus alive is the final labour in the canonical set of Heracles' twelve labours.
     evidence: tradition
     confidence: legendary

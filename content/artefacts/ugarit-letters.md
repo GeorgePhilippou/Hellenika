@@ -16,9 +16,9 @@ claims:
   - text: Ugaritic letters record enemy ships attacking while defensive forces were absent.
     evidence: epigraphic
     confidence: established
-  - text: Some tablets were found in a kiln, apparently never dispatched.
+  - text: Some tablets were long said to have been found unsent in a kiln, but later study questions this.
     evidence: archaeological
-    confidence: strong
+    confidence: debated
   - text: Ugaritic scribes used an early alphabetic cuneiform script.
     evidence: epigraphic
     confidence: established
@@ -47,7 +47,7 @@ _order: 19
 ---
 
 <!-- field: summary -->
-Cuneiform tablets recording a city's final weeks — including letters found still in the kiln, never sent.
+Cuneiform tablets recording a city's final weeks — including letters that report enemy ships attacking.
 
 <!-- field: significance -->
 A rare first-hand record of a city's final days during the Bronze Age collapse, from one of the richest archives of the ancient Near East.

@@ -41,7 +41,7 @@ _order: 84
 Athenian sculptor of the mid-4th century BC whose nude Aphrodite of Knidos was, by ancient reputation, the single most admired statue in the Greek world.
 
 <!-- field: significance -->
-He broke the convention that female divine images had to be draped, and later antiquity treated the resulting statue as a watershed rather than a scandal contained -- a measure of how far his influence outran the one Roman-era Greek city that first bought it.
+He broke the convention that female divine images had to be draped, and later antiquity treated the resulting statue as a watershed rather than a scandal contained -- a measure of how far his influence outran the one Greek city that first bought it.
 
 <!-- field: body -->
 Praxiteles (active c. 375–330 BC) was an Athenian sculptor, the most celebrated of the 4th century BC.

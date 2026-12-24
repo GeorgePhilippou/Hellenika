@@ -50,7 +50,7 @@ The marble gateway to the Acropolis of Athens, built by Mnesicles in 437–432 B
 The grandest entrance building of classical Greece and a key part of Pericles' Acropolis.
 
 <!-- field: body -->
-After the Parthenon, Pericles' programme turned to a new entrance for the Acropolis, replacing an older gateway damaged by the Persians. Mnesicles' Propylaea was built of Pentelic marble from 437 to 432 BC. Its accounts, inscribed on stone, record a cost of over 2,000 talents for the whole building, though the figure is debated.
+After the Parthenon, Pericles' programme turned to a new entrance for the Acropolis, replacing an older gateway damaged by the Persians. Mnesicles' Propylaea was built of Pentelic marble from 437 to 432 BC. Parts of its building accounts survive on stone. A later writer put the cost at 2,012 talents, a figure that modern historians doubt.
 
 The central building had a Doric portico of six columns facing west, a passage flanked by Ionic columns rising up the slope, and a wall pierced by five doors, the central one wide enough for sacrificial animals and the chariots of the Panathenaic procession. Two wings projected forward; the north one held paintings, described by Pausanias. A planned south-eastern hall was never built, and some blocks still carry their unremoved lifting bosses, showing that the work stopped unfinished when war came in 431.
 

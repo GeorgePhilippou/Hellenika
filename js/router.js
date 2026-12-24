@@ -63,6 +63,7 @@ async function resolve() {
     onBeforeNav?.(current);
     await r.handler(params, query);
     restoreScroll(path);
+    restoreFocus();
     return;
   }
 
@@ -70,6 +71,17 @@ async function resolve() {
   onBeforeNav?.(current);
   await notFound(path);
   restoreScroll(path);
+}
+
+let navigated = false;
+
+/* A new page replaces whatever had keyboard focus. Put focus on the content
+   so Tab continues from there instead of restarting at the browser chrome. */
+function restoreFocus() {
+  if (navigated && document.activeElement === document.body) {
+    document.getElementById('main')?.focus({ preventScroll: true });
+  }
+  navigated = true;
 }
 
 function restoreScroll(path) {

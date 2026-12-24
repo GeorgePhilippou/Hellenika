@@ -20,6 +20,7 @@ claims:
   - text: The Spartan general Brasidas captured the city in 424 BC, and the historian Thucydides, who commanded the Athenian fleet nearby, was exiled for failing to prevent it.
     evidence: literary
     confidence: established
+    cite: Thucydides 4.104–106
   - text: Philip II of Macedon took Amphipolis in 357 BC, which started a long war with Athens.
     evidence: literary
     confidence: established

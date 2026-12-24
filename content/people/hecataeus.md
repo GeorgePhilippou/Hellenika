@@ -20,6 +20,7 @@ claims:
   - text: Herodotus says Hecataeus advised the Ionians against revolting from Persia.
     evidence: literary
     confidence: strong
+    cite: Herodotus 5.36
 relations:
   - id: miletus
     rel: from

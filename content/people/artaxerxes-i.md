@@ -23,7 +23,7 @@ claims:
   - text: Ancient sources link him to a peace with Athens, called the Peace of Callias, but its existence has been questioned.
     evidence: debate
     confidence: debated
-  - text: His reign lasted forty years and was the last stable period of Achaemenid rule.
+  - text: His reign lasted about forty years and was a period of relative stability for the empire.
     evidence: consensus
     confidence: probable
 relations:

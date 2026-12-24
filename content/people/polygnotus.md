@@ -45,7 +45,7 @@ The founder of large-scale Greek painting, known to us only through Pausanias' d
 <!-- field: body -->
 Polygnotus came from the island of Thasos in the northern Aegean and worked mainly in Athens around 475–447 BC, under the patronage of the statesman Cimon, who reportedly granted him Athenian citizenship. Ancient writers ranked him as the first great Greek painter.
 
-His works were huge wall paintings on wooden panels or plaster in public buildings. In Athens he painted the sack of Troy in the Stoa Poikile (Painted Stoa) and scenes in the Theseion and elsewhere. At Delphi he painted the Lesche (clubhouse) of the Knidians with two enormous compositions, the fall of Troy and Odysseus' visit to the underworld, which Pausanias describes figure by figure.
+His works were huge wall paintings on wooden panels or plaster in public buildings. In Athens he painted the sack of Troy in the Stoa Poikile (Painted Stoa) and he worked on other public buildings. At Delphi he painted the Lesche (clubhouse) of the Knidians with two enormous compositions, the fall of Troy and Odysseus' visit to the underworld, which Pausanias describes figure by figure.
 
 Aristotle praised him for showing people better than they are, with nobility of character, and others for the expressive faces of his figures. Instead of placing figures in a single row, he arranged them at different levels across a landscape, suggesting depth. He used only a few colours.
 

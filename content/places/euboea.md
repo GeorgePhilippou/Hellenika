@@ -18,7 +18,7 @@ claims:
   - text: Euboea is the second-largest Greek island, a long strip lying along the east coast of central Greece, separated from the mainland by the narrow Euripus channel.
     evidence: consensus
     confidence: established
-  - text: Euboean traders, among them settlers from Chalcis and Eretria, were the first to reach the Levant and the west in the early Iron Age.
+  - text: Euboean traders, among them settlers from Chalcis and Eretria, were among the first Greeks to reach the Levant and the west in the early Iron Age.
     evidence: archaeological
     confidence: strong
   - text: The Euboeans founded Pithekoussai and Cumae in Italy, and many colonies in Chalcidice.

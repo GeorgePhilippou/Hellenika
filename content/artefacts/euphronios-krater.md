@@ -56,7 +56,7 @@ A red-figure krater showing the death of Sarpedon — a masterpiece of Greek vas
 A masterpiece of early red-figure painting — and the looted object whose return changed how museums acquire antiquities.
 
 <!-- field: body -->
-A red-figure calyx krater (wine-mixing bowl), made in Athens around 515 BC and signed by the painter Euphronios and the potter Euxitheos. It is now in the National Etruscan Museum at Cerveteri, Italy.
+A red-figure calyx krater (wine-mixing bowl), made in Athens around 515 BC and signed by the painter Euphronios and the potter Euxitheos. It is now in the National Archaeological Museum at Cerveteri, Italy.
 
 Its main scene comes from *Iliad* Book 16: the winged figures of Sleep and Death lift the body of the Trojan ally Sarpedon, son of Zeus, from the battlefield, while Hermes watches. Blood runs from Sarpedon's wounds. Euphronios belonged to the "Pioneer Group" of Athenian painters who explored the new red-figure technique, in which figures were left in the red of the clay and details drawn with a brush. That freedom let him show muscles, twisting poses and foreshortening in a way the older black-figure silhouettes could not.
 

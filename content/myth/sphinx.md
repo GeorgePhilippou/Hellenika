@@ -24,6 +24,7 @@ claims:
   - text: Hesiod calls her Phix and says she was the offspring of Orthus and either the Chimera or Echidna.
     evidence: literary
     confidence: established
+    cite: Theogony 326–327
   - text: The Greek image of the sphinx was borrowed from Egyptian and Near Eastern art, and appears on Greek pottery from the seventh century BC.
     evidence: archaeological
     confidence: established

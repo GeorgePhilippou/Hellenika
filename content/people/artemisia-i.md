@@ -17,6 +17,7 @@ claims:
   - text: Herodotus says she advised Xerxes not to fight at Salamis.
     evidence: literary
     confidence: strong
+    cite: Herodotus 8.68
   - text: At Salamis she escaped pursuit by ramming a ship on her own side.
     evidence: literary
     confidence: probable

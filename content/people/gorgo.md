@@ -17,6 +17,7 @@ claims:
   - text: Herodotus says that as a child she warned her father against being bribed by Aristagoras of Miletus.
     evidence: literary
     confidence: strong
+    cite: Herodotus 5.51
   - text: Herodotus credits her with discovering a secret warning hidden under the wax of a writing tablet.
     evidence: literary
     confidence: probable

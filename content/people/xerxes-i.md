@@ -32,6 +32,7 @@ claims:
   - text: According to Herodotus, Xerxes had the Hellespont whipped, branded, and cursed after a storm destroyed his first pontoon bridge.
     evidence: literary
     confidence: strong
+    cite: Herodotus 7.35
   - text: Xerxes added the Hall of a Hundred Columns and the Gate of All Nations to Persepolis.
     evidence: archaeological
     confidence: established

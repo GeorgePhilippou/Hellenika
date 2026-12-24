@@ -43,7 +43,7 @@ _order: 50
 The wealthiest of Cyprus's ancient city-kingdoms, and the harbour where a 306 BC naval battle helped launch the Hellenistic age of independent kings.
 
 <!-- field: significance -->
-Traditional capital of Cypriot Salamis; its 306 BC battle reshaped the political vocabulary of the entire Hellenistic world.
+The leading city of ancient Cyprus; its 306 BC battle reshaped the political vocabulary of the entire Hellenistic world.
 
 <!-- field: body -->
 Greek tradition held that Salamis was founded by Teucer, the archer of the Trojan War exiled from the island of Salamis in the Saronic Gulf and unable to go home to a father who blamed him for his brother Ajax's death — one of the stock post-war founding stories, but a genuinely old one.

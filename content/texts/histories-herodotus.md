@@ -75,6 +75,6 @@ A prose history in the Ionic dialect, written by Herodotus of Halicarnassus betw
 
 The first half ranges across the known world as the Persian Empire expands: the fall of Croesus of Lydia, the customs of Egypt, Babylon and the Scythians, and the rise of Cyrus, Cambyses and Darius. The second half narrates the Ionian Revolt and the Persian invasions of Greece — Marathon in 490 BC, then Thermopylae, Salamis and Plataea in 480–479 BC.
 
-Herodotus is open about his method. He names his informants where he can, gives competing versions side by side, and says repeatedly that he must report what he was told but need not believe it. Ancient critics called him "the father of lies", yet archaeology has confirmed many of his specific details, from Scythian burial customs to the canal Xerxes cut through the Athos peninsula. His weakness is numbers: the Persian armies he describes are far too large to be credible.
+Herodotus is open about his method. He names his informants where he can, gives competing versions side by side, and says repeatedly that he must report what he was told but need not believe it. Critics since antiquity have accused him of inventing things, yet archaeology has confirmed many of his specific details, from Scythian burial customs to the canal Xerxes cut through the Athos peninsula. His weakness is numbers: the Persian armies he describes are far too large to be credible.
 
 Cicero called him "the father of history", and the word *historia*, his "enquiry", gave the discipline its name.

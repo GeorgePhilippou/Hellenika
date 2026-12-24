@@ -45,7 +45,7 @@ claims:
   - text: The Roman general Sulla sacked Athens in 86 BC, felling the sacred groves of the Academy and Lyceum for siege timber.
     evidence: literary
     confidence: established
-  - text: The revived Neoplatonic Academy at Athens was closed by the emperor Justinian in AD 529, ending nearly nine centuries of continuous philosophical teaching in the city.
+  - text: The revived Neoplatonic Academy at Athens was closed by the emperor Justinian in AD 529, some nine centuries after Plato founded the original Academy, though teaching had not been continuous.
     evidence: literary
     confidence: strong
 relations:

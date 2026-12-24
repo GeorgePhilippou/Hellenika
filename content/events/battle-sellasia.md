@@ -20,7 +20,7 @@ claims:
   - text: Cleomenes had an army of about 20,000, including mercenaries and Spartans trained for the sarissa.
     evidence: literary
     confidence: strong
-  - text: The young Philopoemen is said to have saved the day with a cavalry charge on the Macedonian left.
+  - text: The young Philopoemen is said to have saved the day with a cavalry charge in the centre.
     evidence: literary
     confidence: probable
   - text: Antigonus entered Sparta, the first time the city had been occupied by a foreign army, and Cleomenes fled to Egypt.

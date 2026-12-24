@@ -43,7 +43,7 @@ _order: 63
 A Megarian colony on the Bosporus controlling the grain route from the Black Sea to Greece.
 
 <!-- field: significance -->
-Its position made it strategically decisive in antiquity and imperial capital of the world for a millennium afterwards.
+Its position made it strategically decisive in antiquity and an imperial capital for more than a millennium afterwards.
 
 <!-- field: body -->
 Byzantion stood on the European shore of the Bosporus at the entrance to the Black Sea — the site of later Constantinople and modern Istanbul.

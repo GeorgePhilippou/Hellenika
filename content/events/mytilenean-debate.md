@@ -24,6 +24,7 @@ claims:
   - text: Thucydides' versions of the speeches are his own composition, rather than verbatim records.
     evidence: debate
     confidence: debated
+    cite: Thucydides 1.22
   - text: The Athenians still executed about a thousand of the ringleaders.
     evidence: literary
     confidence: established

@@ -71,7 +71,7 @@ Rome absorbs the Greek world over two centuries — Macedon, then Greece, then A
 Ends Greek political independence while making Greek culture the prestige idiom of the Roman elite: "captive Greece took captive her savage conqueror".
 
 <!-- field: overview -->
-Rome enters the Greek world through Philip V's alliance with Hannibal. Four Macedonian Wars follow. At Cynoscephalae (197 BC) and decisively at Pydna (168 BC), the legion defeats the phalanx — flexible maniples exploiting the gaps that a pike line cannot avoid opening on broken ground. Macedon becomes a province in 146 BC, the same year Rome destroys Corinth to make an example of Greek resistance.
+Rome enters the Greek world through Philip V's alliance with Hannibal. Four Macedonian Wars follow. At Cynoscephalae (197 BC) and decisively at Pydna (168 BC), the legion defeats the phalanx — flexible maniples exploiting the gaps that a pike line cannot avoid opening on broken ground. Macedon becomes a province after a last revolt in 148 BC, and in 146 BC Rome destroys Corinth to make an example of Greek resistance.
 
 The Attalid king of Pergamon bequeaths his kingdom to Rome in 133 BC. Mithridates VI of Pontus mounts the last serious challenge; Sulla sacks Athens in 86 BC in response. Pompey annexes the Seleucid remnant in 63 BC.
 

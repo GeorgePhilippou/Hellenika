@@ -38,7 +38,7 @@ claims:
   - text: The krypteia sent young Spartan men into the countryside to move by night and, according to ancient sources, kill helots suspected of being troublesome, as a standing tool of social control.
     evidence: literary
     confidence: strong
-  - text: Under Roman rule the ritual flogging of young Spartans at the sanctuary of Artemis Orthia was staged for paying tourists, with a purpose-built viewing structure erected to seat the spectators.
+  - text: Under Roman rule the ritual flogging of young Spartans at the sanctuary of Artemis Orthia became a spectacle that drew visitors, and a theatre-like structure was built to seat them.
     evidence: archaeological
     confidence: established
 relations:

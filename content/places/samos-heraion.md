@@ -13,7 +13,7 @@ coords:
   - 26.885
 region: Samos
 claims:
-  - text: The Samian Heraion held a sequence of monumental Ionic temples from the 8th century BC.
+  - text: The Samian Heraion held a sequence of monumental temples from the 8th century BC, including great Ionic temples of the 6th.
     evidence: archaeological
     confidence: established
   - text: Votive dedications include imports from Egypt, the Levant, Cyprus and Iran.
