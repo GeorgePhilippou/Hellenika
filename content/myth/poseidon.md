@@ -23,6 +23,7 @@ claims:
   - text: The city of Helike was destroyed by earthquake and tsunami in 373 BC.
     evidence: archaeological
     confidence: strong
+    cite: Strabo 8.7.2
   - text: His prominence declined between the Bronze Age and the Classical period.
     evidence: consensus
     confidence: strong

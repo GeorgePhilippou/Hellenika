@@ -29,9 +29,9 @@ claims:
   - text: Seleucus founded numerous cities named for family members, including sixteen called Antioch and nine called Seleucia.
     evidence: literary
     confidence: strong
-  - text: His son Antiochus I's illness, diagnosed by the physician Erasistratus as lovesickness for his stepmother Stratonice, led Seleucus to give her to his son in marriage.
+  - text: Ancient writers tell that Antiochus I's illness, diagnosed by the physician Erasistratus as lovesickness for his stepmother Stratonice, led Seleucus to give her to his son in marriage.
     evidence: literary
-    confidence: strong
+    confidence: legendary
 relations:
   - id: alexander-the-great
     rel: general of

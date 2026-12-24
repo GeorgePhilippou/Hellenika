@@ -27,6 +27,7 @@ claims:
   - text: Works and Days includes the earliest surviving version of the myth of the Five Ages of Man, from a lost Golden Age to the poet's own harsher Iron Age.
     evidence: literary
     confidence: established
+    cite: Hesiod, Works and Days 109
 relations:
   - id: theogony
     rel: composed

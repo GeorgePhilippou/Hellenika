@@ -20,6 +20,7 @@ claims:
   - text: Cyrus the Younger was killed at Cunaxa in 401 BC.
     evidence: literary
     confidence: strong
+    cite: Xenophon, Anabasis 1.8
   - text: The Hellenica continues Greek history from where Thucydides stops.
     evidence: literary
     confidence: established

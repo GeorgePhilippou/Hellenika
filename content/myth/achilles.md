@@ -58,10 +58,10 @@ The greatest of the Greek warriors at Troy, whose rage drives the Iliad and whos
 The model of the Greek hero: the man who chose a short, glorious life over a long, obscure one.
 
 <!-- field: myth -->
-Son of the mortal Peleus and the sea-nymph Thetis, Achilles was offered a choice: a long obscure life or a short glorious one. He chose glory. Dishonoured by Agamemnon over a captive woman, he withdrew from the fighting and let the Greeks be driven back to their ships. His companion Patroclus went out in his armour and was killed by Hector; Achilles returned in a rage, killed Hector, and dragged the body behind his chariot for twelve days. He was killed by an arrow from Paris, guided by Apollo. The story that his mother made him invulnerable except at the heel appears only in much later sources.
+Son of the mortal Peleus and the sea-nymph Thetis, Achilles was offered a choice: a long obscure life or a short glorious one. He chose glory. Dishonoured by Agamemnon over a captive woman, he withdrew from the fighting and let the Greeks be driven back to their ships. His companion Patroclus went out in his armour and was killed by Hector; Achilles returned in a rage, killed Hector, and day after day dragged the body behind his chariot until the gods made him give it back. He was killed by an arrow from Paris, guided by Apollo. The story that his mother made him invulnerable except at the heel appears only in much later sources.
 
 <!-- field: earliestSource -->
-The Iliad, which assumes the audience already knows the outline. His death is not in the Iliad — it is told in the lost Aethiopis and referred to in the Odyssey. The heel appears first in Statius, over a thousand years later.
+The Iliad, which assumes the audience already knows the outline. His death is not in the Iliad — it is told in the lost Aethiopis and referred to in the Odyssey. The dipping that made him invulnerable first appears in Statius, some eight centuries later.
 
 <!-- field: religious -->
 Achilles had genuine hero cult, particularly at a shrine on Leuke, an island in the Black Sea, and at his supposed tumulus near Troy. Alexander sacrificed there at the start of his campaign and ran a race around it with Hephaestion, casting the two of them as Achilles and Patroclus.

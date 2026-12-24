@@ -1293,6 +1293,7 @@
 }
 .claim:hover { border-color: var(--border-strong); box-shadow: var(--sh-1); }
 .claim-text { font-size: var(--fs-sm); line-height: 1.55; }
+.claim-cite { grid-column: 1 / -1; font-size: var(--fs-xs); color: var(--text-3); }
 .claim-meta { display: flex; align-items: center; gap: var(--s-3); grid-column: 1 / -1; }
 @media (min-width: 620px) {
   .claim { grid-template-columns: 1fr max-content; }

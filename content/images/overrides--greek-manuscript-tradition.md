@@ -1,5 +1,5 @@
 ---
 id: greek-manuscript-tradition
-wikipediaTitle: Minuscule
+wikipediaTitle: Greek minuscule
 _order: 341
 ---

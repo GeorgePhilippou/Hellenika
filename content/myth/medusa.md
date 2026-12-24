@@ -14,6 +14,7 @@ claims:
   - text: Medusa is the only mortal member of the three Gorgon sisters in Hesiodic genealogy.
     evidence: literary
     confidence: established
+    cite: Hesiod, Theogony 276–278
   - text: Perseus kills Medusa by avoiding her direct gaze.
     evidence: tradition
     confidence: legendary

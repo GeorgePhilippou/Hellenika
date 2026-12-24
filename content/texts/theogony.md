@@ -28,6 +28,7 @@ claims:
   - text: The poem opens with an unusual first-person account of Hesiod's own encounter with the Muses on Mount Helicon.
     evidence: literary
     confidence: established
+    cite: Theogony 22
 relations:
   - id: hesiod
     rel: composed by

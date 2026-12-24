@@ -190,3 +190,5 @@ hr {
     scroll-behavior: auto !important;
   }
 }
+
+:root[data-theme="dark"] .skip-link { color: #14110e; }

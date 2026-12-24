@@ -43,7 +43,7 @@
 
   --text:      var(--ink);
   --text-2:    var(--stone-700);
-  --text-3:    var(--stone-500);
+  --text-3:    #736a5d;
   --text-inv:  var(--marble-50);
 
   --accent:       var(--terra-500);
@@ -103,9 +103,9 @@
 
   /* ---- Confidence colours ---- */
   --c-established:  #3f7d54;
-  --c-strong:       #58862f;
-  --c-probable:     #b9862a;
-  --c-debated:      #c0603a;
+  --c-strong:       #4d7629;
+  --c-probable:     #8c6219;
+  --c-debated:      #ad5231;
   --c-speculative:  #8a5a9a;
   --c-legendary:    #7a6f88;
 
@@ -174,7 +174,7 @@
 
   --text:      #f0ece4;
   --text-2:    #c3bcae;
-  --text-3:    #8d8577;
+  --text-3:    #948c7e;
   --text-inv:  #12110f;
 
   --accent:      #dd7f55;

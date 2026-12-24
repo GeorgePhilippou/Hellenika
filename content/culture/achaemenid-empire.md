@@ -17,21 +17,24 @@ claims:
   - text: Darius I organised it into satrapies with fixed tribute obligations.
     evidence: epigraphic
     confidence: established
+    cite: Herodotus 3.89
   - text: The Royal Road connected Sardis to Susa with relay stations.
     evidence: archaeological
     confidence: strong
+    cite: Herodotus 5.52
   - text: Administrative tablets record rationed wages paid to male and female workers.
     evidence: epigraphic
     confidence: established
   - text: Greek accounts of Persia are systematically shaped by hostility.
     evidence: consensus
     confidence: strong
-  - text: The Cyrus Cylinder records Cyrus the Great permitting displaced peoples, including Judean exiles in Babylon, to return home and restore their own temples.
+  - text: The Cyrus Cylinder records Cyrus the Great returning cult statues and displaced peoples to their sanctuaries; it does not mention the Judeans.
     evidence: epigraphic
     confidence: established
   - text: The elite infantry corps the Greeks called the "Immortals" was kept permanently at a strength of 10,000 by immediately replacing any casualty.
     evidence: literary
     confidence: strong
+    cite: Herodotus 7.83
 relations:
   - id: cyrus-the-great
     rel: founded by
@@ -63,7 +66,7 @@ The largest empire the world had yet seen, stretching from the Aegean to the Ind
 The great empire that Greece fought in the Persian Wars and Alexander conquered, shaping Greek history for two centuries.
 
 <!-- field: body -->
-Founded by Cyrus the Great around 550 BC, the Achaemenid Empire eventually governed perhaps 25 million people — a substantial fraction of humanity alive at the time — across the Balkans, Egypt, Anatolia, Mesopotamia, Iran and Central Asia, making it by a wide margin the largest state the world had yet seen. Cyrus set the tone for how it would rule from the start: the Cyrus Cylinder, a clay proclamation issued after his conquest of Babylon, records him permitting displaced peoples, including Judean exiles held in Babylon, to return to their homelands and rebuild their own temples — a policy of restoring rather than erasing conquered peoples' institutions that some modern commentators have controversially compared to an early human-rights charter, and that in any case gave the empire's early conquests real practical legitimacy in the eyes of those it absorbed.
+Founded by Cyrus the Great around 550 BC, the Achaemenid Empire eventually governed perhaps 25 million people — a substantial fraction of humanity alive at the time — across the Balkans, Egypt, Anatolia, Mesopotamia, Iran and Central Asia, making it by a wide margin the largest state the world had yet seen. Cyrus set the tone for how it would rule from the start: the Cyrus Cylinder, a clay proclamation issued after his conquest of Babylon, records him restoring cult statues and displaced peoples to their sanctuaries and homes. It names Mesopotamian and neighbouring places, not Judah; the return of the Judean exiles is known from the Hebrew Bible and is consistent with this policy — a policy of restoring rather than erasing conquered peoples' institutions that some modern commentators have controversially compared to an early human-rights charter, and that in any case gave the empire's early conquests real practical legitimacy in the eyes of those it absorbed.
 
 Its administrative achievement was genuine and durable. Darius I divided the empire into satrapies, each with a fixed tribute obligation and a Persian governor typically balanced by independent royal inspectors the Greeks called "the King's Eyes and Ears," standardised a gold coin called the daric, and built the Royal Road from Sardis to Susa, its relay stations allowing couriers on the royal messenger system to cover roughly 2,700 kilometres in about a week — a speed of long-distance communication nothing else in the ancient Mediterranean world matched. Local languages, religions, legal codes and even local rulers were generally left in place under this system rather than replaced with Persian equivalents; the empire governed through administered diversity rather than enforced uniformity, an approach that let it hold together dozens of previously independent kingdoms and cultures for two centuries. Its military reflected the same scale: the elite infantry corps the Greeks called the "Immortals," after the Persian custom of instantly replacing any casualty so the unit's paper strength of 10,000 never visibly changed, became one of the most recognisable images of Persian power in Greek accounts of the wars between the two.
 

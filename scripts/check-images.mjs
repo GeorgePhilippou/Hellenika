@@ -95,8 +95,14 @@ for (let i = 0; i < groups.length; i += BATCH) {
 
   let json;
   try {
-    const res = await fetch(url);
-    json = await res.json();
+    // Wikipedia rate-limits bursts; wait and retry before calling it a failure.
+    for (let attempt = 1; ; attempt++) {
+      const res = await fetch(url, { headers: { 'User-Agent': 'image-audit-script/1.0' } });
+      if (res.ok) { json = await res.json(); break; }
+      if (attempt === 5) throw new Error(`HTTP ${res.status}`);
+      await new Promise((r) => setTimeout(r, attempt * 5000));
+    }
+    await new Promise((r) => setTimeout(r, 1000));
   } catch (err) {
     console.error(`Batch ${i / BATCH + 1} failed: ${err.message}`);
     for (const g of batch) for (const id of g.ids) resolved.set(id, { error: true });

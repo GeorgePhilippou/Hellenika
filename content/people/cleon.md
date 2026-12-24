@@ -17,15 +17,19 @@ claims:
   - text: Thucydides calls Cleon the most violent of the citizens and the most persuasive with the people.
     evidence: literary
     confidence: established
+    cite: Thucydides 3.36
   - text: In 427 BC Cleon urged the Athenian assembly to execute the men of rebellious Mytilene; the assembly voted for it, then reversed the decision the next day.
     evidence: literary
     confidence: established
+    cite: Thucydides 3.36–49
   - text: In 425 BC he took command at Sphacteria after promising to bring back the Spartans within twenty days, and succeeded.
     evidence: literary
     confidence: established
+    cite: Thucydides 4.28
   - text: Cleon was killed at Amphipolis in 422 BC, the same battle in which the Spartan Brasidas fell.
     evidence: literary
     confidence: established
+    cite: Thucydides 5.10
   - text: Aristophanes attacked him repeatedly, most extensively in the Knights of 424 BC.
     evidence: literary
     confidence: established

@@ -24,6 +24,7 @@ import { culture } from '../data/culture.js';
 import { sources } from '../data/sources.js';
 import { collections } from '../data/collections.js';
 import { fold, sortBy, unique, groupBy, esc } from './util.js';
+import { MORE_INVERSES } from './relation-inverses.js';
 
 const SOURCES_OF_TRUTH = [periods, people, places, events, artefacts, texts, mythology, odysseyPlaces, culture];
 
@@ -538,6 +539,7 @@ const inverseOf = (rel) => {
   if (['father of', 'mother of', 'parent of'].includes(rel)) return 'child of';
   if (['wife of', 'husband of', 'married to', 'spouse of'].includes(rel)) return 'spouse of';
   if (INVERSE[rel]) return INVERSE[rel];
+  if (Object.hasOwn(MORE_INVERSES, rel)) return MORE_INVERSES[rel];
   if (rel.endsWith(' by')) return rel.slice(0, -' by'.length);
   // "<role> of": A is the emperor/colony/ally of B, so B's page lists A
   // under that role ("emperor", "colony", "ally").

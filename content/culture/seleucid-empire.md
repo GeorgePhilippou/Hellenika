@@ -12,7 +12,7 @@ claims:
   - text: The Seleucid Empire was the largest of Alexander's successor states.
     evidence: consensus
     confidence: established
-  - text: The Seleucid Era, beginning 312/311 BC, was the first continuous numbered year-count.
+  - text: The Seleucid Era, beginning 312/311 BC, was one of the earliest continuous numbered year-counts.
     evidence: epigraphic
     confidence: established
   - text: The Seleucids founded numerous Greek cities across Asia as instruments of control.
@@ -54,7 +54,7 @@ The largest successor state, inheriting most of Alexander's Asian conquests from
 The largest of the Hellenistic kingdoms, which spread Greek cities and culture from Syria to Central Asia.
 
 <!-- field: body -->
-Seleucus I took Babylonia in 312 BC — the year from which the Seleucid Era counts, making it the first continuous numbered year-count in recorded history and, through a long chain of borrowed conventions, an ancestor of the AD dating system still used worldwide.
+Seleucus I took Babylonia in 312 BC — the year from which the Seleucid Era counts, an early example of counting years continuously from one starting point instead of restarting with each ruler.
 
 The empire's fundamental problem was its own enormous size and diversity. It governed Greeks, Babylonians, Persians, Jews, Bactrians and dozens of other peoples spread across a territory stretching from the Aegean to the borders of India, and held them together primarily by founding dozens of new Greek cities as anchors of military and administrative control — Antioch, Seleucia-on-the-Tigris, Apamea, Laodicea and many more, each populated with Greek and Macedonian settlers loyal to the crown in regions that otherwise had little natural attachment to it.
 

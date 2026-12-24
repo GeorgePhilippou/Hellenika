@@ -23,12 +23,15 @@ claims:
   - text: Croesus made rich dedications at Delphi.
     evidence: archaeological
     confidence: strong
+    cite: Herodotus 1.50–51
   - text: Croesus met Solon.
     evidence: debate
     confidence: legendary
+    cite: Herodotus 1.30
   - text: According to Herodotus, Cyrus placed Croesus on a funeral pyre to burn him alive before sparing him after Croesus cried out Solon's name.
     evidence: literary
     confidence: legendary
+    cite: Herodotus 1.86
   - text: The phrase "rich as Croesus" survives in English as a byword for extreme wealth.
     evidence: consensus
     confidence: established

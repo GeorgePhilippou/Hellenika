@@ -28,7 +28,8 @@ Content is authored as Markdown and compiled to JSON, which is the one build-tim
 ```bash
 npm install          # js-yaml, used by the content pipeline only
 npm run content:build   # content/**/*.md -> data/*.json
-npm test             # content, geo, journey, map and study-semantics validation
+npm test             # content, geo, journey, map, study and reader-facing checks
+# browser smoke test: serve the site, then open /tests/smoke.html
 ```
 
 ---
@@ -38,7 +39,7 @@ npm test             # content, geo, journey, map and study-semantics validation
 | | |
 |---|---|
 | Entities | 820 |
-| Relationships | 3,990 (authored and automatically derived inverse links) |
+| Relationships | 3,975 (authored and automatically derived inverse links) |
 | Evidence-tagged claims | 3,576 |
 | Sources cited | 425 |
 | Mapped locations | 621 |
@@ -105,6 +106,7 @@ css/
 js/
   main.js           bootstrap, routing table, command palette, shortcuts
   db.js             entity graph: merge, index, derive inverse relations, search
+  relation-inverses.js  labels for derived reverse links
   router.js         hash router
   store.js          observable app state (year, theme, layers, bookmarks, progress)
   util.js           dates, easing, projection, DPR canvas fitting, storage
@@ -158,7 +160,8 @@ to the floor set out in [`docs/editorial-content-standard.md`](docs/editorial-co
 Indices, search, facets, the map layer, timeline markers and the graph all derive from
 the merged set, so nothing else needs to change. Relations pointing at ids that don't
 exist yet are dropped with a `console.info` listing them, so forward references are
-safe. Inverse relations are derived from a label table in `js/db.js`. Labels ending
+safe. Inverse relations are derived from label tables in `js/db.js` and
+`js/relation-inverses.js`. Labels ending
 "by" or "of" invert on their own; for any other new label, add its inverse there or the
 reverse link will read "related to".
 

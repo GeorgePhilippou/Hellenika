@@ -85,6 +85,7 @@ export function claimRow(c) {
         ${evidenceBadge(c.evidence)}
         ${confidenceBadge(c.confidence)}
       </div>
+      ${c.cite ? `<p class="claim-cite">${esc(c.cite)}</p>` : ''}
     </div>`;
 }
 
