@@ -29,7 +29,7 @@ claims:
   - text: Tomb II is the burial of Philip III Arrhidaeus.
     evidence: debate
     confidence: debated
-  - text: The Great Tumulus covering the tombs is thought to have been raised deliberately, likely under Antigonus Gonatas, to protect them after a Celtic raid on Macedon in 279 BC.
+  - text: The Great Tumulus covering the tombs is thought to have been raised deliberately, likely under Antigonus Gonatas, to protect them after Gallic mercenaries serving Pyrrhus plundered the royal tombs at Aegae about 274 BC.
     evidence: debate
     confidence: probable
   - text: A separate, smaller tomb at the site, Tomb I, had been looted in antiquity but retains a painted fresco of the abduction of Persephone.

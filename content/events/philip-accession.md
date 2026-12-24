@@ -46,7 +46,7 @@ In 359 BC Philip II became ruler of Macedon, at first perhaps as regent for his 
 
 Perdiccas III was killed by the Illyrians with 4,000 Macedonians. Macedon faced simultaneous threats from Illyrians, Paeonians, Thracians and two rival claimants backed by Athens. Philip initially acted as guardian for the young Amyntas IV before taking the kingship himself, a transition whose precise constitutional form is obscured by later sources.
 
-Philip bought off some enemies, defeated others, and rebuilt the army around the sarissa, deeper infantry formations and coordinated cavalry. He took Amphipolis and the Pangaeum gold mines, which gave him roughly 1,000 talents a year — more than Athens' entire imperial revenue at its height.
+Philip bought off some enemies, defeated others, and rebuilt the army around the sarissa, deeper infantry formations and coordinated cavalry. He took Amphipolis and the Pangaeum gold mines, which gave him roughly 1,000 talents a year — as much as Athens' entire revenue at the height of its empire.
 
 Within five years the immediate threats were gone. Within twenty-one, he controlled Greece.
 

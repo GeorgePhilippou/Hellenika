@@ -26,7 +26,7 @@ claims:
   - text: Herodotus says that Midas dedicated his throne at Delphi.
     evidence: literary
     confidence: established
-  - text: The story that Midas received donkey's ears from Apollo when he judged a music contest against Marsyas or Pan is attested in Ovid.
+  - text: The story that Midas received donkey's ears from Apollo when he preferred Pan's music to Apollo's in a contest is told by Ovid.
     evidence: literary
     confidence: strong
 relations:

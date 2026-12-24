@@ -53,10 +53,10 @@ _order: 14
 ---
 
 <!-- field: summary -->
-Two lionesses flanking a column above the main gate of Mycenae — the oldest monumental sculpture in Europe, still in place.
+Two lionesses flanking a column above the main gate of Mycenae — the most famous monumental sculpture of Bronze Age Greece, still in place.
 
 <!-- field: significance -->
-The oldest monumental sculpture in Europe still standing where it was built, and the emblem of Mycenaean power.
+The great monumental sculpture of the Aegean Bronze Age, still standing where it was built, and the emblem of Mycenaean power.
 
 <!-- field: body -->
 The main entrance to the citadel of Mycenae in the Argolid, built around 1250 BC as part of an extension of the fortification walls. It is still in place.

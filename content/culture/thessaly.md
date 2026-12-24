@@ -21,7 +21,7 @@ claims:
   - text: Thessaly was loosely governed by an elected overall commander, the tagos, drawn from local noble families such as the Aleuadae of Larissa.
     evidence: literary
     confidence: strong
-  - text: Philip II was made tagos of Thessaly in 352 BC, which gave him a base in central Greece.
+  - text: Philip II was chosen head of the Thessalian League (as archon) about 352 BC, which gave him a base in central Greece.
     evidence: literary
     confidence: established
 relations:

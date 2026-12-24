@@ -17,7 +17,7 @@ claims:
   - text: All actors were men, wearing masks and playing several roles each.
     evidence: literary
     confidence: established
-  - text: Only 32 or 33 complete tragedies and 11 comedies of Aristophanes survive from 5th-century Athens.
+  - text: Only 32 or 33 complete Athenian tragedies and 11 comedies of Aristophanes survive.
     evidence: literary
     confidence: established
 relations:

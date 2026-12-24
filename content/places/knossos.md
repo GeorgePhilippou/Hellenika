@@ -39,7 +39,7 @@ claims:
   - text: Arthur Evans bought the site outright in 1900 using his own inherited fortune and began excavating within weeks.
     evidence: literary
     confidence: established
-  - text: Evans' architect Christian Doll rebuilt columns, staircases and upper storeys in reinforced concrete, a restoration many modern archaeologists regard as showing more of Evans' own interpretation than secure evidence.
+  - text: Evans' architects rebuilt columns, staircases and upper storeys, Christian Doll with iron girders from 1905 and Piet de Jong in reinforced concrete from the 1920s, a restoration many modern archaeologists regard as showing more of Evans' own interpretation than secure evidence.
     evidence: consensus
     confidence: strong
 relations:
