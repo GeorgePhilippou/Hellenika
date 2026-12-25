@@ -43,6 +43,10 @@ check('map list has no dead links', [...doc().querySelectorAll('.map-list > a')]
 await goTo('#/alexander?person=roxana');
 check('family tree opens on the person asked for', await until(() =>
   $('.alex-detail h3')?.textContent.includes('Roxana')));
+check('family tree scrolls to that person', await until(() => {
+  const r = $('[data-person="roxana"]').getBoundingClientRect();
+  return win.scrollY > 0 && r.top > 0 && r.bottom < win.innerHeight;
+}));
 
 await goTo('#/alexander?stage=ipsus');
 check('partition map redraws for each date', await until(() => {
@@ -57,6 +61,14 @@ check('mint map changes with the period', await until(() => {
   if (!$('[data-mint="tarsus"]') || $('[data-mint="antioch"]')) return false;
   $('[data-period="successors"]').click();
   return !!$('[data-mint="antioch"]');
+}));
+
+await goTo('#/alexander/coins');
+check('coin picker steps to the next design', await until(() => {
+  const title = () => $('.coin-card h4')?.textContent;
+  if (!title()?.includes('silver')) return false;
+  $('[data-step="1"]').click();
+  return title().includes('gold');
 }));
 
 check('no script errors', errors.length === 0);

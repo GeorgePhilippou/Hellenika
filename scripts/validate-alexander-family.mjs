@@ -3,6 +3,8 @@
 import assert from 'node:assert/strict';
 import * as db from '../js/db.js';
 import { FAMILY, UNIONS, DESCENT, DEATHS } from '../js/views/alexander-family.js';
+import { FATES } from '../js/views/alexander-partition.js';
+import { PICTURES, KINDS } from '../js/views/alexander-pictures.js';
 
 const byId = new Map(FAMILY.map((p) => [p.id, p]));
 assert.equal(byId.size, FAMILY.length, 'duplicate person id');
@@ -14,6 +16,13 @@ for (const p of FAMILY) {
   assert(p.cite && p.note && p.role, `${p.id}: needs a role, a note and a citation`);
   const clash = FAMILY.find((q) => q !== p && q.row === p.row && Math.abs(q.col - p.col) < 1);
   assert(!clash, `${p.id} overlaps ${clash?.id}`);
+}
+
+// Everyone has a picture, and every picture says what it is and whose it is.
+for (const id of [...FAMILY, ...FATES].map((p) => p.id)) assert(PICTURES[id], `${id}: no picture`);
+for (const [id, p] of Object.entries(PICTURES)) {
+  assert(byId.has(id) || db.has(id) || db.getSource(id), `picture "${id}" belongs to nobody`);
+  assert(KINDS[p.kind] && p.file && p.cap && p.by && p.licence, `${id}: picture needs a kind, caption and credit`);
 }
 
 const related = (a, b, pattern) => db.get(a).relations.some((r) => r.id === b && pattern.test(r.rel));

@@ -274,7 +274,7 @@ export async function hydrateImages(root, lookup) {
   const cardNodes = [...root.querySelectorAll('[data-img-id]')];
   const heroNodes = [...root.querySelectorAll('[data-hero-img-id]')];
   const titleNodes = [...root.querySelectorAll('[data-img-title]')];
-  hydrateFiles([...root.querySelectorAll('[data-img-file]')]);
+  hydrateFiles(root);
   if (!cardNodes.length && !heroNodes.length && !titleNodes.length) return;
 
   const ids = new Set([
@@ -306,16 +306,41 @@ export async function hydrateImages(root, lookup) {
 
 /* Named Commons files, for views that choose an exact photograph. The caller
    supplies the caption, author and licence, so a node with no photo is left
-   alone and keeps its text and link. */
-async function hydrateFiles(nodes) {
-  if (!nodes.length) return;
-  try {
-    const found = await queryFiles(nodes.map((n) => `File:${n.dataset.imgFile}`), THUMB_SIZE);
-    for (const node of nodes) {
-      const img = found.get(`File:${node.dataset.imgFile}`);
-      if (img?.src) paintInline(node, img);
+   alone and keeps its text and link. `data-img-thumb` asks for a small plain
+   picture; without it the node gets the zoomable one. */
+const SMALL_THUMB = 250;
+const fileCache = new Map(); // "width|File:title" -> Promise<image|null>
+
+function loadFiles(titles, width) {
+  const need = [...new Set(titles)].filter((t) => !fileCache.has(`${width}|${t}`));
+  for (let i = 0; i < need.length; i += BATCH) {
+    const batch = need.slice(i, i + BATCH);
+    const request = queryFiles(batch, width);
+    for (const t of batch) {
+      const key = `${width}|${t}`;
+      // Forget failures, so a later visit can try again.
+      fileCache.set(key, request.then((found) => found.get(t), () => { fileCache.delete(key); return null; }));
     }
-  } catch { /* offline: captions and links remain */ }
+  }
+}
+
+export async function hydrateFiles(root) {
+  const nodes = [...root.querySelectorAll('[data-img-file]')];
+  const widthOf = (n) => ('imgThumb' in n.dataset ? SMALL_THUMB : THUMB_SIZE);
+  for (const w of [SMALL_THUMB, THUMB_SIZE]) {
+    loadFiles(nodes.filter((n) => widthOf(n) === w).map((n) => `File:${n.dataset.imgFile}`), w);
+  }
+  await Promise.all(nodes.map(async (node) => {
+    const img = await fileCache.get(`${widthOf(node)}|File:${node.dataset.imgFile}`);
+    if (!img?.src || node.querySelector('img')) return;
+    if (widthOf(node) === THUMB_SIZE) { paintInline(node, img); return; }
+    const photo = new Image();
+    photo.alt = '';
+    photo.loading = 'lazy';
+    photo.decoding = 'async';
+    photo.src = img.src;
+    node.append(photo);
+  }));
 }
 
 function paintCard(node, img) {

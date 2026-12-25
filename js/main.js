@@ -231,6 +231,7 @@ route('/map/:mode', mount(renderMap));
 route('/world', () => go('/map'));
 route('/explore', mount(renderExplore));
 route('/alexander', mount(renderAlexander));
+route('/alexander/:chapter', mount(renderAlexander));
 route('/mythology', mount(renderMythology));
 route('/philosophy', mount(renderPhilosophy));
 route('/e/:id', mount(renderEntity));

@@ -11,15 +11,17 @@ import { icon } from '../icons.js';
 import * as db from '../db.js';
 import { entityHref } from '../router.js';
 import { sectionHead, confidenceBadge, entityDate, entityPill } from '../components/ui.js';
-import { FAMILY, UNIONS, DESCENT, DEATHS } from './alexander-family.js';
+import { FAMILY, UNIONS, DESCENT, DEATHS, TREE_ID } from './alexander-family.js';
 import { partitionSection, mountPartition } from './alexander-partition-map.js';
 import { coinsSection, mountCoins } from './alexander-coins-map.js';
+import { hydrateFiles } from '../components/images.js';
+import { picHTML, figureHTML, creditsHTML } from './alexander-pictures.js';
 
 const byId = new Map(FAMILY.map((p) => [p.id, p]));
 const datesOf = (p) => (p.entity ? entityDate(db.get(p.entity)) : p.dates);
 
 /* ---------- Tree geometry (px) ---------- */
-const CARD_W = 148, CARD_H = 80, COL = 158, ROW = 124;
+const CARD_W = 152, CARD_H = 92, COL = 160, ROW = 134;
 const WIDTH = COL * 6.5 + CARD_W, HEIGHT = ROW * 5 + CARD_H;
 const cx = (p) => p.col * COL + CARD_W / 2;
 const top = (p) => p.row * ROW;
@@ -68,16 +70,20 @@ function personNode(p) {
   return `
     <button type="button" class="${cls}" data-person="${p.id}" aria-pressed="false"
             style="left:${p.col * COL}px;top:${top(p)}px;width:${CARD_W}px;height:${CARD_H}px">
-      <span class="alex-role">${esc(p.role)}</span>
-      <strong>${esc(p.name)}</strong>
-      <span class="alex-dates">${esc(datesOf(p))}</span>
-      ${p.spouse ? `<span class="alex-spouse">${esc(p.spouse)}</span>` : ''}
+      ${picHTML(p.id)}
+      <span class="alex-card-text">
+        <span class="alex-role">${esc(p.role)}</span>
+        <strong>${esc(p.name)}</strong>
+        <span class="alex-dates">${esc(datesOf(p))}</span>
+        ${p.spouse ? `<span class="alex-spouse">${esc(p.spouse)}</span>` : ''}
+      </span>
     </button>`;
 }
 
 function detailHTML(p) {
   const e = p.entity && db.get(p.entity);
   return `
+    ${figureHTML(p.id)}
     <div>
       <h3>${esc(e ? e.name : p.name)} <span>${esc(p.role)} · ${esc(datesOf(p))}</span></h3>
       <p>${esc(p.note)}</p>
@@ -136,13 +142,109 @@ function citeSources(ids) {
     .map((s) => `${esc(s.author)}, <cite>${esc(s.title)}</cite>${s.year ? ` (${s.year})` : ''}`).join('; ');
 }
 
-export async function renderAlexander(params, query) {
-  document.title = 'Alexander the Great — Ἑλληνικά';
-  const root = el('div', { class: 'view alexander-view' });
-  const pill = (id) => entityPill(db.get(id));
+/* Each chapter has its own address, so it can be linked and Back works. */
+const CHAPTERS = [
+  { id: 'life', label: 'Life', title: 'His life', teaser: 'The turning points, from Pella to Babylon.', pic: 'alexander',
+    body: () => `<section id="alex-life" class="myth-section">
+      ${sectionHead('Life in outline', 'The turning points, each linked to its full entry.', `<a class="btn btn-sm" href="#/collections/alexanders-campaign">Guided tour of the campaign ${icon('arrowRight', { size: 14 })}</a>`)}
+      <ol class="alex-life">${LIFE.map(([when, title, id, text]) => `
+        <li><span class="num">${esc(when)}</span><div><a href="${entityHref(id)}">${esc(title)}</a><p>${esc(text)}</p></div></li>`).join('')}
+      </ol>
+    </section>
+    <section class="myth-section">
+      ${sectionHead('Study him in five chapters', 'Read them in order, or go straight to what you need.')}
+      <div class="alex-chapters">${CHAPTERS.slice(1).map((c, i) => `
+        <a class="panel" href="${chapterHref(c.id)}">${picHTML(c.pic, 'is-large')}<span class="eyebrow">Chapter ${i + 2}</span><strong>${esc(c.title)}</strong><span>${esc(c.teaser)}</span></a>`).join('')}
+      </div>
+      ${creditsHTML(CHAPTERS.slice(1).map((c) => c.pic), pictureName)}
+    </section>` },
+  { id: 'family', label: 'Family', title: 'His family', teaser: 'Who they were, and how nearly all of them were killed.', pic: 'olympias',
+    lede: 'Philip II married seven women, so Alexander grew up among rival heirs. Within thirty years of his death, nearly all his closest relatives had been killed.',
+    body: () => `<section id="alex-tree" class="myth-section">
+      ${sectionHead('The family tree', 'Select anyone to see who they were and what the evidence is. Roles are given in relation to Alexander.')}
+      <div class="alex-toolbar">
+        <div class="row-wrap" role="group" aria-label="Highlight on the tree">
+          ${FILTERS.map(([id, label], i) => `<button type="button" class="btn btn-sm" data-filter="${id}" aria-pressed="${i === 0}">${esc(label)}</button>`).join('')}
+        </div>
+        <ul class="alex-legend" aria-label="Key">
+          <li><i class="is-union"></i>Marriage or partnership</li>
+          <li><i class="is-descent"></i>Parent and child</li>
+          <li><i class="is-disputed"></i>Disputed or informal</li>
+          <li><i class="is-round"></i>Shows the person</li>
+          <li><i class="is-square"></i>Coin, object or place</li>
+        </ul>
+      </div>
+      <div class="alex-tree-box">
+        <div class="alex-scroll" tabindex="0" role="region" aria-label="Family tree of Alexander the Great">
+          <div class="alex-canvas" style="width:${WIDTH}px;height:${HEIGHT}px">
+            ${linesSVG()}
+            ${FAMILY.map(personNode).join('')}
+          </div>
+        </div>
+        <div class="alex-detail" aria-live="polite"></div>
+      </div>
+      <p class="alex-note">Philip’s seven wives come from a single passage of Satyrus, quoted by Athenaeus. They are arranged here for clarity, not in order of marriage, which is itself debated. Many birth dates are estimates.</p>
+      ${creditsHTML(FAMILY.map((p) => p.id), (id) => byId.get(id).name)}
+    </section>
+    <section id="alex-deaths" class="myth-section">
+      ${sectionHead('What happened to them', 'Royal blood was a claim to the empire, so each of these people was useful or dangerous to someone.')}
+      <div class="alex-table-wrap" tabindex="0" role="region" aria-label="Deaths in Alexander's family">
+        <table class="alex-table">
+          <thead><tr><th scope="col">Date</th><th scope="col">Who</th><th scope="col">What happened</th><th scope="col">Responsible</th><th scope="col">Evidence</th></tr></thead>
+          <tbody>${DEATHS.map((d) => `
+            <tr>
+              <td class="num">${esc(d.when)}</td>
+              <th scope="row"><span class="alex-who">${d.ids.map((id) => picHTML(TREE_ID[id])).join('')}<span>${d.ids.map((id) => `<a href="${entityHref(id)}">${esc(db.get(id).name)}</a>`).join(' and ')}${d.extra ? ` ${esc(d.extra)}` : ''}</span></span></th>
+              <td>${esc(d.how)}</td>
+              <td>${esc(d.by)}</td>
+              <td>${confidenceBadge(d.conf)}<small>${esc(d.cite)}</small></td>
+            </tr>`).join('')}</tbody>
+        </table>
+      </div>
+    </section>
+`, mount: mountTree },
+  { id: 'empire', label: 'Empire', title: 'How the empire was divided', teaser: 'Five maps, from his death to the death of his last general.', pic: 'ptolemy-i',
+    lede: 'Alexander left no adult heir. His generals governed in the name of two powerless kings, then fought each other for forty years until separate kingdoms emerged.',
+    body: partitionSection, mount: mountPartition },
+  { id: 'coins', label: 'Coins', title: 'Coins and mints', teaser: 'How the designs changed, and where they were struck.', pic: 'philip-iii',
+    lede: 'Alexander gave much of his empire one silver design. After his death, his generals kept it, altered it and finally put their own faces in its place.',
+    body: coinsSection, mount: mountCoins },
+  { id: 'evidence', label: 'Evidence', title: 'How we know', teaser: 'The ancient writers, and what specialists still argue about.', pic: 'plutarch-src',
+    lede: 'No history written in Alexander’s lifetime survives complete. What we know depends on later writers, inscriptions, coins and archaeology.',
+    body: () => `<section id="alex-sources" class="myth-section">
+      ${sectionHead('The ancient writers', 'Histories by people who knew Alexander are lost. The five main surviving narratives were written centuries later, using them.')}
+      <div class="alex-sources">${SOURCES.map(([id, when, gap, text]) => {
+        const s = db.getSource(id);
+        return `<article class="panel">${picHTML(id, 'is-large')}<p class="eyebrow">${esc(when)}</p><h3>${esc(s.author)}</h3><p class="alex-gap">${esc(gap)}</p><p>${esc(text)}</p></article>`;
+      }).join('')}</div>
+      ${creditsHTML(SOURCES.map(([id]) => id), (id) => db.getSource(id).author)}
+    </section>
+    <section id="alex-debates" class="myth-section">
+      ${sectionHead('Open questions', 'Where specialists disagree, and why.')}
+      <div class="alex-debates">${DEBATES.map((d) => `
+        <article class="panel">
+          <div class="alex-detail-head"><h3>${esc(d.q)}</h3>${confidenceBadge(d.conf)}</div>
+          <p>${esc(d.a)}</p>
+          <div class="row-wrap">${d.ids.map((id) => entityPill(db.get(id))).join('')}</div>
+          <p class="alex-cite"><strong>Read further:</strong> ${citeSources(d.src)}</p>
+        </article>`).join('')}</div>
+    </section>
+` },
+];
+const chapterHref = (id) => (id === 'life' ? '#/alexander' : `#/alexander/${id}`);
+const pictureName = (key) => byId.get(key)?.name || db.get(key)?.name || db.getSource(key).author;
 
-  root.innerHTML = `
-    <div class="wrap">
+/* Links from before the page had chapters name only the thing they show. */
+const chapterFor = (params, query = {}) => CHAPTERS.find((c) => c.id === params?.chapter)
+  || CHAPTERS.find((c) => c.id === ((query.person && 'family') || (query.stage && 'empire') || ((query.mints || query.coin) && 'coins') || 'life'));
+
+export async function renderAlexander(params, query) {
+  const chapter = chapterFor(params, query);
+  const next = CHAPTERS[CHAPTERS.indexOf(chapter) + 1];
+  document.title = `${chapter.id === 'life' ? '' : `${chapter.title} · `}Alexander the Great — Ἑλληνικά`;
+  const root = el('div', { class: 'view alexander-view' });
+
+  const intro = chapter.id === 'life' ? `
       <header class="alex-intro">
         <div>
           <p class="eyebrow">356–323 BC</p>
@@ -154,89 +256,28 @@ export async function renderAlexander(params, query) {
           </div>
         </div>
         <div class="alex-portrait" data-img-id="alexander-the-great">${icon('person', { size: 46 })}</div>
-      </header>
+      </header>` : `
+      <header class="alex-intro is-compact">
+        <p class="eyebrow">Alexander the Great</p>
+        <h1>${esc(chapter.title)}</h1>
+        <p class="lede">${esc(chapter.lede)}</p>
+      </header>`;
 
-      <nav class="myth-jump" aria-label="Sections on this page">
-        ${[['tree', 'Family tree'], ['deaths', 'What happened to them'], ['partition', 'Who got the empire'], ['coins', 'Coins and mints'], ['life', 'Life in outline'], ['sources', 'How we know'], ['debates', 'Open questions']]
-          .map(([id, label]) => `<a href="#/alexander" data-target="alex-${id}">${label}</a>`).join('')}
+  root.innerHTML = `
+    <div class="wrap">
+      ${intro}
+      <nav class="myth-jump alex-tabs" aria-label="Chapters">
+        ${CHAPTERS.map((c) => `<a href="${chapterHref(c.id)}"${c === chapter ? ' aria-current="page"' : ''}>${c.label}</a>`).join('')}
       </nav>
-
-      <section id="alex-tree" class="myth-section">
-        ${sectionHead('The family tree', 'Select anyone to see who they were and what the evidence is. Roles are given in relation to Alexander.')}
-        <div class="alex-toolbar">
-          <div class="row-wrap" role="group" aria-label="Highlight on the tree">
-            ${FILTERS.map(([id, label], i) => `<button type="button" class="btn btn-sm" data-filter="${id}" aria-pressed="${i === 0}">${esc(label)}</button>`).join('')}
-          </div>
-          <ul class="alex-legend" aria-label="Key">
-            <li><i class="is-union"></i>Marriage or partnership</li>
-            <li><i class="is-descent"></i>Parent and child</li>
-            <li><i class="is-disputed"></i>Disputed or informal</li>
-          </ul>
-        </div>
-        <div class="alex-tree-box">
-          <div class="alex-scroll" tabindex="0" role="region" aria-label="Family tree of Alexander the Great">
-            <div class="alex-canvas" style="width:${WIDTH}px;height:${HEIGHT}px">
-              ${linesSVG()}
-              ${FAMILY.map(personNode).join('')}
-            </div>
-          </div>
-          <div class="alex-detail" aria-live="polite"></div>
-        </div>
-        <p class="alex-note">Philip’s seven wives come from a single passage of Satyrus, quoted by Athenaeus. They are arranged here for clarity, not in order of marriage, which is itself debated. Many birth dates are estimates.</p>
-      </section>
-
-      <section id="alex-deaths" class="myth-section">
-        ${sectionHead('What happened to them', 'Royal blood was a claim to the empire, so each of these people was useful or dangerous to someone.')}
-        <div class="alex-table-wrap" tabindex="0" role="region" aria-label="Deaths in Alexander's family">
-          <table class="alex-table">
-            <thead><tr><th scope="col">Date</th><th scope="col">Who</th><th scope="col">What happened</th><th scope="col">Responsible</th><th scope="col">Evidence</th></tr></thead>
-            <tbody>${DEATHS.map((d) => `
-              <tr>
-                <td class="num">${esc(d.when)}</td>
-                <th scope="row">${d.ids.map((id) => `<a href="${entityHref(id)}">${esc(db.get(id).name)}</a>`).join(' and ')}${d.extra ? ` ${esc(d.extra)}` : ''}</th>
-                <td>${esc(d.how)}</td>
-                <td>${esc(d.by)}</td>
-                <td>${confidenceBadge(d.conf)}<small>${esc(d.cite)}</small></td>
-              </tr>`).join('')}</tbody>
-          </table>
-        </div>
-      </section>
-
-      ${partitionSection()}
-      ${coinsSection()}
-
-      <section id="alex-life" class="myth-section">
-        ${sectionHead('Life in outline', 'The turning points, each linked to its full entry.', `<a class="btn btn-sm" href="#/collections/alexanders-campaign">Guided tour of the campaign ${icon('arrowRight', { size: 14 })}</a>`)}
-        <ol class="alex-life">${LIFE.map(([when, title, id, text]) => `
-          <li><span class="num">${esc(when)}</span><div><a href="${entityHref(id)}">${esc(title)}</a><p>${esc(text)}</p></div></li>`).join('')}
-        </ol>
-      </section>
-
-      <section id="alex-sources" class="myth-section">
-        ${sectionHead('How we know', 'Histories by people who knew Alexander are lost. The five main surviving narratives were written centuries later, using them.')}
-        <div class="alex-sources">${SOURCES.map(([id, when, gap, text]) => {
-          const s = db.getSource(id);
-          return `<article class="panel"><p class="eyebrow">${esc(when)}</p><h3>${esc(s.author)}</h3><p class="alex-gap">${esc(gap)}</p><p>${esc(text)}</p></article>`;
-        }).join('')}</div>
-      </section>
-
-      <section id="alex-debates" class="myth-section">
-        ${sectionHead('Open questions', 'Where specialists disagree, and why.')}
-        <div class="alex-debates">${DEBATES.map((d) => `
-          <article class="panel">
-            <div class="alex-detail-head"><h3>${esc(d.q)}</h3>${confidenceBadge(d.conf)}</div>
-            <p>${esc(d.a)}</p>
-            <div class="row-wrap">${d.ids.map(pill).join('')}</div>
-            <p class="alex-cite"><strong>Read further:</strong> ${citeSources(d.src)}</p>
-          </article>`).join('')}</div>
-      </section>
+      ${chapter.body()}
+      ${next && chapter.id !== 'life' ? `<a class="alex-next panel" href="${chapterHref(next.id)}"><span class="eyebrow">Next chapter</span><strong>${esc(next.title)} ${icon('arrowRight', { size: 18 })}</strong><span>${esc(next.teaser)}</span></a>` : ''}
     </div>`;
 
-  root.__mount = () => mount(root, query);
+  root.__mount = () => chapter.mount?.(root, query);
   return root;
 }
 
-function mount(root, query) {
+function mountTree(root, query) {
   const scroller = root.querySelector('.alex-scroll');
   const detail = root.querySelector('.alex-detail');
   const people = [...root.querySelectorAll('.alex-person')];
@@ -247,6 +288,7 @@ function mount(root, query) {
     for (const b of people) b.setAttribute('aria-pressed', String(b.dataset.person === id));
     for (const l of lines) l.classList.toggle('is-active', l.dataset.people.split(' ').includes(id));
     detail.innerHTML = detailHTML(byId.get(id));
+    hydrateFiles(detail);
   };
   for (const b of people) b.addEventListener('click', () => {
     // Pinned only once someone is chosen, so it never covers an untouched tree.
@@ -264,27 +306,16 @@ function mount(root, query) {
     });
   }
 
-  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  for (const link of root.querySelectorAll('[data-target]')) {
-    link.addEventListener('click', (event) => {
-      event.preventDefault();
-      root.querySelector(`#${link.dataset.target}`)?.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
-    });
-  }
-
-  mountPartition(root, query);
-  mountCoins(root, query);
-
   const asked = byId.has(query?.person) ? query.person : null;
   select(asked || 'alexander');
   centre(asked || 'alexander');
   if (asked) {
     detail.classList.add('is-pinned');
-    // After the router's own scroll-to-top.
-    setTimeout(() => {
+    // The router scrolls to the top in the next frame, so wait for the one after.
+    requestAnimationFrame(() => requestAnimationFrame(() => {
       const card = root.querySelector(`[data-person="${asked}"]`);
       card?.scrollIntoView({ block: 'center', inline: 'center' });
       card?.focus({ preventScroll: true });
-    }, 0);
+    }));
   }
 }

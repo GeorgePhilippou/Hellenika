@@ -11,6 +11,8 @@ import { entityHref } from '../router.js';
 import { sectionHead, confidenceBadge } from '../components/ui.js';
 import { LAND } from './alexander-coast.js';
 import { MAP_W, projection } from './alexander-partition-map.js';
+import { commonsPage } from './alexander-pictures.js';
+import { hydrateFiles } from '../components/images.js';
 import { VIEWS, MINTS, PERIODS, COINS } from './alexander-coins.js';
 
 const mintById = new Map(MINTS.map((m) => [m.id, m]));
@@ -68,17 +70,15 @@ const tableHTML = (period) => `
         <td>${m.d ? `${unsure} ` : ''}${esc(m.note)}</td></tr>`).join('')}</tbody>
   </table>`;
 
-const commons = (file) => `https://commons.wikimedia.org/wiki/${encodeURIComponent(`File:${file}`.replace(/ /g, '_'))}`;
-
 const photoHTML = (p) => `
   <figure class="inline-figure" data-img-file="${esc(p.file)}" data-img-alt="${esc(p.cap)}">
     <figcaption>${esc(p.cap)}
-      <small>Photo: <a href="${esc(commons(p.file))}" target="_blank" rel="noopener noreferrer">${esc(p.by)}</a>, ${esc(p.licence)}</small>
+      <small>Photo: <a href="${esc(commonsPage(p.file))}" target="_blank" rel="noopener noreferrer">${esc(p.by)}</a>, ${esc(p.licence)}</small>
     </figcaption>
   </figure>`;
 
 const coinHTML = (c) => `
-  <li class="coin-card${c.photos.length ? '' : ' no-photo'}" id="coin-${c.id}">
+  <article class="coin-card${c.photos.length ? '' : ' no-photo'}">
     ${c.photos.length ? `<div class="coin-photos">${c.photos.map(photoHTML).join('')}</div>` : ''}
     <div>
       <div class="coin-head"><div><span class="coin-when">${esc(c.when)}</span><h4>${esc(c.title)}</h4></div>${confidenceBadge(c.conf)}</div>
@@ -86,13 +86,28 @@ const coinHTML = (c) => `
       <p><strong>Why it matters:</strong> ${esc(c.change)}</p>
       <p class="alex-cite"><strong>Evidence:</strong> ${cite(c.src)}. <a href="${entityHref(c.entity)}">${esc(db.get(c.entity).name)} ${icon('arrowRight', { size: 12 })}</a></p>
     </div>
-  </li>`;
+  </article>`;
+
+const coinButton = (c, i) => `
+  <button type="button" data-coin="${c.id}" aria-pressed="false">
+    <span class="coin-thumb"${c.photos.length ? ` data-img-file="${esc(c.photos[0].file)}" data-img-thumb` : ''}>${c.photos.length ? '' : 'No free photograph'}</span>
+    <strong>${i + 1}. ${esc(c.title)}</strong><span>${esc(c.when)}</span>
+  </button>`;
 
 export function coinsSection() {
   return `
+    <section id="alex-designs" class="myth-section">
+      ${sectionHead('How the coins changed', 'Eleven designs in order, from Alexander’s father to the cities that copied Alexander for two centuries. Coins were made at the time, so they are some of the best evidence for this period.')}
+      <div class="coin-strip" role="group" aria-label="Choose a coin design">${COINS.map(coinButton).join('')}</div>
+      <div class="coin-detail" aria-live="polite"></div>
+      <div class="coin-steps">
+        <button type="button" class="btn btn-sm" data-step="-1">${icon('arrowLeft', { size: 14 })} Previous design</button>
+        <button type="button" class="btn btn-sm" data-step="1">Next design ${icon('arrowRight', { size: 14 })}</button>
+      </div>
+      <p class="alex-note">A tetradrachm is a large silver coin worth four drachms. A stater is the standard gold coin. Photographs show one example of each design.</p>
+    </section>
     <section id="alex-coins" class="myth-section">
-      ${sectionHead('Coins and mints', 'Where Alexander’s coins were struck, and how their designs changed as his generals became kings. Coins are some of the best evidence for this period, because they were made at the time.')}
-      <h3 class="part-sub">Where the mints were</h3>
+      ${sectionHead('Where the mints were', 'Alexander’s coins were struck in many cities, and his generals took the mints over. Step through four periods.')}
       <div class="part-stages" role="group" aria-label="Choose a period">
         ${PERIODS.map((p) => `<button type="button" data-period="${p.id}" aria-pressed="false"><strong>${esc(p.when)}</strong><span>${esc(p.title)}</span></button>`).join('')}
       </div>
@@ -116,10 +131,6 @@ export function coinsSection() {
         <summary>Mints as a table: <span class="part-when"></span></summary>
         <div class="alex-table-wrap" tabindex="0" role="region" aria-label="Mints in this period"></div>
       </details>
-
-      <h3 class="part-sub">How the coins changed</h3>
-      <p class="alex-note">A tetradrachm is a large silver coin worth four drachms. A stater is the standard gold coin. Photographs show one example of each design.</p>
-      <ol class="coin-list">${COINS.map(coinHTML).join('')}</ol>
     </section>`;
 }
 
@@ -168,5 +179,28 @@ export function mountCoins(root, query) {
   scroller.addEventListener('click', (e) => { picked = mintAt(e); show(picked); });
 
   setPeriod(period);
-  if (query?.mints) setTimeout(() => box.scrollIntoView({ block: 'start' }), 0);
+  mountDesigns(root, query);
+  // The router scrolls to the top in the next frame, so wait for the one after.
+  if (query?.mints) requestAnimationFrame(() => requestAnimationFrame(() => box.scrollIntoView({ block: 'start' })));
+}
+
+function mountDesigns(root, query) {
+  const box = root.querySelector('#alex-designs');
+  const buttons = [...box.querySelectorAll('[data-coin]')];
+  const steps = [...box.querySelectorAll('[data-step]')];
+  let at = 0;
+  const pick = (i) => {
+    at = i;
+    buttons.forEach((b, j) => b.setAttribute('aria-pressed', String(j === at)));
+    steps[0].disabled = at === 0;
+    steps[1].disabled = at === COINS.length - 1;
+    const detail = box.querySelector('.coin-detail');
+    detail.innerHTML = coinHTML(COINS[at]);
+    hydrateFiles(detail);
+  };
+  buttons.forEach((b, i) => b.addEventListener('click', () => pick(i)));
+  for (const s of steps) s.addEventListener('click', () => pick(at + Number(s.dataset.step)));
+  // Opens on Alexander's own silver, the coin the rest are compared with.
+  const asked = COINS.findIndex((c) => c.id === (query?.coin || 'silver'));
+  pick(Math.max(0, asked));
 }
