@@ -13,6 +13,7 @@ import * as db from '../db.js';
 import { periods, primaryPeriodAt } from '../../data/periods.js';
 import { go, entityHref } from '../router.js';
 import * as store from '../store.js';
+import { TREE_ID } from './alexander-family.js';
 import { createGraph } from '../components/graph.js';
 import { createMap } from '../components/map-canvas.js';
 import {
@@ -88,6 +89,7 @@ function heroHTML(e, sections) {
           <div class="entity-actions">
             ${mapBtn}
             ${e.start != null && !e.modern ? `<a class="btn btn-sm" href="#/timeline?at=${encodeURIComponent(e.id)}">${icon('timeline', { size: 15 })} On the timeline</a>` : ''}
+            ${TREE_ID[e.id] ? `<a class="btn btn-sm" href="#/alexander?person=${TREE_ID[e.id]}">${icon('graph', { size: 15 })} In the family tree</a>` : ''}
             <button class="btn btn-sm" id="act-save" aria-pressed="${bookmarked}">
               ${icon('bookmark', { size: 15 })} ${bookmarked ? 'Saved' : 'Save'}
             </button>

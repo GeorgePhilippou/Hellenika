@@ -66,7 +66,10 @@ depicts servant in:servant depicted by|created helots:helots created by|defends:
 celebrated victors at:victors celebrated by|victor in:victor|competitor in:competitor|modelled on:model for|occasion for:occasioned by|cupbearer in:cupbearer|made for:recipient|set at:setting of|workshop quarter for:workshop quarter
 end of ancient:ancient end marked by|founder of Neoplatonism in:Neoplatonist founder|algebra in:algebraist|centre of medicine in:medical centre|leader of Achaean League:led by|league in:league|Achaean League victor at:Achaean League victory
 fought Achaean League:fought by the League|broke up:broken up by|capital of Arcadian League:capital|general of Achaean League:general|opposed then allied with:opposed then allied with|writers from:writer|handed to Persia:received by Persia
-rival in:rival|same society as:same society as|carried west:carried west by|married in:marriage|king in:king`;
+rival in:rival|same society as:same society as|carried west:carried west by|married in:marriage|king in:king
+killed on the orders of:ordered the killing of|killed at the urging of:urged the killing of|killed by the faction of:faction killed|forced to suicide by:forced the suicide of
+reigned under the regency of:regent for|king during:reigning king|claimant during:claimant to the throne|besieged at Pydna with:besieged at Pydna with|captured after:led to the capture of|raised at:where raised|married at:place of marriage of|imprisoned at:place of imprisonment of
+grandson of:grandparent of|granddaughter of:grandparent of|half-brother of:half-sibling of|half-sister of:half-sibling of`;
 
 export const MORE_INVERSES = Object.fromEntries(
   PAIRS.split(/[|\n]/).map((p) => p.split(':')),

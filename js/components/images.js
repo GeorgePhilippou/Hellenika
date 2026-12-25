@@ -274,6 +274,7 @@ export async function hydrateImages(root, lookup) {
   const cardNodes = [...root.querySelectorAll('[data-img-id]')];
   const heroNodes = [...root.querySelectorAll('[data-hero-img-id]')];
   const titleNodes = [...root.querySelectorAll('[data-img-title]')];
+  hydrateFiles([...root.querySelectorAll('[data-img-file]')]);
   if (!cardNodes.length && !heroNodes.length && !titleNodes.length) return;
 
   const ids = new Set([
@@ -301,6 +302,20 @@ export async function hydrateImages(root, lookup) {
     if (img?.src) paintInline(node, img);
     else node.remove(); // no photo found -- an empty captioned box would look broken
   }
+}
+
+/* Named Commons files, for views that choose an exact photograph. The caller
+   supplies the caption, author and licence, so a node with no photo is left
+   alone and keeps its text and link. */
+async function hydrateFiles(nodes) {
+  if (!nodes.length) return;
+  try {
+    const found = await queryFiles(nodes.map((n) => `File:${n.dataset.imgFile}`), THUMB_SIZE);
+    for (const node of nodes) {
+      const img = found.get(`File:${node.dataset.imgFile}`);
+      if (img?.src) paintInline(node, img);
+    }
+  } catch { /* offline: captions and links remain */ }
 }
 
 function paintCard(node, img) {
@@ -377,7 +392,7 @@ function paintInline(node, img) {
   zoom.dataset.lightboxPage = img.page;
 
   const photo = new Image();
-  photo.alt = '';
+  photo.alt = node.dataset.imgAlt || '';
   photo.loading = 'lazy';
   photo.decoding = 'async';
   photo.src = img.src;

@@ -2330,3 +2330,216 @@ button.mt-step:focus-visible { outline: 2px solid var(--accent); outline-offset:
   .map-wrap:not(:fullscreen) .map-era .s { display: none; }
   .map-wrap:not(:fullscreen) .map-era { max-width: 62%; }
 }
+
+/* ============================================================
+   Alexander the Great
+   ============================================================ */
+.alexander-view { --tint: var(--p-alexander); }
+.alexander-view .myth-section { scroll-margin-top: calc(var(--topbar-h) + 84px); }
+.alex-intro {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(200px, 300px);
+  gap: var(--s-10); align-items: center; margin-bottom: var(--s-10);
+}
+.alex-intro h1 { margin-block: var(--s-2) var(--s-5); font-size: clamp(2.6rem, 6vw, 4.6rem); line-height: 1; }
+.alex-intro .lede { max-width: 58ch; margin-bottom: var(--s-6); }
+.alex-portrait {
+  position: relative; aspect-ratio: 4 / 5; overflow: hidden; display: grid; place-items: center;
+  border: 1px solid var(--border); border-radius: var(--r-lg);
+  background: var(--surface-2); color: var(--text-3); box-shadow: var(--sh-2);
+}
+.alex-portrait .ecard-photo { object-fit: cover; object-position: center 25%; }
+.alex-portrait.has-photo .ecard-photo { opacity: 1; }
+
+.alex-toolbar {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: var(--s-3) var(--s-6); margin-bottom: var(--s-4);
+}
+.alex-toolbar .btn[aria-pressed="true"] { border-color: var(--tint); background: color-mix(in srgb, var(--tint) 12%, var(--surface)); color: var(--text); }
+.alex-legend { display: flex; flex-wrap: wrap; gap: var(--s-2) var(--s-4); margin: 0; padding: 0; list-style: none; color: var(--text-2); font-size: var(--fs-xs); }
+.alex-legend li { display: flex; align-items: center; gap: 7px; }
+.alex-legend i { width: 24px; border-top: 2px solid var(--text-3); }
+.alex-legend i.is-union { border-color: var(--p-mycenaean); }
+.alex-legend i.is-disputed { border-top-style: dashed; }
+
+.alex-tree-box { border: 1px solid var(--border); border-radius: var(--r-lg); background: var(--surface); box-shadow: var(--sh-1); }
+.alex-scroll { overflow-x: auto; padding: var(--s-5) var(--s-3); border-radius: var(--r-lg) var(--r-lg) 0 0; }
+.alex-canvas { position: relative; margin-inline: auto; }
+.alex-lines { position: absolute; inset: 0; transition: opacity var(--t-med); }
+.alex-lines.is-dimmed { opacity: .35; }
+.alex-line { fill: none; stroke: var(--text-3); stroke-width: 1.5; stroke-linejoin: round; }
+.alex-line.is-union { stroke: var(--p-mycenaean); }
+.alex-line.is-disputed { stroke-dasharray: 5 4; }
+.alex-line.is-active { stroke-width: 3; }
+
+.alex-person {
+  position: absolute; display: flex; flex-direction: column; justify-content: center; gap: 1px;
+  padding: 5px 8px; text-align: center; cursor: pointer; font: inherit; line-height: 1.25;
+  color: var(--text); background: var(--surface-2);
+  border: 1px solid var(--border-strong); border-radius: var(--r-sm);
+  transition: opacity var(--t-med), border-color var(--t-fast), background var(--t-fast);
+}
+.alex-person:hover { border-color: var(--tint); background: var(--surface-hover); }
+.alex-person[aria-pressed="true"] { border-color: var(--tint); box-shadow: 0 0 0 2px var(--tint); }
+.alex-person.is-disputed { border-style: dashed; }
+.alex-person.is-focus { background: var(--p-alexander); border-color: var(--p-alexander); color: #fff; }
+.alex-person.is-focus[aria-pressed="true"] { box-shadow: 0 0 0 2px var(--surface), 0 0 0 4px var(--p-alexander); }
+.alex-person.is-focus span { color: inherit; }
+.alex-person.is-dimmed { opacity: .3; }
+.alex-person.is-dimmed:is(:hover, :focus-visible, [aria-pressed="true"]) { opacity: 1; }
+.alex-person strong { font-family: var(--font-display); font-size: .95rem; line-height: 1.15; }
+.alex-role, .alex-dates, .alex-spouse { color: var(--text-2); font-size: var(--fs-xxs); }
+.alex-spouse { font-style: italic; line-height: 1.15; }
+
+.alex-detail {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--s-4);
+  padding: var(--s-3) var(--s-5);
+  border-top: 1px solid var(--border); border-radius: 0 0 var(--r-lg) var(--r-lg);
+  background: var(--surface);
+}
+.alex-detail.is-pinned { position: sticky; bottom: 0; z-index: 5; box-shadow: 0 -6px 18px rgba(20, 18, 15, .10); }
+.alex-detail h3 { margin: 0 0 var(--s-1); font-size: 1.15rem; }
+.alex-detail h3 span { color: var(--text-3); font-family: var(--font-ui); font-size: var(--fs-sm); font-weight: 400; }
+.alex-detail-side { display: flex; flex-direction: column; align-items: flex-end; gap: var(--s-2); }
+.alex-detail p { margin: 0 0 var(--s-1); max-width: 86ch; color: var(--text-2); font-size: var(--fs-sm); line-height: 1.55; }
+.alex-detail-head { display: flex; align-items: flex-start; justify-content: space-between; gap: var(--s-3); margin-bottom: var(--s-2); }
+.alex-detail-head h3 { margin: 0; font-size: 1.15rem; }
+.alex-detail-head .conf { flex-shrink: 0; }
+.alexander-view p.alex-cite { color: var(--text-3); font-size: var(--fs-xs); }
+.alex-note { max-width: 80ch; margin-top: var(--s-4); color: var(--text-3); font-size: var(--fs-sm); }
+
+.alex-table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: var(--r-lg); background: var(--surface); }
+.alex-table { width: 100%; min-width: 820px; border-collapse: collapse; font-size: var(--fs-sm); line-height: 1.5; }
+.alex-table th, .alex-table td { padding: var(--s-3) var(--s-4); text-align: left; vertical-align: top; }
+.alex-table thead th { color: var(--text-3); font-size: var(--fs-xs); font-weight: 600; }
+.alex-table tbody tr { border-top: 1px solid var(--border); }
+.alex-table tbody th { width: 24%; font-weight: 600; }
+.alex-table td { color: var(--text-2); }
+.alex-table td.num { white-space: nowrap; }
+.alex-table small { display: block; margin-top: 4px; color: var(--text-3); font-size: var(--fs-xs); }
+
+.alex-life { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 var(--s-10); margin: 0; padding: 0; list-style: none; }
+.alex-life li { display: grid; grid-template-columns: 68px minmax(0, 1fr); gap: var(--s-3); padding-block: var(--s-3); border-top: 1px solid var(--border); }
+.alex-life .num { color: var(--text-3); font-size: var(--fs-sm); line-height: 1.7; }
+.alex-life a { font-weight: 600; }
+.alex-life p { margin: 2px 0 0; color: var(--text-2); font-size: var(--fs-sm); line-height: 1.5; }
+
+.alex-sources { display: grid; grid-template-columns: repeat(auto-fit, minmax(205px, 1fr)); gap: var(--s-4); }
+.alex-debates { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-4); }
+.alex-sources .panel, .alex-debates .panel { padding: var(--s-5); }
+.alex-sources h3 { margin: var(--s-1) 0 0; font-size: 1.15rem; }
+.alex-sources p:not(.eyebrow), .alex-debates p { margin: 0 0 var(--s-3); color: var(--text-2); font-size: var(--fs-sm); line-height: 1.55; }
+.alex-sources p.alex-gap { color: var(--accent-text); font-size: var(--fs-xs); }
+.alex-debates p.alex-cite { margin: var(--s-3) 0 0; }
+
+@media (max-width: 760px) {
+  .alex-intro { grid-template-columns: 1fr; gap: var(--s-6); }
+  .alex-portrait { max-width: 220px; }
+  .alex-life, .alex-debates { grid-template-columns: 1fr; }
+  .alex-detail { grid-template-columns: 1fr; gap: var(--s-2); max-height: 46vh; overflow-y: auto; padding: var(--s-4); }
+  .alex-detail-side { flex-flow: row wrap; align-items: center; }
+}
+
+/* Alexander: who got the empire. Ruler colours were checked for colour-blind
+   separation in each theme; every fill is also named on the map or in the table. */
+#alex-partition, #alex-coins {
+  --part-ptolemy: #257de0; --part-seleucus: #00a585; --part-antigonus: #c0355a;
+  --part-lysimachus: #f2a600; --part-cassander: #7a3fb0; --part-other: #a79f92;
+  --part-land: #ece5d8; --part-water: #d3e2ea;
+}
+:root[data-theme="dark"] #alex-partition, :root[data-theme="dark"] #alex-coins {
+  --part-ptolemy: #3f96f2; --part-seleucus: #0aa88a; --part-antigonus: #c93a5e;
+  --part-lysimachus: #c98a10; --part-cassander: #8d4bc6; --part-other: #6d675e;
+  --part-land: #2c2925; --part-water: #14202a;
+}
+.part-stages { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: var(--s-2); margin-bottom: var(--s-4); }
+.part-stages button {
+  display: flex; flex-direction: column; gap: 2px; padding: var(--s-3); text-align: left; cursor: pointer;
+  border: 1px solid var(--border); border-radius: var(--r-md); background: var(--surface); color: var(--text);
+}
+.part-stages button:hover { background: var(--surface-hover); }
+.part-stages button[aria-pressed="true"] { border-color: var(--tint); box-shadow: 0 0 0 1px var(--tint); }
+.part-stages strong { font-family: var(--font-display); font-size: 1.1rem; }
+.part-stages span { color: var(--text-2); font-size: var(--fs-xs); line-height: 1.35; }
+.part-box { overflow: hidden; border: 1px solid var(--border); border-radius: var(--r-lg); background: var(--surface); box-shadow: var(--sh-1); }
+.part-text { padding: var(--s-5) var(--s-5) 0; }
+.part-text p, .part-detail p { max-width: 86ch; margin: 0 0 var(--s-2); color: var(--text-2); font-size: var(--fs-sm); line-height: 1.55; }
+.part-box .alex-toolbar { margin: 0; padding: var(--s-3) var(--s-5) var(--s-4); }
+.alex-legend i.part-key, .part-key {
+  display: inline-block; flex: none; width: 14px; height: 14px; border: 0; border-radius: 3px; background: var(--house);
+}
+.part-table .part-key { margin-right: 8px; vertical-align: -2px; }
+.alex-legend i.part-key.is-hatched {
+  border: 1px solid var(--text-3);
+  background: repeating-linear-gradient(135deg, var(--text-2) 0 1.5px, transparent 1.5px 5px);
+}
+.part-scroll { overflow-x: auto; border-block: 1px solid var(--border); background: var(--part-water); }
+.part-svg { display: block; width: 100%; min-width: 760px; height: auto; }
+.part-land, .part-isle { fill: var(--part-land); }
+.part-sea { fill: var(--part-water); }
+.part-region { cursor: pointer; }
+.part-fill { fill: var(--house); stroke: var(--surface); stroke-width: 1.5; stroke-linejoin: round; }
+.part-hatch { fill: url(#part-hatch); pointer-events: none; }
+#part-hatch line { stroke: var(--surface); stroke-width: 2.6; opacity: .6; }
+.part-region.is-active .part-fill { stroke: var(--text); stroke-width: 3; }
+.part-outline { fill: none; stroke: var(--text); stroke-width: 3; stroke-linejoin: round; pointer-events: none; }
+.part-labels { pointer-events: none; }
+.part-labels text {
+  fill: var(--text); stroke: var(--surface); stroke-width: 3.5; stroke-linejoin: round; paint-order: stroke;
+  font-family: var(--font-ui); font-size: 12px; text-anchor: middle;
+}
+.part-labels .part-who { font-weight: 700; }
+.part-detail { min-height: 5.2em; padding: var(--s-4) var(--s-5) var(--s-3); }
+.part-flag { color: var(--accent-text); font-size: var(--fs-xs); font-weight: 600; }
+.part-details { margin-top: var(--s-4); }
+.part-details summary { margin-bottom: var(--s-3); cursor: pointer; font-weight: 600; }
+.part-sub { margin: var(--s-8) 0 var(--s-4); }
+.part-table { min-width: 620px; }
+
+@media (max-width: 760px) {
+  .part-stages { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .part-text { padding-inline: var(--s-4); }
+  .part-box .alex-toolbar, .part-detail { padding-inline: var(--s-4); }
+}
+
+/* ---------- Alexander: mints and coins ---------- */
+#alex-coins .part-stages { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.mint { cursor: pointer; }
+.mint-hit { fill: transparent; }
+.mint-dot { fill: var(--text-2); stroke: var(--surface); stroke-width: 2; }
+.mint.is-new .mint-dot { fill: var(--accent); }
+.mint.is-unsure .mint-dot { fill: var(--surface); stroke: var(--text-2); stroke-width: 3; }
+.mint.is-unsure.is-new .mint-dot { stroke: var(--accent); }
+.mint.is-active .mint-dot { stroke: var(--text); stroke-width: 3.5; }
+.mint text {
+  fill: var(--text); stroke: var(--part-land); stroke-width: 3.5; stroke-linejoin: round; paint-order: stroke;
+  font-family: var(--font-ui); font-size: 13px;
+}
+.mint.is-new text { font-weight: 700; }
+.alex-legend i.mint-key { width: 12px; height: 12px; border: 0; border-radius: 50%; background: var(--text-2); }
+.alex-legend i.mint-key.is-new { background: var(--accent); }
+.alex-legend i.mint-key.is-unsure { border: 3px solid var(--text-2); background: transparent; }
+.coin-list { display: grid; gap: var(--s-4); margin: 0; padding: 0; list-style: none; }
+.coin-card {
+  display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: var(--s-5); padding: var(--s-5);
+  border: 1px solid var(--border); border-radius: var(--r-lg); background: var(--surface); box-shadow: var(--sh-1);
+}
+.coin-card.no-photo { grid-template-columns: minmax(0, 1fr); }
+.coin-photos { display: grid; gap: var(--s-3); align-content: start; }
+.coin-photos .inline-figure { overflow: visible; aspect-ratio: auto; margin: 0; border: 0; background: none; }
+.coin-photos .inline-figure-photo { position: relative; height: 170px; overflow: hidden; border-radius: var(--r-md); background: #fff; }
+.coin-photos .inline-figure-zoom img { object-fit: contain; }
+.coin-photos .hero-photo-cred { display: none; } /* the caption carries the full credit */
+.coin-photos figcaption { position: static; padding: var(--s-2) 0 0; background: none; color: var(--text); }
+.coin-photos figcaption small { display: block; color: var(--text-2); }
+.coin-when { color: var(--accent-text); font-size: var(--fs-sm); font-weight: 600; }
+.coin-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--s-2); }
+.coin-head h4 { margin: 0; font-family: var(--font-display); font-size: 1.3rem; }
+.coin-card dl { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 6px var(--s-4); margin: var(--s-3) 0; font-size: var(--fs-sm); line-height: 1.5; }
+.coin-card dt { color: var(--text-2); font-weight: 600; }
+.coin-card dd { margin: 0; }
+.coin-card p { max-width: 74ch; margin: 0 0 var(--s-2); font-size: var(--fs-sm); line-height: 1.55; }
+
+@media (max-width: 760px) {
+  #alex-coins .part-stages { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .coin-card { grid-template-columns: minmax(0, 1fr); padding: var(--s-4); }
+}

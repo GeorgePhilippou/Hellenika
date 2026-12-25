@@ -35,4 +35,11 @@ ids:
   - nausiphanes
   - timon-of-phlius
   - anaxarchus
+  - cleopatra-of-macedon
+  - cynane
+  - adea-eurydice
+  - stateira
+  - barsine
+  - heracles-of-macedon
+  - cleopatra-eurydice
 ---

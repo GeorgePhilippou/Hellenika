@@ -40,6 +40,25 @@ check('map opens on an AD year', await until(() =>
 check('map list has no dead links', [...doc().querySelectorAll('.map-list > a')]
   .every((a) => win.Hellenika.db.has(decodeURIComponent(a.hash.slice(4)))));
 
+await goTo('#/alexander?person=roxana');
+check('family tree opens on the person asked for', await until(() =>
+  $('.alex-detail h3')?.textContent.includes('Roxana')));
+
+await goTo('#/alexander?stage=ipsus');
+check('partition map redraws for each date', await until(() => {
+  const holder = () => $('[data-region="syria"] title')?.textContent;
+  if (!holder()?.includes('Seleucus')) return false;
+  $('[data-stage="triparadeisos"]').click();
+  return holder().includes('Laomedon');
+}));
+
+await goTo('#/alexander?mints=first');
+check('mint map changes with the period', await until(() => {
+  if (!$('[data-mint="tarsus"]') || $('[data-mint="antioch"]')) return false;
+  $('[data-period="successors"]').click();
+  return !!$('[data-mint="antioch"]');
+}));
+
 check('no script errors', errors.length === 0);
 out.textContent = `${results.join('\n')}\n${errors.join('\n')}`;
 document.title = results.some((r) => r.startsWith('FAIL')) ? 'FAIL' : 'PASS';

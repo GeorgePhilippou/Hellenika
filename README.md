@@ -38,14 +38,14 @@ npm test             # content, geo, journey, map, study and reader-facing check
 
 | | |
 |---|---|
-| Entities | 820 |
-| Relationships | 3,975 (authored and automatically derived inverse links) |
-| Evidence-tagged claims | 3,576 |
-| Sources cited | 425 |
+| Entities | 830 |
+| Relationships | 4,028 (authored and automatically derived inverse links) |
+| Evidence-tagged claims | 3,623 |
+| Sources cited | 439 |
 | Mapped locations | 621 |
 | Curated collections | 11 |
 
-By kind: 15 periods · 23 themes · 252 people · 73 cities · 82 sites · 79 artefacts ·
+By kind: 15 periods · 23 themes · 262 people · 73 cities · 82 sites · 79 artefacts ·
 71 events · 34 battles · 12 wars · 43 texts · 81 myths · 35 deities · 3 empires ·
 1 kingdom · 3 writing systems · 1 language · 12 regions.
 
@@ -116,7 +116,7 @@ js/
     map-canvas.js        historical map with time-driven territories
     graph.js             force-directed relationship graph
     ui.js                shared HTML fragments
-  views/            one module per route (home, timeline, map, explore, mythology, philosophy, ...)
+  views/            one module per route (home, timeline, map, explore, alexander, mythology, philosophy, ...)
 data/
   periods · people · places · events · artefacts · texts · myth · culture
   sources · collections · quizzes · geo · journeys · world · images

@@ -14,6 +14,7 @@ import { renderMap } from './views/map.js';
 import { renderExplore } from './views/explore.js';
 import { renderMythology } from './views/mythology.js';
 import { renderPhilosophy } from './views/philosophy.js';
+import { renderAlexander } from './views/alexander.js';
 import { renderEntity } from './views/entity.js';
 import { renderCollections, renderCollection } from './views/collections.js';
 import { renderSources } from './views/sources.js';
@@ -28,6 +29,7 @@ const NAV = [
   { path: '/timeline', label: 'Timeline', icon: 'timeline' },
   { path: '/map', label: 'Map', icon: 'map' },
   { path: '/explore', label: 'Explore', icon: 'compass' },
+  { path: '/alexander', label: 'Alexander', icon: 'person' },
   { path: '/mythology', label: 'Mythology', icon: 'myth' },
   { path: '/philosophy', label: 'Philosophy', icon: 'quote' },
   { path: '/sources', label: 'Sources', icon: 'source' },
@@ -228,6 +230,7 @@ route('/map/:mode', mount(renderMap));
 // redirect anyone with the old page bookmarked or linked.
 route('/world', () => go('/map'));
 route('/explore', mount(renderExplore));
+route('/alexander', mount(renderAlexander));
 route('/mythology', mount(renderMythology));
 route('/philosophy', mount(renderPhilosophy));
 route('/e/:id', mount(renderEntity));

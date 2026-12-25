@@ -56,6 +56,12 @@
 }
 @keyframes nav-underline { from { transform: scaleX(0); } to { transform: none; } }
 
+/* Nine links only just fit between the menu-button breakpoint and here. */
+@media (min-width: 901px) and (max-width: 1020px) {
+  .nav { gap: 0; }
+  .nav a { padding-inline: 6px; }
+  .nav a.active::after { left: 6px; right: 6px; }
+}
 @media (max-width: 900px) { .nav { display: none; } }
 
 /* ---------- Buttons ---------- */
@@ -133,7 +139,7 @@
   .search-trigger { min-width: 0; }
   .search-trigger > span:not(#search-icon) { display: none; }
 }
-/* Between the menu-button breakpoint and a wide window the eight nav links
+/* Between the menu-button breakpoint and a wide window the nine nav links
    need the room the search label takes, or "About" is clipped off. */
 @media (min-width: 901px) and (max-width: 1240px) {
   .search-trigger { min-width: 0; flex: 0 0 auto; }
