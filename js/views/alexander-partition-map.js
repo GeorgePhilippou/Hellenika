@@ -58,16 +58,16 @@ function mapSVG(stage, viewId) {
       <title>${esc(`${r.name}: ${h.who}${h.d ? ' (uncertain or disputed)' : ''}`)}</title>
       <path class="part-fill" d="${d}"/>${h.d ? `<path class="part-hatch" d="${d}"/>` : ''}</g>`;
   };
-  const placed = REGIONS.filter((r) => viewId === 'west' || !r.small)
-    .map((r) => ({ r, who: stage.hold[r.id].who, xy: xy((viewId === 'west' && r.westAt) || r.at) }))
+  const placed = REGIONS.filter((r) => viewId === 'west' || !r.small || r.wideAt)
+    .map((r) => ({ r, who: stage.hold[r.id].who, xy: xy((viewId === 'west' ? r.westAt : r.wideAt) || r.at) }))
     .filter(({ xy: [x, y] }) => x > 40 && x < MAP_W - 40 && y > 16 && y < height - 20);
-  // A holder of several regions is named once, on the largest.
-  const seat = new Map();
-  for (const p of placed) if (!seat.has(p.who) || area(p.r.ring) > area(seat.get(p.who).r.ring)) seat.set(p.who, p);
   const labels = placed.map((p) => {
-    const [x, y] = p.xy.map((n) => n.toFixed(1));
-    return `<text x="${x}" y="${y}"><tspan class="part-name">${esc(p.r.short || p.r.name)}</tspan>${
-      seat.get(p.who) === p ? `<tspan class="part-who" x="${x}" dy="1.15em">${esc(p.who.replace(/, son of .*/, ''))}</tspan>` : ''}</text>`;
+    const name = p.r.short || p.r.name;
+    const who = p.who.replace(/, son of .*/, '');
+    // Keep long names inside the frame; bold 12px text runs to about 7.5 units a letter.
+    const half = Math.max(name.length, who.length) * 3.75 + 4;
+    const x = Math.min(Math.max(p.xy[0], half), MAP_W - half).toFixed(1);
+    return `<text x="${x}" y="${p.xy[1].toFixed(1)}"><tspan class="part-name">${esc(name)}</tspan><tspan class="part-who" x="${x}" dy="1.15em">${esc(who)}</tspan></text>`;
   });
   return `
     <svg class="part-svg" viewBox="0 0 ${MAP_W} ${height}" role="img"
@@ -123,7 +123,7 @@ export function partitionSection() {
         <div class="part-scroll" tabindex="0" role="region" aria-label="Map of the divided empire"></div>
         <div class="part-detail"></div>
       </div>
-      <p class="alex-note">Regions follow the provinces named by Diodorus. Their edges are approximate, because no ancient source records exact boundaries. The coastline is the modern one, and islands other than Cyprus are left plain. Control was often looser than a solid colour suggests.</p>
+      <p class="alex-note">Regions follow the provinces named by Diodorus. Their edges are approximate, because no ancient source records exact boundaries. The coastline is the modern one, and islands other than Cyprus are left plain. Three small regions in western Asia Minor (Hellespontine Phrygia, Lydia and Caria) are labelled only in the closer view. Control was often looser than a solid colour suggests.</p>
       <details class="part-details">
         <summary>Every region as a table: <span class="part-when"></span></summary>
         <div class="alex-table-wrap" tabindex="0" role="region" aria-label="Regions and their holders"></div>
