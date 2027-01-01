@@ -35,6 +35,7 @@ export async function renderCollections() {
               </div>
               <h3 style="font-size:1.25rem;margin-bottom:var(--s-2)">${esc(c.name)}</h3>
               <p class="small" style="color:var(--text-2)">${esc(c.summary)}</p>
+        ${c.id==='persian-wars'?'<a class="btn" href="#/persian-wars">Explore the Greco-Persian Wars →</a>':''}
             </div>
           </a>`).join('')}
       </div>

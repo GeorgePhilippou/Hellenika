@@ -88,6 +88,7 @@ function heroHTML(e, sections) {
           </div>` : ''}
           <div class="entity-actions">
             ${mapBtn}
+            ${e.id==='greco-persian-wars'||e.relations?.some(r=>r.id==='greco-persian-wars')?'<a class="btn btn-sm" href="#/persian-wars">The Greco-Persian Wars</a>':''}
             ${e.start != null && !e.modern ? `<a class="btn btn-sm" href="#/timeline?at=${encodeURIComponent(e.id)}">${icon('timeline', { size: 15 })} On the timeline</a>` : ''}
             ${TREE_ID[e.id] ? `<a class="btn btn-sm" href="#/alexander/family?person=${TREE_ID[e.id]}">${icon('graph', { size: 15 })} In the family tree</a>` : ''}
             <button class="btn btn-sm" id="act-save" aria-pressed="${bookmarked}">

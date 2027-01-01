@@ -2598,3 +2598,64 @@ button.mt-step:focus-visible { outline: 2px solid var(--accent); outline-offset:
   .alex-figure .inline-figure-photo { grid-row: 1; height: 96px; }
   .alex-figure figcaption { grid-column: 1 / -1; grid-row: 3; }
 }
+
+/* The Greco-Persian Wars */
+.pw { --tint: var(--aegean-600); padding-bottom: var(--s-16); }
+.pw .alex-tabs { display:flex; flex-wrap:wrap; gap:4px; justify-content:flex-start; margin-bottom:var(--s-6); }
+.pw .alex-tabs a[aria-current] { background:var(--tint); }
+.pw figure { margin:0; min-width:0; }
+.pw .pw-hero { grid-template-columns: minmax(0,1.55fr) minmax(0,1fr); }
+.pw-hero img { display:block; width:100%; height:auto; }
+.pw figcaption { margin-top:.65rem; color:var(--text-3); font-size:.84rem; }
+.pw-body h2 { margin:1.75rem 0 .85rem; font-size:clamp(1.45rem,2.4vw,2rem); }
+.pw-body h3 { margin:1rem 0 .5rem; }
+.pw-intro { max-width:76ch; }
+.pw-body p:not(.eyebrow) { line-height:1.65; color:var(--text-2); margin:0 0 .9rem; }
+.pw-body h2:first-child,.pw-body .eyebrow+h2 { margin-top:.45rem; }
+.pw .alex-life li { grid-template-columns:106px 1fr; }
+.pw .alex-life p { margin:0; }
+.pw-book { display:grid; grid-template-columns:minmax(160px, .26fr) minmax(0,1fr); gap:4%; }
+.pw-book nav { position:sticky; align-self:start; top:calc(var(--topbar-h) + 18px); max-height:calc(100dvh - var(--topbar-h) - 36px); overflow:auto; scrollbar-width:thin; }
+.pw-book nav a { display:block; color:var(--text-2); border-top:1px solid var(--border); padding:.62rem .4rem; font-size:.875rem; }
+.pw-book nav b { color:var(--accent-text); margin-right:4px; }
+.pw-book nav [aria-current] { background:var(--accent-soft); }
+.pw-entry { scroll-margin-top:calc(var(--topbar-h) + 18px); display:grid; grid-template-columns:minmax(0,2.5fr) minmax(150px,1fr); gap:5%; padding:1.8rem 0; border-top:1px solid var(--border); }
+.pw-entry aside { font-size:.88rem; }
+.pw-refs { display:grid; gap:.45rem; margin:.8rem 0; font-size:.9rem; overflow-wrap:anywhere; }
+.pw-body>.pw-refs { grid-template-columns:repeat(auto-fit,minmax(min(100%,255px),1fr)); }
+.pw-select { display:flex; flex-wrap:wrap; gap:.45rem; margin-bottom:1.3rem; }
+.pw-select [aria-pressed=true] { color:white; background:var(--aegean-700); }
+.pw-stage { display:grid; grid-template-columns:minmax(0,1.55fr) minmax(0,1fr); gap:var(--s-8); }
+.pw-canvas { overflow:auto; border-radius:8px; border:1px solid var(--border); }
+.pw-canvas svg { width:100%; display:block; }
+.pw figcaption b { display:inline-block; margin:0 1rem .5rem 0; }
+.pw figcaption b:before { content:''; display:inline-block; vertical-align:middle; width:26px; border-top:3px solid #ac4828; margin-right:6px; }
+.pw figcaption .pw-side-1:before { border-top:3px dashed var(--link); }
+.pw .alex-debates article { padding:var(--s-5); min-width:0; }
+.pw .alex-next { margin-top:2rem; }
+@media(max-width:940px){
+  .pw-stage,.pw-entry { grid-template-columns:minmax(0,1fr); gap:1rem; }
+  .pw .pw-hero { gap:1.25rem; }
+}
+@media(max-width:710px){
+  .pw .pw-hero,.pw-book { display:block; }
+  .pw .pw-hero figure { margin:1.4rem auto 0; max-width:380px; }
+  .pw-book nav { display:flex; width:100%; top:var(--topbar-h); background:var(--bg); position:sticky; }
+  .pw-book nav a { white-space:nowrap; padding:.75rem; }
+  .pw-entry { scroll-margin-top:calc(var(--topbar-h) + 56px); }
+  .pw .alex-tabs a { padding-inline:.65rem; }
+
+}
+
+.pw-select .btn[aria-pressed=true] { background:#17495f; color:#fff; transition:none; }
+.pw-intro .pw-refs { grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); }
+
+.pw-canvas.is-large { max-height:60vh; }
+.pw-canvas.is-large svg { width:175%; min-width:760px; }
+.pw-zoom { float:right; margin-bottom:.5rem; }
+.pw figcaption p { clear:both; }
+
+@media(max-width:600px){
+  .pw-zoom { display:flex; float:none; margin-bottom:.8rem; }
+  .pw .alex-tabs { border-radius:18px; }
+}

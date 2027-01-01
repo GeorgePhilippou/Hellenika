@@ -14,6 +14,7 @@ const checks = [
   'scripts/validate-alexander-family.mjs',
   'scripts/validate-alexander-partition.mjs',
   'scripts/validate-alexander-coins.mjs',
+  'scripts/validate-persian-wars.mjs',
   'scripts/validate-geo.mjs',
   'scripts/validate-journeys.mjs',
   'scripts/validate-map-lifecycle.mjs',

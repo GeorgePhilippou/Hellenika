@@ -1,0 +1,865 @@
+[
+  {
+    "id": "ionia",
+    "period": "c. 546 BC",
+    "label": "Ionia",
+    "question": "How did Greeks become subjects of a Persian king?",
+    "text": "Cyrus defeated Croesus, king of Lydia. That left the Greek cities along the western coast of what is now Turkey facing a new power inland. The Ionians and Aeolians asked Cyrus to let them live on the terms they had enjoyed under Croesus. Most had declined to help him when he needed them. He now refused their request.",
+    "context": "Imagine starting the story in Miletus instead of Athens. Your city is Greek-speaking, your neighbours across the water are Greek, and the king who can send an army to your walls rules from Asia. A generation before Marathon, being Greek and living under Persian authority already went together.",
+    "sources": [
+      {
+        "title": "Herodotus · Histories 1.141",
+        "url": "https://lexundria.com/hdt/1.141/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Encyclopaedia Iranica · Greco-Persian political relations",
+        "url": "https://www.iranicaonline.org/articles/greece-i/",
+        "type": "Secondary scholarship"
+      }
+    ],
+    "wiki": "cyrus-the-great"
+  },
+  {
+    "id": "revolt",
+    "period": "499 BC",
+    "label": "The Ionian revolt",
+    "question": "Why did the Ionians rebel?",
+    "text": "A failed expedition against Naxos put Aristagoras, the ruler of Miletus, in danger of losing office. He helped launch a revolt against Persian rule. He also surrendered his own position as tyrant and moved against other local rulers. That gave people who wanted a say in governing their cities a reason to join him.",
+    "context": "Herodotus can tell a vivid story about one man in trouble. It is harder to recover what persuaded thousands of other people to take the same risk. Aristagoras’s predicament helps explain the timing. It leaves room for different motives across the cities.",
+    "sources": [
+      {
+        "title": "Herodotus · Histories 5.35",
+        "url": "https://lexundria.com/hdt/5.35/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 5.37",
+        "url": "https://lexundria.com/hdt/5.37/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Encyclopaedia Iranica · Greco-Persian political relations",
+        "url": "https://www.iranicaonline.org/articles/greece-i/",
+        "type": "Secondary scholarship"
+      }
+    ],
+    "wiki": "ionian-revolt"
+  },
+  {
+    "id": "sardis",
+    "period": "498 BC",
+    "label": "Sardis",
+    "question": "Why did Darius single out Athens and Eretria?",
+    "text": "Both cities sent ships to help the rebels. Athens supplied twenty and Eretria five. The expedition reached Sardis, the regional centre of Persian power. Fire spread through houses with reed roofs, forcing even people who had been sheltering indoors into the streets.",
+    "context": "Herodotus says Darius ordered a servant to remind him of the Athenians at dinner. That memorable detail is hard to check. The stronger evidence for his priorities comes later, when the commanders sent across the Aegean received explicit orders concerning both cities.",
+    "sources": [
+      {
+        "title": "Herodotus · Histories 5.99",
+        "url": "https://lexundria.com/hdt/5.99/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 5.101",
+        "url": "https://lexundria.com/hdt/5.101/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 5.105",
+        "url": "https://lexundria.com/hdt/5.105/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 6.94",
+        "url": "https://lexundria.com/hdt/6.94/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 5.100",
+        "url": "https://lexundria.com/hdt/5.100/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 5.102",
+        "url": "https://lexundria.com/hdt/5.102/mcly",
+        "type": "Ancient history · Macaulay translation"
+      }
+    ],
+    "wiki": "sardis"
+  },
+  {
+    "id": "cyprus",
+    "period": "c. 497 BC",
+    "label": "Cyprus",
+    "question": "What did Cyprus have to do with the revolt?",
+    "text": "The revolt spread to Cyprus. When a Persian force arrived, the Ionians who had come to help took on the Phoenician fleet while the Cypriots fought on land near Salamis. The Ionians won at sea. On land some contingents changed sides and the rebel leader Onesilus was killed.",
+    "context": "The two results can sound contradictory until you ask what the fleets were there to protect. The Ionians still had ships, but their partners on land could no longer hold the towns. They sailed home. This Salamis was on the east coast of Cyprus, far from the strait near Athens where Xerxes would watch his fleet fight in 480.",
+    "sources": [
+      {
+        "title": "Herodotus · Histories 5.109",
+        "url": "https://lexundria.com/hdt/5.109/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 5.112",
+        "url": "https://lexundria.com/hdt/5.112/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 5.113",
+        "url": "https://lexundria.com/hdt/5.113/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 5.115",
+        "url": "https://lexundria.com/hdt/5.115/mcly",
+        "type": "Ancient history · Macaulay translation"
+      }
+    ],
+    "wiki": "salamis-cyprus"
+  },
+  {
+    "id": "miletus",
+    "period": "494 BC",
+    "label": "Miletus falls",
+    "question": "Why did the fighting continue after the revolt failed?",
+    "text": "Victory at sea off Lade allowed the Persians to besiege and take Miletus. That broke the main centre of rebellion. It still left the cities that had helped the rebels across the Aegean outside the king’s control.",
+    "context": "Punishing those cities and securing wider submission could serve the same purpose. Herodotus explicitly distinguishes the grievances Darius could cite from his ambition to extend his authority. That distinction is the historian’s interpretation of Persian policy.",
+    "sources": [
+      {
+        "title": "Herodotus · Histories 6.18",
+        "url": "https://lexundria.com/hdt/6.18/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 6.94",
+        "url": "https://lexundria.com/hdt/6.94/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Encyclopaedia Iranica · Greco-Persian political relations",
+        "url": "https://www.iranicaonline.org/articles/greece-i/",
+        "type": "Secondary scholarship"
+      }
+    ],
+    "wiki": "miletus"
+  },
+  {
+    "id": "athos",
+    "period": "492 BC",
+    "label": "Mount Athos",
+    "question": "Was Marathon the first Persian attempt?",
+    "text": "There had already been a major expedition along the northern Aegean. Mardonius took Thasos and extended Persian control in Macedonia. A storm then wrecked much of his fleet as it rounded Mount Athos. His army also suffered a night attack and he withdrew.",
+    "context": "The usual count of two invasions starts with the expedition that landed at Marathon in 490. The earlier campaign matters because it shows the choice facing Persian commanders. They could follow the coast with an army and fleet, or carry troops directly across the islands. Each route exposed them to different dangers.",
+    "sources": [
+      {
+        "title": "Herodotus · Histories 6.44",
+        "url": "https://lexundria.com/hdt/6.44/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 6.45",
+        "url": "https://lexundria.com/hdt/6.45/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Encyclopaedia Iranica · Greco-Persian political relations",
+        "url": "https://www.iranicaonline.org/articles/greece-i/",
+        "type": "Secondary scholarship"
+      }
+    ],
+    "wiki": "mardonius"
+  },
+  {
+    "id": "eretria",
+    "period": "490 BC",
+    "label": "Eretria",
+    "question": "What happened to the first city Darius targeted?",
+    "text": "Eretria fell. Its defenders held the walls for six days before two citizens let the attackers in. The Persians burnt sanctuaries and enslaved the inhabitants. Herodotus connects the destruction directly to the burning of Sardis.",
+    "context": "For Athens, the danger was now visible just across the water on Euboea. For Eretria, the invasion had already achieved one of its declared aims. Calling the entire campaign a Persian failure misses what happened to the people of the first target.",
+    "sources": [
+      {
+        "title": "Herodotus · Histories 6.94",
+        "url": "https://lexundria.com/hdt/6.94/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 6.101",
+        "url": "https://lexundria.com/hdt/6.101/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 6.95",
+        "url": "https://lexundria.com/hdt/6.95/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 6.96",
+        "url": "https://lexundria.com/hdt/6.96/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 6.102",
+        "url": "https://lexundria.com/hdt/6.102/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 6.97",
+        "url": "https://lexundria.com/hdt/6.97/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 6.99",
+        "url": "https://lexundria.com/hdt/6.99/mcly",
+        "type": "Ancient history · Macaulay translation"
+      }
+    ],
+    "wiki": "darius-i"
+  },
+  {
+    "id": "vote",
+    "period": "490 BC",
+    "label": "The casting vote",
+    "question": "Why risk a battle at Marathon?",
+    "text": "Miltiades feared that delay would give Athenians who favoured submission time to split the city. Other generals looked at the size of the invading force and thought it too dangerous to fight. In Herodotus’s account their votes were evenly divided. Callimachus, the polemarch, backed Miltiades.",
+    "context": "There were two clocks running. Waiting could bring Spartan reinforcements, but it might also expose Athens to political collapse. The speech in Herodotus is our evidence for how he understood that choice. We have no minutes of the meeting.",
+    "sources": [
+      {
+        "title": "Herodotus · Histories 6.106",
+        "url": "https://lexundria.com/hdt/6.106/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 6.109",
+        "url": "https://lexundria.com/hdt/6.109/mcly",
+        "type": "Ancient history · Macaulay translation"
+      }
+    ],
+    "wiki": "miltiades"
+  },
+  {
+    "id": "marathon",
+    "period": "490 BC",
+    "label": "Marathon",
+    "question": "How did the Athenians win without the Spartans?",
+    "text": "They had help from Plataea. During the battle the Persian centre broke through and pursued its opponents inland. On both wings the Athenians and Plataeans won. They then joined forces, turned against the victorious centre and drove the survivors back towards the ships.",
+    "context": "Sparta had agreed to help but delayed its departure until the full moon. The result is often drawn as a perfectly planned encirclement. Herodotus describes the sequence of movements more securely than he establishes what the commanders intended before the fighting began.",
+    "sources": [
+      {
+        "title": "Herodotus · Histories 6.106",
+        "url": "https://lexundria.com/hdt/6.106/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 6.108",
+        "url": "https://lexundria.com/hdt/6.108/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 6.113",
+        "url": "https://lexundria.com/hdt/6.113/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 6.111",
+        "url": "https://lexundria.com/hdt/6.111/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 6.117",
+        "url": "https://lexundria.com/hdt/6.117/mcly",
+        "type": "Ancient history · Macaulay translation"
+      }
+    ],
+    "wiki": "battle-marathon"
+  },
+  {
+    "id": "return",
+    "period": "490 BC",
+    "label": "Back to Athens",
+    "question": "Why did the victors immediately march home?",
+    "text": "The Persian fleet could still reach Athens by sea. It sailed around Cape Sounion while the Athenians hurried back overland. They arrived in time to take up a defensive position before the fleet appeared off Phaleron. The ships eventually sailed away.",
+    "context": "The race that mattered to the city involved an army. The runner Pheidippides appears earlier in Herodotus carrying an appeal to Sparta. Those are two separate journeys, easily collapsed in memory into the familiar image of a lone runner bringing news of victory.",
+    "sources": [
+      {
+        "title": "Herodotus · Histories 6.116",
+        "url": "https://lexundria.com/hdt/6.116/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 6.105",
+        "url": "https://lexundria.com/hdt/6.105/mcly",
+        "type": "Ancient history · Macaulay translation"
+      }
+    ],
+    "wiki": "marathon"
+  },
+  {
+    "id": "xerxes",
+    "period": "486–480 BC",
+    "label": "Xerxes",
+    "question": "Why did Xerxes return on such a scale?",
+    "text": "Xerxes inherited an unfinished campaign from Darius. In Herodotus’s account, revenge for earlier defeats, the prestige of matching his predecessors and the prospect of ruling more territory all mattered. Some Greek exiles and powerful families also encouraged him to intervene.",
+    "context": "We can compare two very different voices. Herodotus gives Xerxes a speech explaining the expedition. In his own royal inscription XPh, Xerxes credits the god Ahuramazda with helping him put down a rebellion. The inscription reveals how the king justified his authority. It does not identify that rebellion as the invasion of Greece.",
+    "sources": [
+      {
+        "title": "Herodotus · Histories 7.6",
+        "url": "https://lexundria.com/hdt/7.6/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 7.8",
+        "url": "https://lexundria.com/hdt/7.8/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Xerxes · XPh, lines 28 onwards · Old Persian and translation",
+        "url": "https://lrc.la.utexas.edu/eieol/aveol/100",
+        "type": "Royal inscription"
+      }
+    ],
+    "wiki": "xerxes-i"
+  },
+  {
+    "id": "silver",
+    "period": "483/2 BC",
+    "label": "The silver mines",
+    "question": "Why did Athens have a fleet ready when Xerxes arrived?",
+    "text": "Themistocles persuaded the Athenians to spend a windfall from the silver mines at Laurion on warships. They could have divided the money among themselves. What persuaded them to give up that payment was a much closer enemy, the island of Aegina.",
+    "context": "The choice paid off in a war of a different scale. Athens could now put a large share of its fighting strength aboard ships and keep fighting even if the enemy occupied the city. Herodotus goes so far as to credit the rivalry with Aegina with saving Greece.",
+    "sources": [
+      {
+        "title": "Herodotus · Histories 7.144",
+        "url": "https://lexundria.com/hdt/7.144/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 7.139",
+        "url": "https://lexundria.com/hdt/7.139/mcly",
+        "type": "Ancient history · Macaulay translation"
+      }
+    ],
+    "wiki": "themistocles"
+  },
+  {
+    "id": "allies",
+    "period": "481–480 BC",
+    "label": "Choosing sides",
+    "question": "Did all the Greeks unite against Persia?",
+    "text": "No. Some communities offered earth and water, tokens of submission to the king. Others agreed to suspend their quarrels and coordinate resistance. Athens and Aegina had to put aside the very conflict that had encouraged Athens to build its fleet.",
+    "context": "Persia also drew on many peoples. Phoenician, Egyptian and Cypriot crews served in the royal fleet. At coastal watering places Themistocles even left messages urging Ionian sailors in Persian service to change sides. A map coloured simply Greek and Persian hides the decisions made by individual cities, sometimes under severe pressure.",
+    "sources": [
+      {
+        "title": "Herodotus · Histories 7.132",
+        "url": "https://lexundria.com/hdt/7.132/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 7.145",
+        "url": "https://lexundria.com/hdt/7.145/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 7.89",
+        "url": "https://lexundria.com/hdt/7.89/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 7.90",
+        "url": "https://lexundria.com/hdt/7.90/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 8.22",
+        "url": "https://lexundria.com/hdt/8.22/mcly",
+        "type": "Ancient history · Macaulay translation"
+      }
+    ],
+    "wiki": "achaemenid-empire"
+  },
+  {
+    "id": "crossing",
+    "period": "480 BC",
+    "label": "The Hellespont",
+    "question": "How could Xerxes move such a large army into Europe?",
+    "text": "Engineers anchored ships across the narrow water between Asia and Europe, stretched cables over them and laid a roadway on top. Screens along the edges kept animals from seeing the water. Openings allowed other vessels to pass through.",
+    "context": "The engineering details are easier to picture than the army is to count. Watch Herodotus calculate manpower by multiplying ships by assumed crews. He then wonders how there could have been enough food. A precise-looking total can rest on several uncertain estimates.",
+    "sources": [
+      {
+        "title": "Herodotus · Histories 7.36",
+        "url": "https://lexundria.com/hdt/7.36/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 7.184",
+        "url": "https://lexundria.com/hdt/7.184/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 7.187",
+        "url": "https://lexundria.com/hdt/7.187/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 7.124",
+        "url": "https://lexundria.com/hdt/7.124/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 7.196",
+        "url": "https://lexundria.com/hdt/7.196/mcly",
+        "type": "Ancient history · Macaulay translation"
+      }
+    ],
+    "wiki": "xerxes-i"
+  },
+  {
+    "id": "supply",
+    "period": "480 BC",
+    "label": "Feeding the army",
+    "question": "How did the Persians plan for the journey beyond the bridges?",
+    "text": "They put food ahead of the army. Herodotus names supply depots along the northern Aegean, including one at Doriscus. Merchant ships could carry grain in bulk before the fighting forces arrived. At Athos crews dug a canal across the neck of the peninsula so the fleet could avoid the headland.",
+    "context": "The storm of 492 had shown how dangerous that passage could be. Herodotus also sees royal pride in the canal. A practical reason for doing the work and a king’s desire to display his resources can coexist.",
+    "sources": [
+      {
+        "title": "Herodotus · Histories 6.44",
+        "url": "https://lexundria.com/hdt/6.44/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 7.22",
+        "url": "https://lexundria.com/hdt/7.22/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 7.25",
+        "url": "https://lexundria.com/hdt/7.25/mcly",
+        "type": "Ancient history · Macaulay translation"
+      }
+    ],
+    "wiki": "xerxes-i"
+  },
+  {
+    "id": "straits",
+    "period": "480 BC",
+    "label": "Two defences",
+    "question": "Why fight at Thermopylae and Artemisium together?",
+    "text": "The pass at Thermopylae narrowed the route south by land. Near Artemisium, off the northern end of Euboea, the allied fleet could guard the sea approach. The positions were close enough for news to travel between them. The allies needed to know whether the other defence still held.",
+    "context": "The link becomes clearest when one position fell. A lookout brought news of Thermopylae to the fleet. The sailors could still fight, but the original reason for staying there had gone. Their next station was Salamis.",
+    "sources": [
+      {
+        "title": "Herodotus · Histories 7.175",
+        "url": "https://lexundria.com/hdt/7.175/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 8.21",
+        "url": "https://lexundria.com/hdt/8.21/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 8.40",
+        "url": "https://lexundria.com/hdt/8.40/mcly",
+        "type": "Ancient history · Macaulay translation"
+      }
+    ],
+    "wiki": "thermopylae"
+  },
+  {
+    "id": "thermopylae",
+    "period": "480 BC",
+    "label": "Thermopylae",
+    "question": "Did 300 Spartans really hold the pass alone?",
+    "text": "No. Several thousand men from different communities defended the pass at first. The narrow front limited how many attackers could fight at once. Then a local man, Ephialtes, guided Persian troops along a mountain path that led behind the defenders.",
+    "context": "Even at the end Leonidas had company. Herodotus says the Thespians chose to stay and the Thebans were kept against their will. His judgement about motives deserves more caution than the fact of their presence. The famous epitaph addressed to Sparta remembers one contingent of a much larger force.",
+    "sources": [
+      {
+        "title": "Herodotus · Histories 7.202",
+        "url": "https://lexundria.com/hdt/7.202/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 7.211",
+        "url": "https://lexundria.com/hdt/7.211/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 7.213",
+        "url": "https://lexundria.com/hdt/7.213/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 7.216",
+        "url": "https://lexundria.com/hdt/7.216/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 7.222",
+        "url": "https://lexundria.com/hdt/7.222/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 7.228",
+        "url": "https://lexundria.com/hdt/7.228/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 7.220",
+        "url": "https://lexundria.com/hdt/7.220/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 7.225",
+        "url": "https://lexundria.com/hdt/7.225/mcly",
+        "type": "Ancient history · Macaulay translation"
+      }
+    ],
+    "wiki": "battle-thermopylae"
+  },
+  {
+    "id": "artemisium",
+    "period": "480 BC",
+    "label": "Artemisium",
+    "question": "Did the allied fleet win while Leonidas lost?",
+    "text": "Neither fleet secured a decisive victory at Artemisium. Herodotus describes one encounter in which the allies drew their sterns together, presented their bows to the enemy and then attacked on a signal. In later fighting both fleets suffered heavily. Half the Athenian ships had sustained damage.",
+    "context": "The crews were already discussing withdrawal when word came from the pass. A fleet can deny an opponent a quick victory and still have good reasons to leave. The damaged ships and the collapse of the land defence help explain the same decision.",
+    "sources": [
+      {
+        "title": "Herodotus · Histories 8.11",
+        "url": "https://lexundria.com/hdt/8.11/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 8.16",
+        "url": "https://lexundria.com/hdt/8.16/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 8.18",
+        "url": "https://lexundria.com/hdt/8.18/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 8.21",
+        "url": "https://lexundria.com/hdt/8.21/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 8.15",
+        "url": "https://lexundria.com/hdt/8.15/mcly",
+        "type": "Ancient history · Macaulay translation"
+      }
+    ],
+    "wiki": "battle-artemisium"
+  },
+  {
+    "id": "athens",
+    "period": "480 BC",
+    "label": "Athens falls",
+    "question": "How could Athens lose its city and still fight?",
+    "text": "The Athenians moved their families to places including Troezen, Aegina and Salamis. Some people remained on the Acropolis. Persian troops climbed up a poorly guarded approach, opened the gates and burnt the sanctuary. The Athenian fleet remained at sea.",
+    "context": "The distinction between a city and its citizens becomes very concrete here. The invaders could occupy the streets and destroy buildings. They still had to deal with the crews who had left, and those crews had families sheltering close to the next battlefield.",
+    "sources": [
+      {
+        "title": "Herodotus · Histories 8.41",
+        "url": "https://lexundria.com/hdt/8.41/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 8.53",
+        "url": "https://lexundria.com/hdt/8.53/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 7.139",
+        "url": "https://lexundria.com/hdt/7.139/mcly",
+        "type": "Ancient history · Macaulay translation"
+      }
+    ],
+    "wiki": "acropolis-of-athens"
+  },
+  {
+    "id": "council",
+    "period": "480 BC",
+    "label": "The naval council",
+    "question": "Who urged Xerxes to avoid a battle at Salamis?",
+    "text": "Artemisia, ruler of Halicarnassus, commanded five ships in his fleet. Herodotus gives her a striking argument. Xerxes already held Athens. If he waited or pushed towards the Peloponnese, allied crews might leave to defend their own cities. A naval battle risked the advantage he already had.",
+    "context": "Xerxes praised her advice but followed the majority. We can test the logic against the debate on the other side. Greek commanders really were discussing withdrawal towards the Isthmus. That makes the dilemma credible even if the exact words are lost.",
+    "sources": [
+      {
+        "title": "Herodotus · Histories 7.99",
+        "url": "https://lexundria.com/hdt/7.99/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 8.49",
+        "url": "https://lexundria.com/hdt/8.49/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 8.68",
+        "url": "https://lexundria.com/hdt/8.68/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 8.69",
+        "url": "https://lexundria.com/hdt/8.69/mcly",
+        "type": "Ancient history · Macaulay translation"
+      }
+    ],
+    "wiki": "artemisia-i"
+  },
+  {
+    "id": "salamis",
+    "period": "480 BC",
+    "label": "Salamis",
+    "question": "How did a smaller fleet turn numbers against Xerxes?",
+    "text": "Themistocles wanted to fight in the narrow waters by Salamis. In open water a larger fleet could spread out and use more of its ships at once. In the channel, ships pressing forward could obstruct those trying to turn or retreat. The allied fleet kept better order and won.",
+    "context": "Herodotus says Themistocles sent a false message about a Greek escape to induce the Persians to close the exits. In The Persians, performed in Athens in 472 BC, a messenger also describes a trick and ships colliding. The scene lets us hear how Athenians imagined the news reaching Susa. Its Persian speaker is a character written by a Greek dramatist.",
+    "sources": [
+      {
+        "title": "Herodotus · Histories 8.60",
+        "url": "https://lexundria.com/hdt/8.60/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 8.75",
+        "url": "https://lexundria.com/hdt/8.75/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 8.86",
+        "url": "https://lexundria.com/hdt/8.86/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Aeschylus · The Persians, messenger speech, lines 353–432 · 472 BC",
+        "url": "https://classics.mit.edu/Aeschylus/persians.html",
+        "type": "Athenian tragedy"
+      },
+      {
+        "title": "Herodotus · Histories 8.87",
+        "url": "https://lexundria.com/hdt/8.87/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 8.88",
+        "url": "https://lexundria.com/hdt/8.88/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 8.97",
+        "url": "https://lexundria.com/hdt/8.97/mcly",
+        "type": "Ancient history · Macaulay translation"
+      }
+    ],
+    "wiki": "battle-salamis"
+  },
+  {
+    "id": "winter",
+    "period": "480–479 BC",
+    "label": "The winter",
+    "question": "Why didn’t Salamis end the invasion?",
+    "text": "Xerxes withdrew, but Mardonius retained a substantial army and selected troops to continue the campaign. The fleet’s defeat had left the Persian army capable of taking Athens again. For the allies, keeping Athens on their side through the winter became a strategic necessity.",
+    "context": "In the reply Herodotus gives the Athenians, they reject an arrangement with Persia and appeal to shared language, worship and kinship. Read that speech beside the earlier list of communities that submitted. A shared identity could be invoked precisely because a common policy was far from guaranteed.",
+    "sources": [
+      {
+        "title": "Herodotus · Histories 8.113",
+        "url": "https://lexundria.com/hdt/8.113/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 8.144",
+        "url": "https://lexundria.com/hdt/8.144/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 7.132",
+        "url": "https://lexundria.com/hdt/7.132/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 9.3",
+        "url": "https://lexundria.com/hdt/9.3/mcly",
+        "type": "Ancient history · Macaulay translation"
+      }
+    ],
+    "wiki": "mardonius"
+  },
+  {
+    "id": "plataea",
+    "period": "479 BC",
+    "label": "Plataea",
+    "question": "What finally broke the invasion on land?",
+    "text": "The army under Mardonius lost at Plataea. Persian cavalry had disrupted access to water, and an allied attempt to move at night left units scattered. In the fighting that followed, Mardonius was killed and the troops around him gave way. Survivors fled towards their fortified camp.",
+    "context": "It is tempting to work backwards from the outcome and imagine a coordinated Greek master plan. Follow the water supply and the night movement instead. The allies were trying to recover from a dangerous position when they won the battle that ended the immediate invasion.",
+    "sources": [
+      {
+        "title": "Herodotus · Histories 9.50",
+        "url": "https://lexundria.com/hdt/9.50/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 9.52",
+        "url": "https://lexundria.com/hdt/9.52/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 9.63",
+        "url": "https://lexundria.com/hdt/9.63/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 9.65",
+        "url": "https://lexundria.com/hdt/9.65/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 9.10",
+        "url": "https://lexundria.com/hdt/9.10/mcly",
+        "type": "Ancient history · Macaulay translation"
+      }
+    ],
+    "wiki": "battle-plataea"
+  },
+  {
+    "id": "tripod",
+    "period": "479 BC",
+    "label": "The victory monument",
+    "question": "Who got the credit for Plataea?",
+    "text": "The allies dedicated a golden tripod to Apollo at Delphi. Its bronze support took the form of intertwined snakes. The monument named 31 communities. A visitor could see a coalition commemorated in metal in a sanctuary where Greeks from many cities met.",
+    "context": "Herodotus describes the division of the spoils. The surviving monument answers a different question about what the victors wanted remembered. A list of cities tells us who received public recognition. It cannot tell us how many people from each city fought or whose decisions mattered most.",
+    "sources": [
+      {
+        "title": "Herodotus · Histories 9.81",
+        "url": "https://lexundria.com/hdt/9.81/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Digital Delphi · Tripod of Plataea, monument and inscription",
+        "url": "https://www.e-delphi.gr/en-gb/site/monuments/%CF%84ripodofplataea.aspx",
+        "type": "Archaeological record"
+      }
+    ],
+    "wiki": "pausanias-regent"
+  },
+  {
+    "id": "mycale",
+    "period": "479 BC",
+    "label": "Mycale",
+    "question": "Why does the story return to the coast of Asia?",
+    "text": "At Mycale the allies attacked a Persian position on shore, across the Aegean from mainland Greece. Some local Greeks turned on the Persians. The victors burnt the ships and fortifications. The military initiative had crossed the sea.",
+    "context": "At Samos the victors argued over whether the Ionians should abandon their homes and resettle where they could be protected. The Athenians opposed the proposal. The argument brings us back to the original problem at Miletus. Who could keep the coastal cities safe once the fleet sailed home?",
+    "sources": [
+      {
+        "title": "Herodotus · Histories 9.102",
+        "url": "https://lexundria.com/hdt/9.102/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 9.104",
+        "url": "https://lexundria.com/hdt/9.104/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 9.106",
+        "url": "https://lexundria.com/hdt/9.106/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 9.96",
+        "url": "https://lexundria.com/hdt/9.96/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 9.100",
+        "url": "https://lexundria.com/hdt/9.100/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 9.97",
+        "url": "https://lexundria.com/hdt/9.97/mcly",
+        "type": "Ancient history · Macaulay translation"
+      },
+      {
+        "title": "Herodotus · Histories 9.103",
+        "url": "https://lexundria.com/hdt/9.103/mcly",
+        "type": "Ancient history · Macaulay translation"
+      }
+    ],
+    "wiki": "battle-mycale"
+  },
+  {
+    "id": "delos",
+    "period": "478/7 BC onwards",
+    "label": "The Delian League",
+    "question": "How did resistance to one empire help build another?",
+    "text": "Under Athenian leadership the allies agreed to contribute ships or money for continued war against Persia. Delos housed the treasury. Paying money spared a city the burden of sending crews away, while Athens could use the funds to maintain a larger fleet.",
+    "context": "Thucydides explains the long-term consequence. A city that stopped supplying ships lost experienced crews and became less able to resist Athens if it later wanted to leave. The arrangement that solved a shared problem at sea also changed who held power within the alliance.",
+    "sources": [
+      {
+        "title": "Thucydides · 1.96 · Delos and tribute",
+        "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0003.tlg001.perseus-eng6/chapter%3A1.96/",
+        "type": "Ancient history"
+      },
+      {
+        "title": "Thucydides · 1.99 · Revolt and dependence",
+        "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0003.tlg001.1st1K-eng2/chapter%3A1.99/",
+        "type": "Ancient history"
+      },
+      {
+        "title": "Encyclopaedia Iranica · Greco-Persian political relations",
+        "url": "https://www.iranicaonline.org/articles/greece-i/",
+        "type": "Secondary scholarship"
+      }
+    ],
+    "wiki": "delian-league"
+  },
+  {
+    "id": "eurymedon",
+    "period": "460s BC",
+    "label": "Eurymedon",
+    "question": "How far did the counter-offensive go?",
+    "text": "It reached the southern coast of what is now Turkey. At the river Eurymedon, Cimon and the allies defeated a Persian force on land and at sea. Thucydides places both victories on one day and reports the capture or destruction of a large Phoenician fleet.",
+    "context": "Compare the geography with Marathon. In 490 an Athenian army had hurried home to protect its harbour. Now an Athenian commander could sustain operations hundreds of miles away with allied resources. The exact year of the battle is less secure than the sequence of events.",
+    "sources": [
+      {
+        "title": "Thucydides · 1.100",
+        "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0003.tlg001.perseus-eng6/chapter%3A1.100/",
+        "type": "Ancient history · Crawley translation"
+      },
+      {
+        "title": "Thucydides · 1.96",
+        "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0003.tlg001.perseus-eng6/chapter%3A1.96/",
+        "type": "Ancient history · Crawley translation"
+      }
+    ],
+    "wiki": "battle-eurymedon"
+  },
+  {
+    "id": "callias",
+    "period": "c. 450–449 BC",
+    "label": "An uncertain peace",
+    "question": "When did the wars actually end?",
+    "text": "The invasion of mainland Greece was over in 479 BC. Fighting between Athens and Persia continued for decades. Thucydides describes an expedition to Cyprus in which Cimon died and the fleet withdrew, fighting off Salamis in Cyprus on its way home.",
+    "context": "A peace negotiated by Callias around 449 BC is often used as the closing date. Plutarch places a peace tradition after the Eurymedon and records a dissenting view from Callisthenes. Perhaps the king kept his distance because of the defeat without ever agreeing to formal terms. Thucydides records the campaign without supplying a treaty text. His silence alone cannot settle the dispute. Separate the end of large campaigns from the harder question of what diplomats signed.",
+    "sources": [
+      {
+        "title": "Thucydides · 1.112",
+        "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0003.tlg001.perseus-eng6/chapter%3A1.112/",
+        "type": "Ancient history · Crawley translation"
+      },
+      {
+        "title": "Encyclopaedia Iranica · Greco-Persian political relations",
+        "url": "https://www.iranicaonline.org/articles/greece-i/",
+        "type": "Secondary scholarship"
+      },
+      {
+        "title": "Plutarch · Life of Cimon 13 · Callisthenes and the treaty",
+        "url": "https://classics.mit.edu/Plutarch/cimon.html#:~:text=Callisthenes%2C%20however%2C%20says",
+        "type": "Later biography"
+      }
+    ],
+    "wiki": "peace-of-callias"
+  }
+]
