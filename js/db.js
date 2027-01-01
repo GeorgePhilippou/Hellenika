@@ -600,6 +600,10 @@ const NO_AUTOLINK = new Set([
   // it was fought beside, or Ajax's home. Battle and city are both
   // reachable under their full names.
   'Salamis',
+  // Each of these is also someone or something else in the prose: the
+  // historian Timaeus, Strabo's Geography, Periander's son Lycophron and
+  // the Roman fable-writer Phaedrus.
+  'Timaeus', 'Geography', 'Lycophron', 'Phaedrus',
 ]);
 
 // Qualified forms that must outrank a shorter, commoner name. Longest

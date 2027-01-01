@@ -1,6 +1,6 @@
 ---
 id: olympias-trireme
-name: Olympias
+name: Trireme Olympias
 altNames:
   - Reconstructed Athenian trireme
 type: artefact

@@ -1,5 +1,5 @@
 ---
 id: euthymides
-wikipediaTitle: Euthymides
+wikipediaTitle: Revellers Vase
 _order: 536
 ---

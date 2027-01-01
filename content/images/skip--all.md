@@ -42,4 +42,9 @@ ids:
   - barsine
   - heracles-of-macedon
   - cleopatra-eurydice
+  - laws-plato
+  - rhetoric
+  - on-the-sublime
+  - demaratus
+  - characters-theophrastus
 ---
