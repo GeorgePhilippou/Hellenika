@@ -75,7 +75,10 @@ takes its four elements from:source of the four elements in|argues against the v
 home of a speaker:home city of a speaker in|involved the real Meno:involved the title character of|favours:favoured in|ends with:closing event of|describes the reforms of:reforms described in|describes the capture of:capture described in
 satirises the courts of:courts satirised in|spoken prologue by:speaks the prologue of|retells part of:partly retold in|defends the policy before:policy before it defended in|contradicts:contradicted by
 linked to the court of:court linked to|probably written at:probable place of writing of|follows the model of:model for|builds on the tradition of:tradition continued in|sometimes credited to:sometimes credited with|rediscovered by:rediscovered
-recovered from:recovered|first performed at:first staged|shares its theme with:shares its theme with|may feature:may appear in|criticises:criticised in`;
+recovered from:recovered|first performed at:first staged|shares its theme with:shares its theme with|may feature:may appear in|criticises:criticised in
+sailed in:sailing at this time|style close to:style echoed in|probably found at:probable find spot of|found in the sea near:found in the sea nearby|compared with sculpture from:sculpture compared with|carried wine jars from:source of jars aboard
+shown on:shows|found in the same wreck as:found in the same wreck as|displayed near:displayed near|shown on its frieze:shown on the frieze of|may show:may be shown by|probably made in:probably where made|used in:made use of
+shows an athlete as seen at:setting for athletes like|turning point in:turning point marked by|quoted in:quotes|later influenced:influenced by|mentions:mentioned in|answers:answered in|based on:basis for`;
 
 export const MORE_INVERSES = Object.fromEntries(
   PAIRS.split(/[|\n]/).map((p) => p.split(':')),
