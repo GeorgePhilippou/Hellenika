@@ -78,7 +78,15 @@ linked to the court of:court linked to|probably written at:probable place of wri
 recovered from:recovered|first performed at:first staged|shares its theme with:shares its theme with|may feature:may appear in|criticises:criticised in
 sailed in:sailing at this time|style close to:style echoed in|probably found at:probable find spot of|found in the sea near:found in the sea nearby|compared with sculpture from:sculpture compared with|carried wine jars from:source of jars aboard
 shown on:shows|found in the same wreck as:found in the same wreck as|displayed near:displayed near|shown on its frieze:shown on the frieze of|may show:may be shown by|probably made in:probably where made|used in:made use of
-shows an athlete as seen at:setting for athletes like|turning point in:turning point marked by|quoted in:quotes|later influenced:influenced by|mentions:mentioned in|answers:answered in|based on:basis for`;
+shows an athlete as seen at:setting for athletes like|turning point in:turning point marked by|quoted in:quotes|later influenced:influenced by|mentions:mentioned in|answers:answered in|based on:basis for
+talked with:talked with|edited:edited by|came after:came before|came before:came after|may have learned from:may have taught|may have taught:may have learned from|came from:home of|made a statue for:statue made by|made grave goods like those found at:find spot of grave goods like those by
+observed the sun at:observation site of|made prize jars for:prize jars made by|shares its subject with:shares its subject with|prepared the way for:way prepared by|cycle shown on:shows the cycle of|made with two others:made by three sculptors including
+brought back on stage:brought back on stage by|imitated:imitated by|said to have taught:said to have been taught by|served and deceived:served and deceived by|said to have competed with:said to have competed with|lived in Rome under:ruler in lifetime of
+close in time to:close in time to|possibly related to:possibly related to|doctor to:treated by|fought alongside:fought alongside|built a treasury at:treasury built by|removed through an oracle from:oracle used to remove
+sent gifts to:received gifts from|set part of a novel at:setting in a novel by|set a novel in:setting of a novel by|set a novel soon after:background to a novel by|seized the games at:games seized by|made an offering at:offering made by|wrote a poem for:subject of a poem by
+set a scene at:setting of a scene by|won a battle near:battle won nearby by|dated events from:starting point for the dates of|wrongly credited with:wrongly credited to|commander at:commander|present on the Persian side at:on the Persian side
+worked in the library after:later worked there|paid for:paid for by|shares its view of women with:shares its view of women with|earlier version of the story told in:story told earlier by|ring described in:describes the ring of|discussed in:discusses
+quotes the book of Genesis known from:quoted by|host in:host|speaks through Socrates in:speaker reported by Socrates|wrote a lament for:subject of a lament by|example in debates about:debated example`;
 
 export const MORE_INVERSES = Object.fromEntries(
   PAIRS.split(/[|\n]/).map((p) => p.split(':')),

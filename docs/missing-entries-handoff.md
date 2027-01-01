@@ -87,29 +87,24 @@ map shapes (`content/geo/islands--*`), not entries — they still need entries.
 lists what is still missing (some hits are false positives — e.g. "Electra"
 the play vs. the heroine; judge each).
 
-## The gap list, in priority order
+## The gap list
 
-**Group 1 — vital (~60)**
-- Athens: Theatre of Dionysus, Hephaisteion, Kerameikos, Pnyx, Stoa of Attalos, Tower of the Winds
-- Mount Olympus, Mount Parnassus, Temple of Apollo at Delphi, Temple of Hera at Olympia
-- Cities: Smyrna, Akragas, Taras, Sybaris, Cumae, Selinus, Segesta, Priene, Didyma, Amphipolis, Potidaea, Chalcis, Messene, Megalopolis, Tegea, Susa, Gordion, Stagira
-- Islands/regions (entries, not just map shapes): Chios, Kos, Naxos, Paros, Melos, Thasos, Euboea, Ithaca, Corcyra, Thessaly, Arcadia, Laconia, Thrace, Siwa
-- Science/thought: Hero of Alexandria, Eudoxus, Pytheas, Diophantus, Hippodamus, Demetrius of Phalerum
-- People: Thespis, Polycrates, Periander, Pittacus, Mausolus, Artaxerxes I/II, Cyrus the Younger, Tissaphernes, Phocion, Theramenes, Conon, Iphicrates, Nero (tour of Greece, AD 67), Marcus Aurelius
-- Events/institutions: Draco's laws, Cylon's coup, ostracism, Panathenaia, Dionysia, Eleusinian Mysteries, Mytilenean debate, Melian dialogue, Peace of Callias, First Peloponnesian War, Thirty Years' Peace, oligarchic coup of 411, battle of Amphipolis, Third Sacred War, Social War (357–355), Chremonidean War, battle of Sellasia
+All five groups of the original list (vital, myth, texts, artefacts, lesser
+figures) were finished on 1 January 2027. The last session added 102 entries:
+27 texts, 17 artefacts and 58 people.
 
-**Group 2 — myth (~45)**
-Paris, Menelaus, Patroclus, Cassandra, Hecuba, Andromache, Telemachus, Circe, Calypso, Polyphemus, Cadmus, Europa, Bellerophon (with Pegasus, Chimera), Sisyphus, Tantalus, Niobe, Midas, Narcissus, Arachne, Leto, Helios, Selene, Eos, Hecate, Nemesis, Tyche, Thetis, the Dioscuri, Atlas, Typhon, the Sphinx, the Fates, the Furies, the Sirens, the Hydra, Clytemnestra, Iphigenia, Electra, Ganymede, Danaë, Leda, Semele, Adonis, Hyacinthus
+The coverage check still names a few things. Most are false positives that
+exist under another id (`vaphio-cups`, `dipylon-amphora`, `terme-boxer`,
+`vergina-larnax`, `akrotiri-frescoes`, `draco-laws`) or are mentioned inside
+another entry. Real gaps, if the site is ever extended:
 
-**Group 3 — texts (~30)**
-Plato: Phaedo, Phaedrus, Timaeus, Laws, Meno · Aristotle: Metaphysics, Physics, Rhetoric, Constitution of the Athenians · Xenophon: Hellenica, Memorabilia, Cyropaedia · Sophocles' Electra, Euripides' Hippolytus, Aristophanes' Birds and Wasps, Menander's Dyskolos · Demosthenes' On the Crown, Pericles' Funeral Oration, the Epic Cycle, Daphnis and Chloe, Theophrastus' Characters, Callimachus' Aetia, Aratus' Phaenomena, Plotinus' Enneads, Ptolemy's Geography
-
-**Group 4 — artefacts (~25)**
-Apoxyomenos, Antikythera Youth, Boxer at Rest, Apollo Belvedere, Barberini Faun, Farnese Hercules, Marathon Boy, Lady of Auxerre, Mourning Athena, Dipylon amphora, kleroterion, Vapheio cups, Prince of the Lilies, Thera (Akrotiri) frescoes, Siphnian Treasury, Aphaia pediments, Kyrenia ship, Olympias trireme reconstruction, Corinthian helmet, Mantiklos Apollo, Portland Vase
-
-**Group 5 — lesser figures (~40)**
-Lyric: Alcman, Stesichorus, Ibycus, Theognis, Mimnermus, Semonides, Hipponax, Corinna, Erinna · Drama: Phrynichus, Agathon, Cratinus, Eupolis · Historians: Ctesias, Ephorus, Theopompus, Timaeus, Hellanicus, Dionysius of Halicarnassus, Appian, Cassius Dio · Science: Pappus, Meton, Theon, Philo of Byzantium · Art: Parrhasius, Kresilas, Sophilos, Kleitias, Douris, Euthymides, Berlin/Brygos/Amasis/Andokides/Achilles Painters, Agesander · Hellenistic/later: Herodas, Lycophron, Posidippus, Leonidas of Tarentum, Asclepiades, Moschus, Bion, Longus, Chariton, Heliodorus, "Longinus" · Others: Chabrias, Archidamus II, Demaratus, Cypselus, Pheidon, Histiaeus, Datis, Gyges, Pharnabazus, Euthydemus I, Diotima
+- Places: Gela, Emporion, Brauron, Rhamnous, Lindos, Lemnos, Phylakopi, Aetolia, Phocis, Locris, the Hellespont
+- Artefacts: Varvakeion Athena, Farnese Bull, Hirschfeld Krater, Strangford Shield, Aegina treasure, the kylix, lekythos, lyre, aulos and hoplite shield
+- Events: the Lelantine War, the siege of Syracuse (213-212 BC)
+- People: Thrasybulus of Miletus, Diomedes
+- Texts: Batrachomyomachia, On the Sphere and Cylinder
 
 ## When done
 
-Re-run the coverage check, update this file (or delete it), and push.
+Re-run the coverage check and update this file. New relation wordings need a
+reverse form in `js/relation-inverses.js`, or `npm test` fails.
