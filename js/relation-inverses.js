@@ -69,7 +69,13 @@ fought Achaean League:fought by the League|broke up:broken up by|capital of Arca
 rival in:rival|same society as:same society as|carried west:carried west by|married in:marriage|king in:king
 killed on the orders of:ordered the killing of|killed at the urging of:urged the killing of|killed by the faction of:faction killed|forced to suicide by:forced the suicide of
 reigned under the regency of:regent for|king during:reigning king|claimant during:claimant to the throne|besieged at Pydna with:besieged at Pydna with|captured after:led to the capture of|raised at:where raised|married at:place of marriage of|imprisoned at:place of imprisonment of
-grandson of:grandparent of|granddaughter of:grandparent of|half-brother of:half-sibling of|half-sister of:half-sibling of`;
+grandson of:grandparent of|granddaughter of:grandparent of|half-brother of:half-sibling of|half-sister of:half-sibling of
+fills the story around:story filled out by|summaries survive in:preserves summaries of|interprets:interpreted in|linked to teaching at:teaching reflected in|describes the aftermath of:aftermath described in|discusses a speech by:has a speech discussed in
+takes its four elements from:source of the four elements in|argues against the void of:void argued against in|discusses the paradoxes of:paradoxes discussed in|answers the tradition of:tradition answered by|home of Meno:home region of the title character of
+home of a speaker:home city of a speaker in|involved the real Meno:involved the title character of|favours:favoured in|ends with:closing event of|describes the reforms of:reforms described in|describes the capture of:capture described in
+satirises the courts of:courts satirised in|spoken prologue by:speaks the prologue of|retells part of:partly retold in|defends the policy before:policy before it defended in|contradicts:contradicted by
+linked to the court of:court linked to|probably written at:probable place of writing of|follows the model of:model for|builds on the tradition of:tradition continued in|sometimes credited to:sometimes credited with|rediscovered by:rediscovered
+recovered from:recovered|first performed at:first staged|shares its theme with:shares its theme with|may feature:may appear in|criticises:criticised in`;
 
 export const MORE_INVERSES = Object.fromEntries(
   PAIRS.split(/[|\n]/).map((p) => p.split(':')),
